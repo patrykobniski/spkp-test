@@ -8,7 +8,7 @@ import {
   plannedWeightPrefill,
   resolveGoal,
 } from "../lib/resolveGoal";
-import { setsForExercise } from "../lib/progress";
+import { setsForExercise, type PreviousWeekHistory } from "../lib/progress";
 import { MobileField } from "./MobileField";
 
 type Props = {
@@ -17,7 +17,7 @@ type Props = {
   exercise: Exercise;
   logs: SetLog[];
   maxes: MaxValues;
-  historyLine: string | null;
+  previousWeek: PreviousWeekHistory | null;
   weightPlaceholder: number | null;
   onChangeSet: (set: SetLog & { max_key?: string; max_value?: number; max_source?: string }) => void;
   onDeleteSet: (setIndex: number) => void;
@@ -50,7 +50,7 @@ export function ExerciseCard({
   exercise,
   logs,
   maxes,
-  historyLine,
+  previousWeek,
   weightPlaceholder,
   onChangeSet,
   onDeleteSet,
@@ -128,7 +128,35 @@ export function ExerciseCard({
       <div className="ex-head">
         <h3 className="ex-title">{exercise.name}</h3>
       </div>
-      {historyLine && <p className="ex-meta">{historyLine}</p>}
+      {previousWeek && (
+        <details className="prev-week">
+          <summary className="prev-week-summary">
+            Poprzedni tydzień · {previousWeek.summary.replace(/^Tydz\.\s*\d+:\s*/, "")}
+          </summary>
+          <ul className="prev-week-list">
+            {previousWeek.sets.map((s) => (
+              <li key={s.setIndex} className={s.done ? "done" : ""}>
+                <span className="prev-week-mark" aria-hidden>
+                  {s.done ? "✓" : "○"}
+                </span>
+                <span>
+                  Seria {s.setIndex + 1}
+                  {s.isExtra ? " (extra)" : ""}
+                  {": "}
+                  {s.resultText
+                    ? s.resultText
+                    : [
+                        s.reps?.trim() || "—",
+                        s.weightKg != null ? `${s.weightKg} kg` : null,
+                      ]
+                        .filter(Boolean)
+                        .join(" · ")}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
       {exercise.videos.length > 0 && (
         <div className="video-links">
           {exercise.videos.map((v) => (

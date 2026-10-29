@@ -475,11 +475,6 @@ textarea {
   box-shadow: 0 8px 24px rgb(163 59 59 / 28%);
 }
 
-.rest-fab.needs-sound {
-  background: #b45309;
-  font-size: 0.95rem;
-}
-
 @media (prefers-color-scheme: dark) {
   .rest-fab {
     color: #0c121a;
@@ -561,44 +556,64 @@ textarea {
   margin-bottom: 0.45rem;
 }
 
-.rest-sound-gate {
-  background: var(--accent-soft);
+.prev-week {
+  margin: 0 0 0.65rem;
+  border: 1px solid var(--line);
   border-radius: 12px;
-  padding: 0.75rem;
-  margin-bottom: 0.65rem;
+  background: color-mix(in srgb, var(--accent-soft) 70%, transparent);
 }
 
-.rest-sound-gate p {
-  margin: 0 0 0.55rem;
+.prev-week-summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 0.65rem 0.75rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.prev-week-summary::-webkit-details-marker {
+  display: none;
+}
+
+.prev-week-summary::before {
+  content: "▸";
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.prev-week[open] .prev-week-summary::before {
+  content: "▾";
+}
+
+.prev-week-list {
+  margin: 0;
+  padding: 0 0.75rem 0.7rem;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.prev-week-list li {
+  display: flex;
+  gap: 0.45rem;
+  align-items: flex-start;
   font-size: 0.92rem;
   color: var(--text);
 }
 
-.rest-sound-gate .primary {
-  width: 100%;
-  margin-bottom: 0.55rem;
-}
-
-.rest-sound-help {
-  margin: 0;
-  padding-left: 1.15rem;
-  font-size: 0.85rem;
-  color: var(--muted);
-  line-height: 1.45;
-}
-
-.rest-sound-help li {
-  margin-bottom: 0.2rem;
-}
-
-.rest-sound-msg {
-  margin: 0 0 0.5rem;
-  font-size: 0.9rem;
+.prev-week-list li.done {
   color: var(--done);
 }
 
-.rest-sound-msg.error {
-  color: var(--danger);
+.prev-week-mark {
+  flex-shrink: 0;
+  font-weight: 700;
+  width: 1.1rem;
 }
 
 .empty {

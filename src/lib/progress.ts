@@ -45,7 +45,64 @@ export function dayDoneCount(
   return { done, total };
 }
 
-/** Last session of same exercise name on same weekday in earlier weeks. */
+export type PreviousWeekSet = {
+  setIndex: number;
+  done: boolean;
+  isExtra: boolean;
+  reps: string | null;
+  weightKg: number | null;
+  resultText: string | null;
+};
+
+export type PreviousWeekHistory = {
+  week: number;
+  sets: PreviousWeekSet[];
+  /** Krótka linia w nagłówku dropdownu */
+  summary: string;
+};
+
+function formatSetShort(s: PreviousWeekSet): string {
+  if (s.resultText) return s.resultText;
+  const reps = s.reps?.trim() || (s.done ? "✓" : "—");
+  if (s.weightKg != null) return `${reps} × ${s.weightKg} kg`;
+  return reps;
+}
+
+/** Wynik tego samego ćwiczenia z poprzedniego tygodnia (ten sam dzień tygodnia). */
+export function getPreviousWeekHistory(
+  planExerciseName: string,
+  week: number,
+  dayIndex: number,
+  allSets: SetLog[],
+  exerciseOrdersByWeek: Map<string, number>,
+): PreviousWeekHistory | null {
+  const prevWeek = week - 1;
+  if (prevWeek < 1) return null;
+
+  const key = `${prevWeek}:${dayIndex}:${planExerciseName}`;
+  const order = exerciseOrdersByWeek.get(key);
+  if (order == null) return null;
+
+  const rows = setsForExercise(allSets, prevWeek, dayIndex, order);
+  if (rows.length === 0) return null;
+
+  const sets: PreviousWeekSet[] = rows.map((r) => ({
+    setIndex: r.set_index,
+    done: r.done === 1,
+    isExtra: r.is_extra === 1,
+    reps: r.reps,
+    weightKg: r.weight_kg,
+    resultText: r.result_text,
+  }));
+
+  const parts = sets.map(formatSetShort);
+  const doneCount = sets.filter((s) => s.done).length;
+  const summary = `Tydz. ${prevWeek}: ${parts.join(" · ")} (${doneCount}/${sets.length})`;
+
+  return { week: prevWeek, sets, summary };
+}
+
+/** @deprecated użyj getPreviousWeekHistory */
 export function previousHistoryLine(
   planExerciseName: string,
   week: number,
@@ -53,23 +110,15 @@ export function previousHistoryLine(
   allSets: SetLog[],
   exerciseOrdersByWeek: Map<string, number>,
 ): string | null {
-  for (let w = week - 1; w >= 1; w--) {
-    const key = `${w}:${dayIndex}:${planExerciseName}`;
-    const order = exerciseOrdersByWeek.get(key);
-    if (order == null) continue;
-    const rows = setsForExercise(allSets, w, dayIndex, order).filter((r) => r.done === 1);
-    if (rows.length === 0) continue;
-
-    const parts = rows.map((r) => {
-      if (r.result_text) return r.result_text;
-      return r.reps ?? "✓";
-    });
-    const weights = rows.map((r) => r.weight_kg).filter((x): x is number => x != null);
-    const weightPart =
-      weights.length > 0 ? ` · ${weights[weights.length - 1]} kg` : "";
-    return `Tydz. ${w}: ${parts.join("/")}${weightPart}`;
-  }
-  return null;
+  return (
+    getPreviousWeekHistory(
+      planExerciseName,
+      week,
+      dayIndex,
+      allSets,
+      exerciseOrdersByWeek,
+    )?.summary ?? null
+  );
 }
 
 export function lastWeightPlaceholder(

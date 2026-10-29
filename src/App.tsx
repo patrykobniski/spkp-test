@@ -6,12 +6,11 @@ import { Login } from "./components/Login";
 import { ExerciseCard } from "./components/ExerciseCard";
 import { RestTimer, type RestTimerHandle } from "./components/RestTimer";
 import { useWakeLock } from "./hooks/useWakeLock";
-import { beginRestAudio, enableSound, unlockAudio } from "./lib/feedback";
 import {
   buildExerciseOrderIndex,
   dayDoneCount,
+  getPreviousWeekHistory,
   lastWeightPlaceholder,
-  previousHistoryLine,
 } from "./lib/progress";
 import { getDayFromPlan, resolveToday } from "./lib/planDate";
 import type { MaxValues, Plan, SetLog, WeekNote } from "./types";
@@ -33,18 +32,7 @@ export default function App() {
   const [loading, setLoading] = useState(false);
   const restTimerRef = useRef<RestTimerHandle>(null);
 
-  useEffect(() => {
-    const unlock = () => void unlockAudio();
-    document.addEventListener("pointerdown", unlock, { passive: true });
-    document.addEventListener("touchstart", unlock, { passive: true });
-    return () => {
-      document.removeEventListener("pointerdown", unlock);
-      document.removeEventListener("touchstart", unlock);
-    };
-  }, []);
-
   function startRestTimer() {
-    void beginRestAudio();
     restTimerRef.current?.startFromGesture(90);
   }
 
@@ -80,12 +68,21 @@ export default function App() {
     setLoading(true);
     try {
       const data = await getProgress(w);
+      let prevSets: SetLog[] = [];
+      if (w > 1) {
+        try {
+          const prev = await getProgress(w - 1);
+          prevSets = prev.sets;
+        } catch {
+          /* brak poprzedniego tygodnia — OK */
+        }
+      }
       setSets(data.sets);
       setNote(data.note?.text ?? "");
       setMaxes(data.maxes);
       setAllSetsCache((prev) => {
-        const others = prev.filter((s) => s.week !== w);
-        return [...others, ...data.sets];
+        const others = prev.filter((s) => s.week !== w && s.week !== w - 1);
+        return [...others, ...data.sets, ...prevSets];
       });
     } catch (err) {
       if (err instanceof AuthError) setAuthed(false);
@@ -278,7 +275,7 @@ export default function App() {
                       exercise={ex}
                       logs={sets}
                       maxes={maxes}
-                      historyLine={previousHistoryLine(
+                      previousWeek={getPreviousWeekHistory(
                         ex.name,
                         todayWeek,
                         todayDayIndex,
@@ -368,7 +365,7 @@ export default function App() {
                     exercise={ex}
                     logs={sets}
                     maxes={maxes}
-                    historyLine={previousHistoryLine(
+                    previousWeek={getPreviousWeekHistory(
                       ex.name,
                       week,
                       dayIndex,
@@ -414,13 +411,6 @@ export default function App() {
         <section className="card">
           <h2>Ustawienia</h2>
           <div className="ex-actions" style={{ flexDirection: "column" }}>
-            <button
-              type="button"
-              className="primary"
-              onClick={() => void enableSound()}
-            >
-              Włącz / przetestuj dźwięk minutnika
-            </button>
             <button type="button" onClick={() => void download("json")}>
               Pobierz kopię wyników (JSON)
             </button>
@@ -437,20 +427,9 @@ export default function App() {
               Wyloguj
             </button>
           </div>
-          <div className="muted" style={{ marginTop: "1rem", fontSize: "0.92rem" }}>
-            <p style={{ marginTop: 0 }}>
-              <strong>Opera — jak włączyć dźwięk strony:</strong>
-            </p>
-            <ol style={{ paddingLeft: "1.2rem", margin: "0.35rem 0" }}>
-              <li>Ikona przy adresie (kłódka / „i”)</li>
-              <li>Uprawnienia witryny / Site settings</li>
-              <li>
-                <strong>Dźwięk → Zezwól</strong> (Sound → Allow)
-              </li>
-              <li>Wróć i kliknij „Włącz / przetestuj dźwięk”</li>
-            </ol>
-            <p>Powinieneś usłyszeć piknięcie i głos „Czas”.</p>
-          </div>
+          <p className="muted" style={{ marginTop: "1rem" }}>
+            Motyw jasny/ciemny według ustawień telefonu.
+          </p>
         </section>
       )}
 
