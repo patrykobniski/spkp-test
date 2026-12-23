@@ -1,17 +1,13 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import plan from "../data/plan-spkp.json";
 import {
-  AuthError,
   deleteOverride,
   exportData,
   getProgress,
-  logout,
-  me,
   putBreaks,
   putOverride,
 } from "./api/client";
 import { saveQueue } from "./api/saveQueue";
-import { Login } from "./components/Login";
 import { ExerciseCard } from "./components/ExerciseCard";
 import { RestTimer, type RestTimerHandle } from "./components/RestTimer";
 import { useWakeLock } from "./hooks/useWakeLock";
@@ -44,7 +40,7 @@ type Tab = "today" | "week" | "notes" | "settings";
 const typedPlan = applyPlanLayout(plan as Plan);
 
 export default function App() {
-  const [authed, setAuthed] = useState<boolean | null>(null);
+  const authed = true;
   const [tab, setTab] = useState<Tab>("today");
   const [saveStatus, setSaveStatus] = useState<"idle" | "saving" | "saved" | "error">("idle");
   const [week, setWeek] = useState(1);
@@ -71,12 +67,6 @@ export default function App() {
   useWakeLock(authed === true && tab === "today");
 
   useEffect(() => saveQueue.subscribe(setSaveStatus), []);
-
-  useEffect(() => {
-    me()
-      .then(() => setAuthed(true))
-      .catch(() => setAuthed(false));
-  }, []);
 
   const today = useMemo(() => resolveToday(typedPlan, new Date(), breaks), [breaks]);
 
@@ -116,8 +106,8 @@ export default function App() {
         const others = prev.filter((s) => s.week !== w && s.week !== w - 1);
         return [...others, ...data.sets, ...prevSets];
       });
-    } catch (err) {
-      if (err instanceof AuthError) setAuthed(false);
+    } catch {
+      /* wyniki zostają z poprzedniego wczytania */
     } finally {
       setLoading(false);
     }
@@ -227,9 +217,8 @@ export default function App() {
     try {
       await putOverride(override);
       setSaveStatus("saved");
-    } catch (err) {
-      if (err instanceof AuthError) setAuthed(false);
-      else setSaveStatus("error");
+    } catch {
+      setSaveStatus("error");
     }
   }
 
@@ -251,9 +240,8 @@ export default function App() {
         exercise_order: exerciseOrder,
       });
       setSaveStatus("saved");
-    } catch (err) {
-      if (err instanceof AuthError) setAuthed(false);
-      else setSaveStatus("error");
+    } catch {
+      setSaveStatus("error");
     }
   }
 
@@ -306,13 +294,6 @@ export default function App() {
     a.download = format === "json" ? "spkp-wyniki.json" : "spkp-wyniki.csv";
     a.click();
     URL.revokeObjectURL(url);
-  }
-
-  if (authed === null) {
-    return <div className="empty">Ładowanie…</div>;
-  }
-  if (!authed) {
-    return <Login onSuccess={() => setAuthed(true)} />;
   }
 
   const saveLabel =
@@ -523,15 +504,6 @@ export default function App() {
             <button type="button" onClick={() => void download("csv")}>
               Pobierz kopię (CSV)
             </button>
-            <button
-              type="button"
-              onClick={async () => {
-                await logout();
-                setAuthed(false);
-              }}
-            >
-              Wyloguj
-            </button>
           </div>
           <h3 style={{ marginTop: "1.25rem" }}>Przerwy w planie</h3>
           <p className="muted">
@@ -613,9 +585,8 @@ export default function App() {
                   setBreaks(saved);
                   setBreakDraft(saved);
                   setSaveStatus("saved");
-                } catch (err) {
-                  if (err instanceof AuthError) setAuthed(false);
-                  else setSaveStatus("error");
+                } catch {
+                  setSaveStatus("error");
                 }
               }}
             >

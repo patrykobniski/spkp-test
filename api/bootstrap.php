@@ -399,19 +399,6 @@ function request_token(): string
 
 function require_auth(): void
 {
-    $token = request_token();
-    if ($token === '') {
-        json_out(401, ['error' => 'unauthorized']);
-    }
-    $stmt = db()->prepare('SELECT expires_at FROM sessions WHERE token = ?');
-    $stmt->execute([$token]);
-    $row = $stmt->fetch();
-    if (!$row || (int)$row['expires_at'] < time()) {
-        if ($row) {
-            db()->prepare('DELETE FROM sessions WHERE token = ?')->execute([$token]);
-        }
-        json_out(401, ['error' => 'unauthorized']);
-    }
     $method = $_SERVER['REQUEST_METHOD'] ?? 'GET';
     if (in_array($method, ['POST', 'PUT', 'DELETE', 'PATCH'], true)) {
         $hdr = $_SERVER['HTTP_X_REQUESTED_WITH'] ?? '';

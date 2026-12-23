@@ -203,16 +203,6 @@ function requestToken(req) {
 }
 
 function requireAuth(req, res) {
-  const token = requestToken(req);
-  if (!token || !sessions.has(token)) {
-    json(res, 401, { error: "unauthorized" });
-    return false;
-  }
-  if (Date.now() > sessions.get(token)) {
-    sessions.delete(token);
-    json(res, 401, { error: "unauthorized" });
-    return false;
-  }
   const method = req.method || "GET";
   if (["POST", "PUT", "DELETE", "PATCH"].includes(method)) {
     if (req.headers["x-requested-with"] !== "dziennik-spkp") {

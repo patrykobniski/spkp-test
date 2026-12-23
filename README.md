@@ -17,7 +17,7 @@ npm run dev
 
 - Aplikacja: http://127.0.0.1:5173/
 - API: http://127.0.0.1:8787/ (lokalnie JSON w `server/data/progress.json`; na hostingu PHP + SQLite)
-- Hasło domyślne: `spkp` (zmień przez `SPKP_PASSWORD`)
+- Aplikacja otwiera się bez hasła.
 
 ```bash
 npm test
@@ -27,15 +27,9 @@ npm run build
 ## Konfiguracja PHP (produkcja)
 
 1. Skopiuj `api/config.example.php` → `api/config.php` na serwerze (nie commituj).
-2. Wygeneruj hash hasła:
-
-```bash
-php -r "echo password_hash('twoje-haslo', PASSWORD_DEFAULT), PHP_EOL;"
-```
-
-3. Ustaw `sqlite_path` poza katalogiem publicznym, np. `../storage/progress.sqlite`.
-4. Wrzuć zawartość `dist/` do katalogu WWW oraz folder `api/`.
-5. Upewnij się, że `storage/` nie jest dostępne z sieci (jest `.htaccess`).
+2. Ustaw `sqlite_path` poza katalogiem publicznym, np. `../storage/progress.sqlite`.
+3. Wrzuć zawartość `dist/` do katalogu WWW oraz folder `api/`.
+4. Upewnij się, że `storage/` nie jest dostępne z sieci (jest `.htaccess`).
 
 ### Struktura na FTP (przykład)
 
