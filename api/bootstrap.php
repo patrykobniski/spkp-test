@@ -18,13 +18,13 @@ function app_config(): array
     return $cfg;
 }
 
-function backup_sqlite_before_migrate(string $path): void
+function backup_sqlite_before_migrate(string $path, string $suffix = ''): void
 {
     if (!is_file($path)) {
         return;
     }
     $stamp = date('Ymd');
-    $bak = $path . '.bak-' . $stamp;
+    $bak = $path . '.bak-' . $stamp . $suffix;
     if (is_file($bak)) {
         return;
     }
@@ -88,6 +88,111 @@ function seed_plan_overrides(PDO $pdo): void
         ]);
     }
     meta_set($pdo, 'seed_week10_return', '1');
+}
+
+function migrate_layout_v2(PDO $pdo, string $sqlitePath): void
+{
+    if (meta_get($pdo, 'seed_layout_v2') === '1') {
+        return;
+    }
+    backup_sqlite_before_migrate($sqlitePath, '-przed-ukladem');
+    $pdo->prepare(
+        'DELETE FROM plan_overrides WHERE week = 10 AND day_index = 0 AND exercise_order IN (8, 9)'
+    )->execute();
+    $seedPath = __DIR__ . '/plan-overrides-seed.json';
+    if (is_file($seedPath)) {
+        $raw = file_get_contents($seedPath);
+        $rows = is_string($raw) ? json_decode($raw, true) : null;
+        if (is_array($rows)) {
+            $now = gmdate('c');
+            $stmt = $pdo->prepare(
+                'INSERT INTO plan_overrides
+                  (week, day_index, exercise_order, planned_sets, hint, badge, updated_at)
+                 VALUES (?, ?, ?, ?, ?, ?, ?)
+                 ON CONFLICT(week, day_index, exercise_order) DO UPDATE SET
+                  planned_sets=excluded.planned_sets,
+                  hint=excluded.hint,
+                  badge=excluded.badge,
+                  updated_at=excluded.updated_at'
+            );
+            foreach ($rows as $row) {
+                if (!is_array($row)) {
+                    continue;
+                }
+                $stmt->execute([
+                    (int)($row['week'] ?? 0),
+                    (int)($row['day_index'] ?? 0),
+                    (int)($row['exercise_order'] ?? 0),
+                    json_encode($row['planned_sets'] ?? [], JSON_UNESCAPED_UNICODE),
+                    $row['hint'] ?? null,
+                    $row['badge'] ?? null,
+                    $now,
+                ]);
+            }
+        }
+    }
+    meta_set($pdo, 'seed_layout_v2', '1');
+}
+
+function ensure_override_name_column(PDO $pdo): void
+{
+    $cols = $pdo->query('PRAGMA table_info(plan_overrides)')->fetchAll();
+    foreach ($cols as $col) {
+        if (($col['name'] ?? '') === 'name') {
+            return;
+        }
+    }
+    $pdo->exec('ALTER TABLE plan_overrides ADD COLUMN name TEXT');
+}
+
+function migrate_jump_7b(PDO $pdo, string $sqlitePath): void
+{
+    if (meta_get($pdo, 'seed_jump_7b') === '1') {
+        return;
+    }
+    backup_sqlite_before_migrate($sqlitePath, '-przed-plan-a');
+    ensure_override_name_column($pdo);
+    $seedPath = __DIR__ . '/plan-overrides-seed.json';
+    if (is_file($seedPath)) {
+        $raw = file_get_contents($seedPath);
+        $rows = is_string($raw) ? json_decode($raw, true) : null;
+        if (is_array($rows)) {
+            $now = gmdate('c');
+            $stmt = $pdo->prepare(
+                'INSERT INTO plan_overrides
+                  (week, day_index, exercise_order, planned_sets, hint, badge, name, updated_at)
+                 VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+                 ON CONFLICT(week, day_index, exercise_order) DO UPDATE SET
+                  planned_sets=excluded.planned_sets,
+                  hint=excluded.hint,
+                  badge=excluded.badge,
+                  name=excluded.name,
+                  updated_at=excluded.updated_at'
+            );
+            foreach ($rows as $row) {
+                if (!is_array($row)) {
+                    continue;
+                }
+                $week = (int)($row['week'] ?? 0);
+                $day = (int)($row['day_index'] ?? 0);
+                $order = (int)($row['exercise_order'] ?? 0);
+                if (!($week >= 10 && $week <= 12 && $day === 2 && $order === 72)) {
+                    continue;
+                }
+                $stmt->execute([
+                    $week,
+                    $day,
+                    $order,
+                    json_encode($row['planned_sets'] ?? [], JSON_UNESCAPED_UNICODE),
+                    $row['hint'] ?? null,
+                    $row['badge'] ?? null,
+                    $row['name'] ?? null,
+                    $now,
+                ]);
+            }
+        }
+    }
+    meta_set($pdo, 'seed_jump_7b', '1');
 }
 
 function seed_plan_breaks(PDO $pdo): void
@@ -168,6 +273,7 @@ CREATE TABLE IF NOT EXISTS plan_overrides (
   planned_sets TEXT NOT NULL,
   hint TEXT,
   badge TEXT,
+  name TEXT,
   updated_at TEXT NOT NULL,
   PRIMARY KEY (week, day_index, exercise_order)
 );
@@ -186,13 +292,15 @@ CREATE TABLE IF NOT EXISTS app_meta (
 SQL);
     seed_plan_breaks($pdo);
     seed_plan_overrides($pdo);
+    migrate_layout_v2($pdo, $path);
+    migrate_jump_7b($pdo, $path);
     return $pdo;
 }
 
 function fetch_overrides(PDO $pdo): array
 {
     $rows = $pdo->query(
-        'SELECT week, day_index, exercise_order, planned_sets, hint, badge, updated_at
+        'SELECT week, day_index, exercise_order, planned_sets, hint, badge, name, updated_at
          FROM plan_overrides ORDER BY week, day_index, exercise_order'
     )->fetchAll();
     foreach ($rows as &$r) {

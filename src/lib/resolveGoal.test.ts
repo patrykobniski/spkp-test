@@ -12,6 +12,13 @@ describe("parseMaxSeed", () => {
     expect(parseMaxSeed("MAX (N)")).toEqual({ letter: "N" });
     expect(parseMaxSeed("MAX")).toEqual({ letter: "M" });
     expect(parseMaxSeed("MAX w 2 min (minutnik)")).toBeNull();
+    expect(parseMaxSeed("MAX (P)")).toEqual({ letter: "N" });
+    expect(parseMaxSeed("MAX (Q)")).toEqual({ letter: "N" });
+    expect(parseMaxSeed("MAX (R)")).toEqual({ letter: "N" });
+    expect(parseMaxSeed("MAX pompek na poręczach (cel 33+)")).toEqual({
+      letter: "N",
+    });
+    expect(parseMaxSeed("MAX w 2 min (minutnik), cel 100 i więcej")).toBeNull();
   });
 });
 

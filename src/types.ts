@@ -8,6 +8,7 @@ export type Exercise = {
   singleResult: boolean;
   plannedSets: string[];
   hints: string[];
+  sessionNote?: string;
 };
 
 export type PlanDay = {
@@ -44,6 +45,7 @@ export type PlanOverride = {
   planned_sets: string[];
   hint: string | null;
   badge: string | null;
+  name?: string | null;
   updated_at?: string;
 };
 

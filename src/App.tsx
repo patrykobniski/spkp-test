@@ -22,6 +22,7 @@ import {
   lastWeightPlaceholder,
 } from "./lib/progress";
 import { applyDayOverrides } from "./lib/overrides";
+import { applyPlanLayout } from "./lib/planLayout";
 import {
   DEFAULT_BREAKS,
   formatDayMonth,
@@ -40,7 +41,7 @@ import type {
 
 type Tab = "today" | "week" | "notes" | "settings";
 
-const typedPlan = plan as Plan;
+const typedPlan = applyPlanLayout(plan as Plan);
 
 export default function App() {
   const [authed, setAuthed] = useState<boolean | null>(null);

@@ -16,9 +16,16 @@ export function maxKey(letter: "M" | "N" | "O", family: "pompki" | "podciaganie"
 export function parseMaxSeed(planned: string): { letter: "M" | "N" | "O" } | null {
   const t = planned.trim();
   if (/^MAX\s+w\b/i.test(t)) return null;
-  const m = t.match(/^MAX(?:\s*\(([MNO])\))?$/i);
+  // Tygodnie 16/20/24: test pompek zapisuje N, z którego liczą się kolejne cele.
+  if (/^MAX\s+pompek\b/i.test(t)) return { letter: "N" };
+  const m = t.match(/^MAX(?:\s*\(([MNOPQR])\))?$/i);
   if (!m) return null;
-  if (m[1]) return { letter: m[1].toUpperCase() as "M" | "N" | "O" };
+  if (m[1]) {
+    const raw = m[1].toUpperCase();
+    // Sesje P/Q/R w opcji A nadpisują N (hint: „N = Twój max z sesji P/Q”).
+    if (raw === "P" || raw === "Q" || raw === "R") return { letter: "N" };
+    return { letter: raw as "M" | "N" | "O" };
+  }
   // Bare "MAX" — pull-up session 14 → M
   return { letter: "M" };
 }

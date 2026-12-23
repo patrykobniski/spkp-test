@@ -97,14 +97,25 @@ try {
             json_out(400, ['error' => 'planned_sets_required']);
         }
         $now = gmdate('c');
+        $existing = db()->prepare(
+            'SELECT name FROM plan_overrides WHERE week=? AND day_index=? AND exercise_order=?'
+        );
+        $existing->execute([
+            (int)$b['week'],
+            (int)$b['day_index'],
+            (int)$b['exercise_order'],
+        ]);
+        $prev = $existing->fetch();
+        $name = array_key_exists('name', $b) ? ($b['name'] ?: null) : ($prev['name'] ?? null);
         db()->prepare(
             'INSERT INTO plan_overrides
-              (week, day_index, exercise_order, planned_sets, hint, badge, updated_at)
-             VALUES (?, ?, ?, ?, ?, ?, ?)
+              (week, day_index, exercise_order, planned_sets, hint, badge, name, updated_at)
+             VALUES (?, ?, ?, ?, ?, ?, ?, ?)
              ON CONFLICT(week, day_index, exercise_order) DO UPDATE SET
               planned_sets=excluded.planned_sets,
               hint=excluded.hint,
               badge=excluded.badge,
+              name=excluded.name,
               updated_at=excluded.updated_at'
         )->execute([
             (int)$b['week'],
@@ -113,6 +124,7 @@ try {
             json_encode(array_values($sets), JSON_UNESCAPED_UNICODE),
             $b['hint'] ?? null,
             $b['badge'] ?? null,
+            $name,
             $now,
         ]);
         json_out(200, ['ok' => true]);

@@ -74,6 +74,56 @@ function ensureMeta(store) {
     store.meta.seed_week10_return = "1";
     changed = true;
   }
+  if (store.meta.seed_layout_v2 !== "1") {
+    if (fs.existsSync(storePath)) {
+      const bak = `${storePath}.bak-przed-ukladem`;
+      if (!fs.existsSync(bak)) fs.copyFileSync(storePath, bak);
+    }
+    store.overrides = (store.overrides || []).filter(
+      (o) => !(o.week === 10 && o.day_index === 0 && (o.exercise_order === 8 || o.exercise_order === 9)),
+    );
+    const byKey = new Map(store.overrides.map((o) => [overrideKey(o), o]));
+    for (const row of loadSeedOverrides()) {
+      byKey.set(overrideKey(row), {
+        week: row.week,
+        day_index: row.day_index,
+        exercise_order: row.exercise_order,
+        planned_sets: row.planned_sets,
+        hint: row.hint ?? null,
+        badge: row.badge ?? null,
+        updated_at: new Date().toISOString(),
+      });
+    }
+    store.overrides = [...byKey.values()];
+    store.meta.seed_layout_v2 = "1";
+    changed = true;
+  }
+  if (store.meta.seed_jump_7b !== "1") {
+    if (fs.existsSync(storePath)) {
+      const bak = `${storePath}.bak-przed-plan-a`;
+      if (!fs.existsSync(bak)) fs.copyFileSync(storePath, bak);
+    }
+    const byKey = new Map((store.overrides || []).map((o) => [overrideKey(o), o]));
+    for (const row of loadSeedOverrides()) {
+      if (!(row.week >= 10 && row.week <= 12 && row.day_index === 2 && row.exercise_order === 72)) {
+        continue;
+      }
+      const prev = byKey.get(overrideKey(row));
+      byKey.set(overrideKey(row), {
+        week: row.week,
+        day_index: row.day_index,
+        exercise_order: row.exercise_order,
+        planned_sets: row.planned_sets,
+        hint: row.hint ?? null,
+        badge: row.badge ?? null,
+        name: row.name ?? prev?.name ?? null,
+        updated_at: new Date().toISOString(),
+      });
+    }
+    store.overrides = [...byKey.values()];
+    store.meta.seed_jump_7b = "1";
+    changed = true;
+  }
   return changed;
 }
 
@@ -273,6 +323,7 @@ const server = http.createServer(async (req, res) => {
       if (!requireAuth(req, res)) return;
       const body = await readBody(req);
       const store = loadStore();
+      const prev = (store.overrides || []).find((o) => overrideKey(o) === overrideKey(body));
       const next = {
         week: Number(body.week),
         day_index: Number(body.day_index),
@@ -280,6 +331,9 @@ const server = http.createServer(async (req, res) => {
         planned_sets: Array.isArray(body.planned_sets) ? body.planned_sets : [],
         hint: body.hint ?? null,
         badge: body.badge ?? null,
+        name: Object.prototype.hasOwnProperty.call(body, "name")
+          ? body.name ?? null
+          : prev?.name ?? null,
         updated_at: new Date().toISOString(),
       };
       if (next.planned_sets.length === 0) {

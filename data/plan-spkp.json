@@ -6531,6 +6531,6511 @@
      ]
     }
    ]
+  },
+  {
+   "week": 13,
+   "flags": [],
+   "days": [
+    {
+     "dayIndex": 0,
+     "dayName": "Poniedziałek",
+     "title": "TRENING I (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Dynamiczne podrzuty sztangi z ziemi",
+       "videos": [
+        {
+         "label": "podrzuty sztangi",
+         "url": "https://www.youtube.com/watch?v=LtoksZKesMA"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "19 powt.",
+        "19 powt.",
+        "19 powt.",
+        "19 powt.",
+        "19 powt."
+       ],
+       "hints": [
+        "Ciężar z początku cyklu, tempo szybkie i kontrolowane."
+       ]
+      },
+      {
+       "order": 2,
+       "name": "2. Pompki na poręczach",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "8+2",
+        "N−4+4",
+        "N−5+5"
+       ],
+       "hints": [
+        "N = Twój max z sesji O (tydzień 12)",
+        "Cel w tygodniu 24: 33 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3a. Wbiegi na step — jak najszybciej, na każdą nogę + 3b. Skip A w miejscu",
+       "videos": [
+        {
+         "label": "wbiegi na step",
+         "url": "https://www.youtube.com/shorts/R8W8DA4jqvI"
+        },
+        {
+         "label": "skip A",
+         "url": "https://www.youtube.com/watch?v=qAJ9dNuI10g&list=PLfOrXacPgBr8&index=12"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "3a 40 s na nogę · 3b 30 s",
+        "3a 40 s na nogę · 3b 30 s",
+        "3a 40 s na nogę · 3b 30 s",
+        "3a 40 s na nogę · 3b 30 s",
+        "3a 40 s na nogę · 3b 30 s"
+       ],
+       "hints": []
+      },
+      {
+       "order": 4,
+       "name": "4. Przysiad ze sztangą w tempie 3201*",
+       "videos": [
+        {
+         "label": "przysiad w tempie 3201",
+         "url": "https://www.youtube.com/watch?v=sS57fFc58F0&list=PLfOrXacPgBr8&index=6"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "10 powt.",
+        "10 powt.",
+        "10 powt."
+       ],
+       "hints": [
+        "Jeśli uda się 10x w każdej serii — dołóż ciężar."
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5. Ściąganie drążka wyciągu górnego nachwytem DO BRODY",
+       "videos": [
+        {
+         "label": "ściąganie drążka",
+         "url": "https://www.youtube.com/watch?v=goC4lOiyEPM&list=PLfOrXacPgBr8&index=14"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "20 powt.",
+        "20 powt.",
+        "20 powt."
+       ],
+       "hints": [
+        "Jeśli uda się 20x — dołóż obciążenie na następnym treningu."
+       ]
+      },
+      {
+       "order": 6,
+       "name": "6. Brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "85 w 2 min (minutnik)",
+        "88"
+       ],
+       "hints": [
+        "Cel w tygodniu 24: 100 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 7,
+       "name": "7. Spacer farmera (zamiast sanek)",
+       "videos": [
+        {
+         "label": "sanki",
+         "url": "https://www.youtube.com/watch?v=OaA1GaEC28U&list=PLfOrXacPgBr8&index=4"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "40 s",
+        "40 s",
+        "40 s",
+        "40 s",
+        "40 s"
+       ],
+       "hints": [
+        "Dwa hantle lub kettle: ciężko, ale z prostymi plecami."
+       ]
+      }
+     ]
+    },
+    {
+     "dayIndex": 1,
+     "dayName": "Wtorek",
+     "title": "BASEN I + BIEG I + PODCIĄGANIE",
+     "notes": [
+      "Odpoczynek: po 50 m 30–45 s · po 100 m 45–60 s · po 200 m 60–90 s. Jeśli 100 m ciągiem jest za trudne — 2 × 50 m z przerwą 15–20 s (tak samo z dłuższymi odcinkami).",
+      "Bieg wieczorem, osobną sesją: 3–5 min marszu i truchtu, mobilizacja bioder i stawów skokowych, po biegu 2–3 min marszu. Podciąganie zaraz po biegu."
+     ],
+     "warmupVideo": null,
+     "exercises": [
+      {
+       "order": 1,
+       "name": "Basen I — tydzień 13",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "4 x 50 m + 6 x 100 m"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "WIECZOREM: Bieg I (spokojny)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "40 min spokojnego biegu"
+       ],
+       "hints": [
+        "Tętno ok. 60–70% HRmax, możesz swobodnie rozmawiać. Osobna sesja, nie zaraz po basenie."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "Po biegu: podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "3x+2x",
+        "N+1",
+        "N"
+       ],
+       "hints": [
+        "N = Twój max z sesji O (tydzień 12)"
+       ]
+      },
+      {
+       "order": 4,
+       "name": "Po basenie, w domu: brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "85 w 2 min (minutnik)",
+        "88"
+       ],
+       "hints": []
+      }
+     ]
+    },
+    {
+     "dayIndex": 2,
+     "dayName": "Środa",
+     "title": "TRENING II (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Wykroki dynamiczne",
+       "videos": [
+        {
+         "label": "wykroki dynamiczne",
+         "url": "https://www.youtube.com/watch?v=3Wq20JQA2Cw&list=PLfOrXacPgBr8&index=13"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "16 powt. na nogę",
+        "16 powt. na nogę",
+        "16 powt. na nogę",
+        "16 powt. na nogę",
+        "16 powt. na nogę"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "2. Wyciskanie sztangi na ławce",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "4 × 62,5 kg",
+        "4 × 62,5 kg",
+        "4 × 62,5 kg"
+       ],
+       "hints": [
+        "rozgrzewka: gryf, 30–40 kg, dalej po 2–3 powt. co 5–10 kg"
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3. Rzut wall ball o ścianę z przysiadem",
+       "videos": [
+        {
+         "label": "wall ball",
+         "url": "https://www.youtube.com/shorts/WGM7FjbDJUA"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "14 powt.",
+        "14 powt.",
+        "14 powt.",
+        "14 powt.",
+        "14 powt."
+       ],
+       "hints": []
+      },
+      {
+       "order": 4,
+       "name": "4. Podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "3x+2x",
+        "N",
+        "N−1"
+       ],
+       "hints": [
+        "N = Twój max z sesji O (tydzień 12)"
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5a. Deska + 5b. Swing z kettlem",
+       "videos": [
+        {
+         "label": "deska",
+         "url": "https://www.youtube.com/shorts/FR8qYjA8pKQ"
+        },
+        {
+         "label": "swing z kettlem",
+         "url": "https://www.youtube.com/watch?v=4Dci3QRdX64&list=PLfOrXacPgBr8&index=7"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "5a 55 s · 5b 50 s",
+        "5a 55 s · 5b 50 s",
+        "5a 55 s · 5b 50 s",
+        "5a 55 s · 5b 50 s",
+        "5a 55 s · 5b 50 s"
+       ],
+       "hints": []
+      },
+      {
+       "order": 6,
+       "name": "6. Uginanie ramion z drążkiem wyciągu dolnego",
+       "videos": [
+        {
+         "label": "uginanie ramion",
+         "url": "https://www.youtube.com/watch?v=Vm-FATb2EMQ&list=PLfOrXacPgBr8&index=11"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "20 powt.",
+        "20 powt.",
+        "20 powt."
+       ],
+       "hints": [
+        "Jeśli uda się wszystkie powtórzenia — dołóż ciężar na następnym treningu."
+       ]
+      },
+      {
+       "order": 7,
+       "name": "7. Wyskok jednonóż z boxa / ławki",
+       "videos": [
+        {
+         "label": "wyskok jednonóż",
+         "url": "https://www.youtube.com/watch?v=ftndpO2gblI"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "14 powt. na nogę",
+        "14 powt. na nogę",
+        "14 powt. na nogę",
+        "14 powt. na nogę",
+        "14 powt. na nogę"
+       ],
+       "hints": [
+        "Ten sam podest co w poprzednich tygodniach, kontroluj lądowanie."
+       ]
+      }
+     ]
+    },
+    {
+     "dayIndex": 3,
+     "dayName": "Czwartek",
+     "title": "BASEN II + BIEG II",
+     "notes": [
+      "Odpoczynek: po 50 m 30–45 s · po 100 m 45–60 s · po 200 m 60–90 s. Jeśli 100 m ciągiem jest za trudne — 2 × 50 m z przerwą 15–20 s (tak samo z dłuższymi odcinkami)."
+     ],
+     "warmupVideo": null,
+     "exercises": [
+      {
+       "order": 1,
+       "name": "Basen II — tydzień 13",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "2 x 50 m + 4 x 100 m + 2 x 200 m"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "WIECZOREM: Bieg II (interwały)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "5 x 4 min szybko / 2 min truchtu"
+       ],
+       "hints": [
+        "Rozgrzewka 3–5 min truchtu, po biegu 2–3 min marszu. Osobna sesja, nie zaraz po basenie."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "Po basenie, w domu: brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "85 w 2 min (minutnik)",
+        "88"
+       ],
+       "hints": []
+      }
+     ]
+    },
+    {
+     "dayIndex": 4,
+     "dayName": "Piątek",
+     "title": "TRENING III (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "3x+2x",
+        "N+1",
+        "N +5x"
+       ],
+       "hints": [
+        "N = Twój max z sesji O (tydzień 12)"
+       ]
+      },
+      {
+       "order": 2,
+       "name": "2. Wyciskanie sztangi",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "9 × 52,5 kg",
+        "9 × 52,5 kg",
+        "9 × 52,5 kg"
+       ],
+       "hints": [
+        "rozgrzewka: gryf, 30–40 kg, dalej po 2–3 powt. co 5–10 kg"
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3. Wejścia na skrzynię z ciężarem (krążek 20 kg)",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "30 s wejścia bez ciężaru",
+        "41 wejść w 2 min z ciężarem (krążek 20 kg)",
+        "43 wejść w 2 min z ciężarem"
+       ],
+       "hints": [
+        "Podest 50 cm. Cel w tygodniu 24: 47 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "4. Podciąganie na maszynie z odciążeniem",
+       "videos": [
+        {
+         "label": "podciąganie na maszynie",
+         "url": "https://www.youtube.com/shorts/WLzut1ZxxTY"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Gdy zrobisz wszystkie powtórzenia — zmniejsz ciężar odciążenia."
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5. Brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "85 w 2 min (minutnik)",
+        "88"
+       ],
+       "hints": []
+      },
+      {
+       "order": 6,
+       "name": "6. Pompki na poręczach",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "8+2",
+        "N−4+4",
+        "N−5+5"
+       ],
+       "hints": [
+        "N = Twój max z sesji O (tydzień 12)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 14,
+   "flags": [],
+   "days": [
+    {
+     "dayIndex": 0,
+     "dayName": "Poniedziałek",
+     "title": "TRENING I (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Dynamiczne podrzuty sztangi z ziemi",
+       "videos": [
+        {
+         "label": "podrzuty sztangi",
+         "url": "https://www.youtube.com/watch?v=LtoksZKesMA"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "21 powt.",
+        "21 powt.",
+        "21 powt.",
+        "21 powt.",
+        "21 powt."
+       ],
+       "hints": [
+        "Ciężar z początku cyklu, tempo szybkie i kontrolowane."
+       ]
+      },
+      {
+       "order": 2,
+       "name": "2. Pompki na poręczach",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "8+2",
+        "N−4+4",
+        "N−5+5"
+       ],
+       "hints": [
+        "N = Twój max z sesji O (tydzień 12)",
+        "Cel w tygodniu 24: 33 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3a. Wbiegi na step — jak najszybciej, na każdą nogę + 3b. Skip A w miejscu",
+       "videos": [
+        {
+         "label": "wbiegi na step",
+         "url": "https://www.youtube.com/shorts/R8W8DA4jqvI"
+        },
+        {
+         "label": "skip A",
+         "url": "https://www.youtube.com/watch?v=qAJ9dNuI10g&list=PLfOrXacPgBr8&index=12"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "3a 45 s na nogę · 3b 35 s",
+        "3a 45 s na nogę · 3b 35 s",
+        "3a 45 s na nogę · 3b 35 s",
+        "3a 45 s na nogę · 3b 35 s",
+        "3a 45 s na nogę · 3b 35 s"
+       ],
+       "hints": []
+      },
+      {
+       "order": 4,
+       "name": "4. Przysiad ze sztangą w tempie 3201*",
+       "videos": [
+        {
+         "label": "przysiad w tempie 3201",
+         "url": "https://www.youtube.com/watch?v=sS57fFc58F0&list=PLfOrXacPgBr8&index=6"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "10 powt.",
+        "10 powt.",
+        "10 powt."
+       ],
+       "hints": [
+        "Jeśli uda się 10x w każdej serii — dołóż ciężar."
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5. Ściąganie drążka wyciągu górnego nachwytem DO BRODY",
+       "videos": [
+        {
+         "label": "ściąganie drążka",
+         "url": "https://www.youtube.com/watch?v=goC4lOiyEPM&list=PLfOrXacPgBr8&index=14"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "20 powt.",
+        "20 powt.",
+        "20 powt."
+       ],
+       "hints": [
+        "Jeśli uda się 20x — dołóż obciążenie na następnym treningu."
+       ]
+      },
+      {
+       "order": 6,
+       "name": "6. Brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "86 w 2 min (minutnik)",
+        "89"
+       ],
+       "hints": [
+        "Cel w tygodniu 24: 100 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 7,
+       "name": "7. Spacer farmera (zamiast sanek)",
+       "videos": [
+        {
+         "label": "sanki",
+         "url": "https://www.youtube.com/watch?v=OaA1GaEC28U&list=PLfOrXacPgBr8&index=4"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "45 s",
+        "45 s",
+        "45 s",
+        "45 s",
+        "45 s"
+       ],
+       "hints": [
+        "Dwa hantle lub kettle: ciężko, ale z prostymi plecami."
+       ]
+      }
+     ]
+    },
+    {
+     "dayIndex": 1,
+     "dayName": "Wtorek",
+     "title": "BASEN I + BIEG I + PODCIĄGANIE",
+     "notes": [
+      "Odpoczynek: po 50 m 30–45 s · po 100 m 45–60 s · po 200 m 60–90 s. Jeśli 100 m ciągiem jest za trudne — 2 × 50 m z przerwą 15–20 s (tak samo z dłuższymi odcinkami).",
+      "Bieg wieczorem, osobną sesją: 3–5 min marszu i truchtu, mobilizacja bioder i stawów skokowych, po biegu 2–3 min marszu. Podciąganie zaraz po biegu."
+     ],
+     "warmupVideo": null,
+     "exercises": [
+      {
+       "order": 1,
+       "name": "Basen I — tydzień 14",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "4 x 50 m + 7 x 100 m"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "Nurkowanie pod wodą (po basenie)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "2 x 12 m pod wodą, przerwa 90 s"
+       ],
+       "hints": [
+        "Nurkowanie tylko w obecności partnera lub ratownika, bez wcześniejszej hiperwentylacji. Przerwa 90 s, nie przekraczaj dystansu, który robisz czysto."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "WIECZOREM: Bieg I (spokojny)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "40–45 min spokojnego biegu"
+       ],
+       "hints": [
+        "Tętno ok. 60–70% HRmax, możesz swobodnie rozmawiać. Osobna sesja, nie zaraz po basenie."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "Po biegu: podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "3x+2x",
+        "N+1",
+        "N"
+       ],
+       "hints": [
+        "N = Twój max z sesji O (tydzień 12)"
+       ]
+      },
+      {
+       "order": 5,
+       "name": "Po basenie, w domu: brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "86 w 2 min (minutnik)",
+        "89"
+       ],
+       "hints": []
+      }
+     ]
+    },
+    {
+     "dayIndex": 2,
+     "dayName": "Środa",
+     "title": "TRENING II (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Wykroki dynamiczne",
+       "videos": [
+        {
+         "label": "wykroki dynamiczne",
+         "url": "https://www.youtube.com/watch?v=3Wq20JQA2Cw&list=PLfOrXacPgBr8&index=13"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "18 powt. na nogę",
+        "18 powt. na nogę",
+        "18 powt. na nogę",
+        "18 powt. na nogę",
+        "18 powt. na nogę"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "2. Wyciskanie sztangi na ławce",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "3 × 65 kg",
+        "3 × 65 kg",
+        "3 × 65 kg"
+       ],
+       "hints": [
+        "rozgrzewka: gryf, 30–40 kg, dalej po 2–3 powt. co 5–10 kg"
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3. Rzut wall ball o ścianę z przysiadem",
+       "videos": [
+        {
+         "label": "wall ball",
+         "url": "https://www.youtube.com/shorts/WGM7FjbDJUA"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "16 powt.",
+        "16 powt.",
+        "16 powt.",
+        "16 powt.",
+        "16 powt."
+       ],
+       "hints": []
+      },
+      {
+       "order": 4,
+       "name": "4. Podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "3x+2x",
+        "N",
+        "N−1"
+       ],
+       "hints": [
+        "N = Twój max z sesji O (tydzień 12)"
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5a. Deska + 5b. Swing z kettlem",
+       "videos": [
+        {
+         "label": "deska",
+         "url": "https://www.youtube.com/shorts/FR8qYjA8pKQ"
+        },
+        {
+         "label": "swing z kettlem",
+         "url": "https://www.youtube.com/watch?v=4Dci3QRdX64&list=PLfOrXacPgBr8&index=7"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "5a 60 s · 5b 55 s",
+        "5a 60 s · 5b 55 s",
+        "5a 60 s · 5b 55 s",
+        "5a 60 s · 5b 55 s",
+        "5a 60 s · 5b 55 s"
+       ],
+       "hints": []
+      },
+      {
+       "order": 6,
+       "name": "6. Uginanie ramion z drążkiem wyciągu dolnego",
+       "videos": [
+        {
+         "label": "uginanie ramion",
+         "url": "https://www.youtube.com/watch?v=Vm-FATb2EMQ&list=PLfOrXacPgBr8&index=11"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "20 powt.",
+        "20 powt.",
+        "20 powt."
+       ],
+       "hints": [
+        "Jeśli uda się wszystkie powtórzenia — dołóż ciężar na następnym treningu."
+       ]
+      },
+      {
+       "order": 7,
+       "name": "7. Wyskok jednonóż z boxa / ławki",
+       "videos": [
+        {
+         "label": "wyskok jednonóż",
+         "url": "https://www.youtube.com/watch?v=ftndpO2gblI"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "16 powt. na nogę",
+        "16 powt. na nogę",
+        "16 powt. na nogę",
+        "16 powt. na nogę",
+        "16 powt. na nogę"
+       ],
+       "hints": [
+        "Ten sam podest co w poprzednich tygodniach, kontroluj lądowanie."
+       ]
+      }
+     ]
+    },
+    {
+     "dayIndex": 3,
+     "dayName": "Czwartek",
+     "title": "BASEN II + BIEG II",
+     "notes": [
+      "Odpoczynek: po 50 m 30–45 s · po 100 m 45–60 s · po 200 m 60–90 s. Jeśli 100 m ciągiem jest za trudne — 2 × 50 m z przerwą 15–20 s (tak samo z dłuższymi odcinkami)."
+     ],
+     "warmupVideo": null,
+     "exercises": [
+      {
+       "order": 1,
+       "name": "Basen II — tydzień 14",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "2 x 50 m + 3 x 100 m + 3 x 200 m"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "WIECZOREM: Bieg II (interwały)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "6 x 4 min szybko / 2 min truchtu"
+       ],
+       "hints": [
+        "Rozgrzewka 3–5 min truchtu, po biegu 2–3 min marszu. Osobna sesja, nie zaraz po basenie."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "Po basenie, w domu: brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "86 w 2 min (minutnik)",
+        "89"
+       ],
+       "hints": []
+      }
+     ]
+    },
+    {
+     "dayIndex": 4,
+     "dayName": "Piątek",
+     "title": "TRENING III (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "3x+2x",
+        "N+1",
+        "N +5x"
+       ],
+       "hints": [
+        "N = Twój max z sesji O (tydzień 12)"
+       ]
+      },
+      {
+       "order": 2,
+       "name": "2. Wyciskanie sztangi",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "10 × 52,5 kg",
+        "10 × 52,5 kg",
+        "10 × 52,5 kg"
+       ],
+       "hints": [
+        "rozgrzewka: gryf, 30–40 kg, dalej po 2–3 powt. co 5–10 kg"
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3. Wejścia na skrzynię z ciężarem (krążek 20 kg)",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "30 s wejścia bez ciężaru",
+        "42 wejść w 2 min z ciężarem (krążek 20 kg)",
+        "44 wejść w 2 min z ciężarem"
+       ],
+       "hints": [
+        "Podest 50 cm. Cel w tygodniu 24: 47 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "4. Podciąganie na maszynie z odciążeniem",
+       "videos": [
+        {
+         "label": "podciąganie na maszynie",
+         "url": "https://www.youtube.com/shorts/WLzut1ZxxTY"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Gdy zrobisz wszystkie powtórzenia — zmniejsz ciężar odciążenia."
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5. Brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "86 w 2 min (minutnik)",
+        "89"
+       ],
+       "hints": []
+      },
+      {
+       "order": 6,
+       "name": "6. Pompki na poręczach",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "8+2",
+        "N−4+4",
+        "N−5+5"
+       ],
+       "hints": [
+        "N = Twój max z sesji O (tydzień 12)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 15,
+   "flags": [],
+   "days": [
+    {
+     "dayIndex": 0,
+     "dayName": "Poniedziałek",
+     "title": "TRENING I (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Dynamiczne podrzuty sztangi z ziemi",
+       "videos": [
+        {
+         "label": "podrzuty sztangi",
+         "url": "https://www.youtube.com/watch?v=LtoksZKesMA"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "23 powt.",
+        "23 powt.",
+        "23 powt.",
+        "23 powt.",
+        "23 powt."
+       ],
+       "hints": [
+        "Ciężar z początku cyklu, tempo szybkie i kontrolowane."
+       ]
+      },
+      {
+       "order": 2,
+       "name": "2. Pompki na poręczach",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "8+2",
+        "N−4+4",
+        "N−5+5"
+       ],
+       "hints": [
+        "N = Twój max z sesji O (tydzień 12)",
+        "Cel w tygodniu 24: 33 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3a. Wbiegi na step — jak najszybciej, na każdą nogę + 3b. Skip A w miejscu",
+       "videos": [
+        {
+         "label": "wbiegi na step",
+         "url": "https://www.youtube.com/shorts/R8W8DA4jqvI"
+        },
+        {
+         "label": "skip A",
+         "url": "https://www.youtube.com/watch?v=qAJ9dNuI10g&list=PLfOrXacPgBr8&index=12"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "3a 50 s na nogę · 3b 40 s",
+        "3a 50 s na nogę · 3b 40 s",
+        "3a 50 s na nogę · 3b 40 s",
+        "3a 50 s na nogę · 3b 40 s",
+        "3a 50 s na nogę · 3b 40 s"
+       ],
+       "hints": []
+      },
+      {
+       "order": 4,
+       "name": "4. Przysiad ze sztangą w tempie 3201*",
+       "videos": [
+        {
+         "label": "przysiad w tempie 3201",
+         "url": "https://www.youtube.com/watch?v=sS57fFc58F0&list=PLfOrXacPgBr8&index=6"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "10 powt.",
+        "10 powt.",
+        "10 powt."
+       ],
+       "hints": [
+        "Jeśli uda się 10x w każdej serii — dołóż ciężar."
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5. Ściąganie drążka wyciągu górnego nachwytem DO BRODY",
+       "videos": [
+        {
+         "label": "ściąganie drążka",
+         "url": "https://www.youtube.com/watch?v=goC4lOiyEPM&list=PLfOrXacPgBr8&index=14"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "20 powt.",
+        "20 powt.",
+        "20 powt."
+       ],
+       "hints": [
+        "Jeśli uda się 20x — dołóż obciążenie na następnym treningu."
+       ]
+      },
+      {
+       "order": 6,
+       "name": "6. Brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "87 w 2 min (minutnik)",
+        "90"
+       ],
+       "hints": [
+        "Cel w tygodniu 24: 100 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 7,
+       "name": "7. Spacer farmera (zamiast sanek)",
+       "videos": [
+        {
+         "label": "sanki",
+         "url": "https://www.youtube.com/watch?v=OaA1GaEC28U&list=PLfOrXacPgBr8&index=4"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "50 s",
+        "50 s",
+        "50 s",
+        "50 s",
+        "50 s"
+       ],
+       "hints": [
+        "Dwa hantle lub kettle: ciężko, ale z prostymi plecami."
+       ]
+      }
+     ]
+    },
+    {
+     "dayIndex": 1,
+     "dayName": "Wtorek",
+     "title": "BASEN I + BIEG I + PODCIĄGANIE",
+     "notes": [
+      "Odpoczynek: po 50 m 30–45 s · po 100 m 45–60 s · po 200 m 60–90 s. Jeśli 100 m ciągiem jest za trudne — 2 × 50 m z przerwą 15–20 s (tak samo z dłuższymi odcinkami).",
+      "Bieg wieczorem, osobną sesją: 3–5 min marszu i truchtu, mobilizacja bioder i stawów skokowych, po biegu 2–3 min marszu. Podciąganie zaraz po biegu."
+     ],
+     "warmupVideo": null,
+     "exercises": [
+      {
+       "order": 1,
+       "name": "Basen I — tydzień 15",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "4 x 50 m + 8 x 100 m"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "Nurkowanie pod wodą (po basenie)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "2 x 15 m pod wodą, przerwa 90 s"
+       ],
+       "hints": [
+        "Nurkowanie tylko w obecności partnera lub ratownika, bez wcześniejszej hiperwentylacji. Przerwa 90 s, nie przekraczaj dystansu, który robisz czysto."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "WIECZOREM: Bieg I (spokojny)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "40 min spokojnego biegu"
+       ],
+       "hints": [
+        "Tętno ok. 60–70% HRmax, możesz swobodnie rozmawiać. Osobna sesja, nie zaraz po basenie."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "Po biegu: podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "3x+2x",
+        "N+1",
+        "N"
+       ],
+       "hints": [
+        "N = Twój max z sesji O (tydzień 12)"
+       ]
+      },
+      {
+       "order": 5,
+       "name": "Po basenie, w domu: brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "87 w 2 min (minutnik)",
+        "90"
+       ],
+       "hints": []
+      }
+     ]
+    },
+    {
+     "dayIndex": 2,
+     "dayName": "Środa",
+     "title": "TRENING II (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Wykroki dynamiczne",
+       "videos": [
+        {
+         "label": "wykroki dynamiczne",
+         "url": "https://www.youtube.com/watch?v=3Wq20JQA2Cw&list=PLfOrXacPgBr8&index=13"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "20 powt. na nogę",
+        "20 powt. na nogę",
+        "20 powt. na nogę",
+        "20 powt. na nogę",
+        "20 powt. na nogę"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "2. Wyciskanie sztangi na ławce",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "4 × 65 kg",
+        "4 × 65 kg",
+        "4 × 65 kg"
+       ],
+       "hints": [
+        "rozgrzewka: gryf, 30–40 kg, dalej po 2–3 powt. co 5–10 kg"
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3. Rzut wall ball o ścianę z przysiadem",
+       "videos": [
+        {
+         "label": "wall ball",
+         "url": "https://www.youtube.com/shorts/WGM7FjbDJUA"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "18 powt.",
+        "18 powt.",
+        "18 powt.",
+        "18 powt.",
+        "18 powt."
+       ],
+       "hints": []
+      },
+      {
+       "order": 4,
+       "name": "4. Podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "3x+2x",
+        "N",
+        "N−1"
+       ],
+       "hints": [
+        "N = Twój max z sesji O (tydzień 12)"
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5a. Deska + 5b. Swing z kettlem",
+       "videos": [
+        {
+         "label": "deska",
+         "url": "https://www.youtube.com/shorts/FR8qYjA8pKQ"
+        },
+        {
+         "label": "swing z kettlem",
+         "url": "https://www.youtube.com/watch?v=4Dci3QRdX64&list=PLfOrXacPgBr8&index=7"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "5a 65 s · 5b 60 s",
+        "5a 65 s · 5b 60 s",
+        "5a 65 s · 5b 60 s",
+        "5a 65 s · 5b 60 s",
+        "5a 65 s · 5b 60 s"
+       ],
+       "hints": []
+      },
+      {
+       "order": 6,
+       "name": "6. Uginanie ramion z drążkiem wyciągu dolnego",
+       "videos": [
+        {
+         "label": "uginanie ramion",
+         "url": "https://www.youtube.com/watch?v=Vm-FATb2EMQ&list=PLfOrXacPgBr8&index=11"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "20 powt.",
+        "20 powt.",
+        "20 powt."
+       ],
+       "hints": [
+        "Jeśli uda się wszystkie powtórzenia — dołóż ciężar na następnym treningu."
+       ]
+      },
+      {
+       "order": 7,
+       "name": "7. Wyskok jednonóż z boxa / ławki",
+       "videos": [
+        {
+         "label": "wyskok jednonóż",
+         "url": "https://www.youtube.com/watch?v=ftndpO2gblI"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "18 powt. na nogę",
+        "18 powt. na nogę",
+        "18 powt. na nogę",
+        "18 powt. na nogę",
+        "18 powt. na nogę"
+       ],
+       "hints": [
+        "Ten sam podest co w poprzednich tygodniach, kontroluj lądowanie."
+       ]
+      }
+     ]
+    },
+    {
+     "dayIndex": 3,
+     "dayName": "Czwartek",
+     "title": "BASEN II + BIEG II",
+     "notes": [
+      "Odpoczynek: po 50 m 30–45 s · po 100 m 45–60 s · po 200 m 60–90 s. Jeśli 100 m ciągiem jest za trudne — 2 × 50 m z przerwą 15–20 s (tak samo z dłuższymi odcinkami)."
+     ],
+     "warmupVideo": null,
+     "exercises": [
+      {
+       "order": 1,
+       "name": "Basen II — tydzień 15",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "2 x 50 m + 2 x 100 m + 4 x 200 m"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "WIECZOREM: Bieg II (interwały)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "3 x 6 min szybko / 3 min truchtu"
+       ],
+       "hints": [
+        "Rozgrzewka 3–5 min truchtu, po biegu 2–3 min marszu. Osobna sesja, nie zaraz po basenie."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "Po basenie, w domu: brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "87 w 2 min (minutnik)",
+        "90"
+       ],
+       "hints": []
+      }
+     ]
+    },
+    {
+     "dayIndex": 4,
+     "dayName": "Piątek",
+     "title": "TRENING III (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "3x+2x",
+        "N+1",
+        "N +5x"
+       ],
+       "hints": [
+        "N = Twój max z sesji O (tydzień 12)"
+       ]
+      },
+      {
+       "order": 2,
+       "name": "2. Wyciskanie sztangi",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "8 × 55 kg",
+        "8 × 55 kg",
+        "8 × 55 kg"
+       ],
+       "hints": [
+        "rozgrzewka: gryf, 30–40 kg, dalej po 2–3 powt. co 5–10 kg"
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3. Wejścia na skrzynię z ciężarem (krążek 20 kg)",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "30 s wejścia bez ciężaru",
+        "42 wejść w 2 min z ciężarem (krążek 20 kg)",
+        "44 wejść w 2 min z ciężarem"
+       ],
+       "hints": [
+        "Podest 50 cm. Cel w tygodniu 24: 47 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "4. Podciąganie na maszynie z odciążeniem",
+       "videos": [
+        {
+         "label": "podciąganie na maszynie",
+         "url": "https://www.youtube.com/shorts/WLzut1ZxxTY"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Gdy zrobisz wszystkie powtórzenia — zmniejsz ciężar odciążenia."
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5. Brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "87 w 2 min (minutnik)",
+        "90"
+       ],
+       "hints": []
+      },
+      {
+       "order": 6,
+       "name": "6. Pompki na poręczach",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "8+2",
+        "N−4+4",
+        "N−5+5"
+       ],
+       "hints": [
+        "N = Twój max z sesji O (tydzień 12)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 16,
+   "flags": [
+    "czwartek: test 12 min",
+    "poniedziałek: test pompek na poręczach i siadów (2 min)",
+    "środa: test wyciskania z ciężarem ciała",
+    "piątek: test wejść na podest z ciężarem"
+   ],
+   "days": [
+    {
+     "dayIndex": 0,
+     "dayName": "Poniedziałek",
+     "title": "TRENING I (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Dynamiczne podrzuty sztangi z ziemi",
+       "videos": [
+        {
+         "label": "podrzuty sztangi",
+         "url": "https://www.youtube.com/watch?v=LtoksZKesMA"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Nowy cykl: dołóż 2,5–5 kg względem poprzedniego, jeśli technika zostaje czysta. Bez dokładania serii."
+       ]
+      },
+      {
+       "order": 2,
+       "name": "2. Pompki na poręczach",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "5+2",
+        "MAX pompek na poręczach (cel 33+)"
+       ],
+       "hints": [
+        "Test na świeżo, po rozgrzewce. Zapisz liczbę powtórzeń; od niej liczysz N."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3a. Wbiegi na step — jak najszybciej, na każdą nogę + 3b. Skip A w miejscu",
+       "videos": [
+        {
+         "label": "wbiegi na step",
+         "url": "https://www.youtube.com/shorts/R8W8DA4jqvI"
+        },
+        {
+         "label": "skip A",
+         "url": "https://www.youtube.com/watch?v=qAJ9dNuI10g&list=PLfOrXacPgBr8&index=12"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "3a 30 s na nogę · 3b 20 s",
+        "3a 30 s na nogę · 3b 20 s",
+        "3a 30 s na nogę · 3b 20 s",
+        "3a 30 s na nogę · 3b 20 s",
+        "3a 30 s na nogę · 3b 20 s"
+       ],
+       "hints": [
+        "Od nowego cyklu skróć przerwę między seriami o 15 s (zamiast dokładania serii)."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "4. Przysiad ze sztangą w tempie 3201*",
+       "videos": [
+        {
+         "label": "przysiad w tempie 3201",
+         "url": "https://www.youtube.com/watch?v=sS57fFc58F0&list=PLfOrXacPgBr8&index=6"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "8 powt.",
+        "8 powt.",
+        "8 powt."
+       ],
+       "hints": [
+        "Przy każdej zmianie cyklu dołóż 5–10 kg: mniej powtórzeń, więcej ciężaru, ten sam czas treningu."
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5. Ściąganie drążka wyciągu górnego nachwytem DO BRODY",
+       "videos": [
+        {
+         "label": "ściąganie drążka",
+         "url": "https://www.youtube.com/watch?v=goC4lOiyEPM&list=PLfOrXacPgBr8&index=14"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Ciężej: dobierz obciążenie tak, żeby ostatnie 2 powtórzenia były trudne."
+       ]
+      },
+      {
+       "order": 6,
+       "name": "6. Brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "MAX w 2 min (minutnik), cel 100 i więcej"
+       ],
+       "hints": [
+        "Cel w tygodniu 24: 100 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 7,
+       "name": "7. Spacer farmera (zamiast sanek)",
+       "videos": [
+        {
+         "label": "sanki",
+         "url": "https://www.youtube.com/watch?v=OaA1GaEC28U&list=PLfOrXacPgBr8&index=4"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "30 s",
+        "30 s",
+        "30 s",
+        "30 s",
+        "30 s"
+       ],
+       "hints": [
+        "Dwa hantle lub kettle, bez pasa. Nowy cykl: +2–4 kg na rękę."
+       ]
+      }
+     ]
+    },
+    {
+     "dayIndex": 1,
+     "dayName": "Wtorek",
+     "title": "BASEN I + BIEG I + PODCIĄGANIE",
+     "notes": [
+      "Odpoczynek: po 50 m 30–45 s · po 100 m 45–60 s · po 200 m 60–90 s. Jeśli 100 m ciągiem jest za trudne — 2 × 50 m z przerwą 15–20 s (tak samo z dłuższymi odcinkami).",
+      "Bieg wieczorem, osobną sesją: 3–5 min marszu i truchtu, mobilizacja bioder i stawów skokowych, po biegu 2–3 min marszu. Podciąganie zaraz po biegu."
+     ],
+     "warmupVideo": null,
+     "exercises": [
+      {
+       "order": 1,
+       "name": "Basen I — tydzień 16",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "6 x 50 m – lekka praca techniczna"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "WIECZOREM: Bieg I (spokojny)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "25 min bardzo lekkiego biegu"
+       ],
+       "hints": [
+        "Tętno ok. 60–70% HRmax, możesz swobodnie rozmawiać. Osobna sesja, nie zaraz po basenie."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "Po biegu: podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "3x+2x",
+        "N+1",
+        "N"
+       ],
+       "hints": [
+        "N = Twój max z sesji P (tydzień 16)"
+       ]
+      },
+      {
+       "order": 4,
+       "name": "Po basenie, w domu: brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "88 w 2 min (minutnik)",
+        "91"
+       ],
+       "hints": []
+      }
+     ]
+    },
+    {
+     "dayIndex": 2,
+     "dayName": "Środa",
+     "title": "TRENING II (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Wykroki dynamiczne",
+       "videos": [
+        {
+         "label": "wykroki dynamiczne",
+         "url": "https://www.youtube.com/watch?v=3Wq20JQA2Cw&list=PLfOrXacPgBr8&index=13"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "12 powt. na nogę",
+        "12 powt. na nogę",
+        "12 powt. na nogę",
+        "12 powt. na nogę",
+        "12 powt. na nogę"
+       ],
+       "hints": [
+        "Nowy cykl: dołóż hantle (2–4 kg na rękę) zamiast dokładania serii."
+       ]
+      },
+      {
+       "order": 2,
+       "name": "TEST: wyciskanie, ciężar własnego ciała zaokrąglony w dół do 2,5 kg (80 kg), max powtórzeń",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": true,
+       "plannedSets": [
+        "powtórzenia (6 = zaliczenie, 14 = maksimum punktów)"
+       ],
+       "hints": [
+        "Po pełnej rozgrzewce (gryf, 40, 60, 70 kg po 2–3 powt.), z asekuracją. Zapisz liczbę powtórzeń. Realny cel na ten etap: więcej niż poprzednim razem."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3. Rzut wall ball o ścianę z przysiadem",
+       "videos": [
+        {
+         "label": "wall ball",
+         "url": "https://www.youtube.com/shorts/WGM7FjbDJUA"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "10 powt.",
+        "10 powt.",
+        "10 powt.",
+        "10 powt.",
+        "10 powt."
+       ],
+       "hints": [
+        "Masz tylko piłkę 10 kg: nowy cykl robisz szybciej (krótsza przerwa o 15 s) i celuj rzutem wyżej na ścianie."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "4. Podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "3x+2x",
+        "N",
+        "N−1"
+       ],
+       "hints": [
+        "N = Twój max z sesji P (tydzień 16)"
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5a. Deska + 5b. Swing z kettlem",
+       "videos": [
+        {
+         "label": "deska",
+         "url": "https://www.youtube.com/shorts/FR8qYjA8pKQ"
+        },
+        {
+         "label": "swing z kettlem",
+         "url": "https://www.youtube.com/watch?v=4Dci3QRdX64&list=PLfOrXacPgBr8&index=7"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "5a 45 s · 5b 40 s",
+        "5a 45 s · 5b 40 s",
+        "5a 45 s · 5b 40 s",
+        "5a 45 s · 5b 40 s",
+        "5a 45 s · 5b 40 s"
+       ],
+       "hints": [
+        "Nowy cykl: cięższy kettlebell w swingu, bez dodatkowych serii."
+       ]
+      },
+      {
+       "order": 6,
+       "name": "6. Uginanie ramion z drążkiem wyciągu dolnego",
+       "videos": [
+        {
+         "label": "uginanie ramion",
+         "url": "https://www.youtube.com/watch?v=Vm-FATb2EMQ&list=PLfOrXacPgBr8&index=11"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Jeśli uda się wszystkie powtórzenia — dołóż ciężar na następnym treningu."
+       ]
+      },
+      {
+       "order": 7,
+       "name": "7. Wyskok jednonóż z boxa / ławki",
+       "videos": [
+        {
+         "label": "wyskok jednonóż",
+         "url": "https://www.youtube.com/watch?v=ftndpO2gblI"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "10 powt. na nogę",
+        "10 powt. na nogę",
+        "10 powt. na nogę",
+        "10 powt. na nogę",
+        "10 powt. na nogę"
+       ],
+       "hints": [
+        "Nowy cykl: podest wyższy o 5–10 cm względem poprzedniego. Bez dokładania serii."
+       ]
+      }
+     ]
+    },
+    {
+     "dayIndex": 3,
+     "dayName": "Czwartek",
+     "title": "TEST 12 MIN",
+     "notes": [
+      "Przed testem: nie zmieniasz diety. Na kolację dzień wcześniej i w dniu testu mniej białka i tłuszczu, więcej węglowodanów prostych i złożonych (tosty z dżemem, ryż z owocami, makaron z owocami). Bez jajecznicy, tłustych mięs i fast foodów.",
+      "Test 12 min robisz na świeżo, po rozgrzewce (bieżnia 6,0–6,5 km/h przez 4–6 min + rozgrzewka dynamiczna). Dziś bez basenu."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "NAJPIERW (po rozgrzewce): Bieg II — test 12 min",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "Test 12-minutowy"
+       ],
+       "hints": [
+        "Zapisz dystans w metrach (cel ≥ 2800 m):"
+       ]
+      },
+      {
+       "order": 2,
+       "name": "5. Brzuszki (w domu)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "88 w 2 min (minutnik)",
+        "91"
+       ],
+       "hints": []
+      }
+     ]
+    },
+    {
+     "dayIndex": 4,
+     "dayName": "Piątek",
+     "title": "TRENING III (siła) + test podciągania",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x.",
+      "Przed testem: nie zmieniasz diety. Na kolację dzień wcześniej i w dniu testu mniej białka i tłuszczu, więcej węglowodanów prostych i złożonych (tosty z dżemem, ryż z owocami, makaron z owocami). Bez jajecznicy, tłustych mięs i fast foodów."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "1x+2x",
+        "MAX (P)"
+       ],
+       "hints": [
+        "N = Twój max z sesji P (tydzień 16)"
+       ]
+      },
+      {
+       "order": 2,
+       "name": "2. Wyciskanie sztangi",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "9 × 52,5 kg",
+        "9 × 52,5 kg",
+        "9 × 52,5 kg"
+       ],
+       "hints": [
+        "rozgrzewka: gryf, 30–40 kg, dalej po 2–3 powt. co 5–10 kg"
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3. Wejścia na skrzynię z ciężarem (krążek 20 kg)",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "30 s wejścia bez ciężaru",
+        "TEST: wejścia w 2 min z ciężarem (krążek 20 kg), cel 47 i więcej"
+       ],
+       "hints": [
+        "Podest 50 cm. Cel w tygodniu 24: 47 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "4. Podciąganie na maszynie z odciążeniem",
+       "videos": [
+        {
+         "label": "podciąganie na maszynie",
+         "url": "https://www.youtube.com/shorts/WLzut1ZxxTY"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Gdy zrobisz wszystkie powtórzenia — zmniejsz ciężar odciążenia."
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5. Brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "88 w 2 min (minutnik)",
+        "91"
+       ],
+       "hints": []
+      },
+      {
+       "order": 6,
+       "name": "6. Pompki na poręczach",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "9+2",
+        "N−4+4",
+        "N−5+5"
+       ],
+       "hints": [
+        "N = Twój max z sesji P (tydzień 16)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 17,
+   "flags": [],
+   "days": [
+    {
+     "dayIndex": 0,
+     "dayName": "Poniedziałek",
+     "title": "TRENING I (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Dynamiczne podrzuty sztangi z ziemi",
+       "videos": [
+        {
+         "label": "podrzuty sztangi",
+         "url": "https://www.youtube.com/watch?v=LtoksZKesMA"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "17 powt.",
+        "17 powt.",
+        "17 powt.",
+        "17 powt.",
+        "17 powt."
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "2. Pompki na poręczach",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "9+2",
+        "N−4+4",
+        "N−5+5"
+       ],
+       "hints": [
+        "N = Twój max z sesji P (tydzień 16)",
+        "Cel w tygodniu 24: 33 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3a. Wbiegi na step — jak najszybciej, na każdą nogę + 3b. Skip A w miejscu",
+       "videos": [
+        {
+         "label": "wbiegi na step",
+         "url": "https://www.youtube.com/shorts/R8W8DA4jqvI"
+        },
+        {
+         "label": "skip A",
+         "url": "https://www.youtube.com/watch?v=qAJ9dNuI10g&list=PLfOrXacPgBr8&index=12"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "3a 35 s na nogę · 3b 25 s",
+        "3a 35 s na nogę · 3b 25 s",
+        "3a 35 s na nogę · 3b 25 s",
+        "3a 35 s na nogę · 3b 25 s",
+        "3a 35 s na nogę · 3b 25 s"
+       ],
+       "hints": [
+        "Od nowego cyklu skróć przerwę między seriami o 15 s (zamiast dokładania serii)."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "4. Przysiad ze sztangą w tempie 3201*",
+       "videos": [
+        {
+         "label": "przysiad w tempie 3201",
+         "url": "https://www.youtube.com/watch?v=sS57fFc58F0&list=PLfOrXacPgBr8&index=6"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "8 powt.",
+        "8 powt.",
+        "8 powt."
+       ],
+       "hints": [
+        "Przy każdej zmianie cyklu dołóż 5–10 kg: mniej powtórzeń, więcej ciężaru, ten sam czas treningu."
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5. Ściąganie drążka wyciągu górnego nachwytem DO BRODY",
+       "videos": [
+        {
+         "label": "ściąganie drążka",
+         "url": "https://www.youtube.com/watch?v=goC4lOiyEPM&list=PLfOrXacPgBr8&index=14"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Ciężej: dobierz obciążenie tak, żeby ostatnie 2 powtórzenia były trudne."
+       ]
+      },
+      {
+       "order": 6,
+       "name": "6. Brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "89 w 2 min (minutnik)",
+        "92"
+       ],
+       "hints": [
+        "Cel w tygodniu 24: 100 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 7,
+       "name": "7. Spacer farmera (zamiast sanek)",
+       "videos": [
+        {
+         "label": "sanki",
+         "url": "https://www.youtube.com/watch?v=OaA1GaEC28U&list=PLfOrXacPgBr8&index=4"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "35 s",
+        "35 s",
+        "35 s",
+        "35 s",
+        "35 s"
+       ],
+       "hints": [
+        "Dwa hantle lub kettle: ciężko, ale z prostymi plecami."
+       ]
+      }
+     ]
+    },
+    {
+     "dayIndex": 1,
+     "dayName": "Wtorek",
+     "title": "BASEN I + BIEG I + PODCIĄGANIE",
+     "notes": [
+      "Odpoczynek: po 50 m 30–45 s · po 100 m 45–60 s · po 200 m 60–90 s. Jeśli 100 m ciągiem jest za trudne — 2 × 50 m z przerwą 15–20 s (tak samo z dłuższymi odcinkami).",
+      "Bieg wieczorem, osobną sesją: 3–5 min marszu i truchtu, mobilizacja bioder i stawów skokowych, po biegu 2–3 min marszu. Podciąganie zaraz po biegu."
+     ],
+     "warmupVideo": null,
+     "exercises": [
+      {
+       "order": 1,
+       "name": "Basen I — tydzień 17",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "4 x 50 m + 7 x 100 m"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "Nurkowanie pod wodą (po basenie)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "2 x 17 m pod wodą, przerwa 90 s"
+       ],
+       "hints": [
+        "Nurkowanie tylko w obecności partnera lub ratownika, bez wcześniejszej hiperwentylacji. Przerwa 90 s, nie przekraczaj dystansu, który robisz czysto."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "WIECZOREM: Bieg I (spokojny)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "40 min spokojnego biegu"
+       ],
+       "hints": [
+        "Tętno ok. 60–70% HRmax, możesz swobodnie rozmawiać. Osobna sesja, nie zaraz po basenie."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "Po biegu: podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "4x+2x",
+        "N+2",
+        "N"
+       ],
+       "hints": [
+        "N = Twój max z sesji P (tydzień 16)"
+       ]
+      },
+      {
+       "order": 5,
+       "name": "Po basenie, w domu: brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "89 w 2 min (minutnik)",
+        "92"
+       ],
+       "hints": []
+      }
+     ]
+    },
+    {
+     "dayIndex": 2,
+     "dayName": "Środa",
+     "title": "TRENING II (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Wykroki dynamiczne",
+       "videos": [
+        {
+         "label": "wykroki dynamiczne",
+         "url": "https://www.youtube.com/watch?v=3Wq20JQA2Cw&list=PLfOrXacPgBr8&index=13"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "14 powt. na nogę",
+        "14 powt. na nogę",
+        "14 powt. na nogę",
+        "14 powt. na nogę",
+        "14 powt. na nogę"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "2. Wyciskanie sztangi na ławce",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "4 × 67,5 kg",
+        "4 × 67,5 kg",
+        "4 × 67,5 kg"
+       ],
+       "hints": [
+        "rozgrzewka: gryf, 30–40 kg, dalej po 2–3 powt. co 5–10 kg"
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3. Rzut wall ball o ścianę z przysiadem",
+       "videos": [
+        {
+         "label": "wall ball",
+         "url": "https://www.youtube.com/shorts/WGM7FjbDJUA"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "12 powt.",
+        "12 powt.",
+        "12 powt.",
+        "12 powt.",
+        "12 powt."
+       ],
+       "hints": []
+      },
+      {
+       "order": 4,
+       "name": "4. Podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "4x+2x",
+        "N+1",
+        "N−1"
+       ],
+       "hints": [
+        "N = Twój max z sesji P (tydzień 16)"
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5a. Deska + 5b. Swing z kettlem",
+       "videos": [
+        {
+         "label": "deska",
+         "url": "https://www.youtube.com/shorts/FR8qYjA8pKQ"
+        },
+        {
+         "label": "swing z kettlem",
+         "url": "https://www.youtube.com/watch?v=4Dci3QRdX64&list=PLfOrXacPgBr8&index=7"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "5a 50 s · 5b 45 s",
+        "5a 50 s · 5b 45 s",
+        "5a 50 s · 5b 45 s",
+        "5a 50 s · 5b 45 s",
+        "5a 50 s · 5b 45 s"
+       ],
+       "hints": []
+      },
+      {
+       "order": 6,
+       "name": "6. Uginanie ramion z drążkiem wyciągu dolnego",
+       "videos": [
+        {
+         "label": "uginanie ramion",
+         "url": "https://www.youtube.com/watch?v=Vm-FATb2EMQ&list=PLfOrXacPgBr8&index=11"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Jeśli uda się wszystkie powtórzenia — dołóż ciężar na następnym treningu."
+       ]
+      },
+      {
+       "order": 7,
+       "name": "7. Wyskok jednonóż z boxa / ławki",
+       "videos": [
+        {
+         "label": "wyskok jednonóż",
+         "url": "https://www.youtube.com/watch?v=ftndpO2gblI"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "12 powt. na nogę",
+        "12 powt. na nogę",
+        "12 powt. na nogę",
+        "12 powt. na nogę",
+        "12 powt. na nogę"
+       ],
+       "hints": [
+        "Ten sam podest co w poprzednich tygodniach, kontroluj lądowanie."
+       ]
+      }
+     ]
+    },
+    {
+     "dayIndex": 3,
+     "dayName": "Czwartek",
+     "title": "BASEN II + BIEG II",
+     "notes": [
+      "Odpoczynek: po 50 m 30–45 s · po 100 m 45–60 s · po 200 m 60–90 s. Jeśli 100 m ciągiem jest za trudne — 2 × 50 m z przerwą 15–20 s (tak samo z dłuższymi odcinkami)."
+     ],
+     "warmupVideo": null,
+     "exercises": [
+      {
+       "order": 1,
+       "name": "Basen II — tydzień 17",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "2 x 50 m + 3 x 100 m + 3 x 200 m"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "WIECZOREM: Bieg II (interwały)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "5 x 4 min szybko / 2 min truchtu"
+       ],
+       "hints": [
+        "Rozgrzewka 3–5 min truchtu, po biegu 2–3 min marszu. Osobna sesja, nie zaraz po basenie."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "Po basenie, w domu: brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "89 w 2 min (minutnik)",
+        "92"
+       ],
+       "hints": []
+      }
+     ]
+    },
+    {
+     "dayIndex": 4,
+     "dayName": "Piątek",
+     "title": "TRENING III (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "4x+2x",
+        "N+2",
+        "N +5x"
+       ],
+       "hints": [
+        "N = Twój max z sesji P (tydzień 16)"
+       ]
+      },
+      {
+       "order": 2,
+       "name": "2. Wyciskanie sztangi",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "9 × 55 kg",
+        "9 × 55 kg",
+        "9 × 55 kg"
+       ],
+       "hints": [
+        "rozgrzewka: gryf, 30–40 kg, dalej po 2–3 powt. co 5–10 kg"
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3. Wejścia na skrzynię z ciężarem (krążek 20 kg)",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "30 s wejścia bez ciężaru",
+        "43 wejść w 2 min z ciężarem (krążek 20 kg)",
+        "45 wejść w 2 min z ciężarem"
+       ],
+       "hints": [
+        "Podest 50 cm. Cel w tygodniu 24: 47 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "4. Podciąganie na maszynie z odciążeniem",
+       "videos": [
+        {
+         "label": "podciąganie na maszynie",
+         "url": "https://www.youtube.com/shorts/WLzut1ZxxTY"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Gdy zrobisz wszystkie powtórzenia — zmniejsz ciężar odciążenia."
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5. Brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "89 w 2 min (minutnik)",
+        "92"
+       ],
+       "hints": []
+      },
+      {
+       "order": 6,
+       "name": "6. Pompki na poręczach",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "9+2",
+        "N−4+4",
+        "N−5+5"
+       ],
+       "hints": [
+        "N = Twój max z sesji P (tydzień 16)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 18,
+   "flags": [],
+   "days": [
+    {
+     "dayIndex": 0,
+     "dayName": "Poniedziałek",
+     "title": "TRENING I (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Dynamiczne podrzuty sztangi z ziemi",
+       "videos": [
+        {
+         "label": "podrzuty sztangi",
+         "url": "https://www.youtube.com/watch?v=LtoksZKesMA"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "19 powt.",
+        "19 powt.",
+        "19 powt.",
+        "19 powt.",
+        "19 powt."
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "2. Pompki na poręczach",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "9+2",
+        "N−4+4",
+        "N−5+5"
+       ],
+       "hints": [
+        "N = Twój max z sesji P (tydzień 16)",
+        "Cel w tygodniu 24: 33 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3a. Wbiegi na step — jak najszybciej, na każdą nogę + 3b. Skip A w miejscu",
+       "videos": [
+        {
+         "label": "wbiegi na step",
+         "url": "https://www.youtube.com/shorts/R8W8DA4jqvI"
+        },
+        {
+         "label": "skip A",
+         "url": "https://www.youtube.com/watch?v=qAJ9dNuI10g&list=PLfOrXacPgBr8&index=12"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "3a 40 s na nogę · 3b 30 s",
+        "3a 40 s na nogę · 3b 30 s",
+        "3a 40 s na nogę · 3b 30 s",
+        "3a 40 s na nogę · 3b 30 s",
+        "3a 40 s na nogę · 3b 30 s"
+       ],
+       "hints": [
+        "Od nowego cyklu skróć przerwę między seriami o 15 s (zamiast dokładania serii)."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "4. Przysiad ze sztangą w tempie 3201*",
+       "videos": [
+        {
+         "label": "przysiad w tempie 3201",
+         "url": "https://www.youtube.com/watch?v=sS57fFc58F0&list=PLfOrXacPgBr8&index=6"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "8 powt.",
+        "8 powt.",
+        "8 powt."
+       ],
+       "hints": [
+        "Przy każdej zmianie cyklu dołóż 5–10 kg: mniej powtórzeń, więcej ciężaru, ten sam czas treningu."
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5. Ściąganie drążka wyciągu górnego nachwytem DO BRODY",
+       "videos": [
+        {
+         "label": "ściąganie drążka",
+         "url": "https://www.youtube.com/watch?v=goC4lOiyEPM&list=PLfOrXacPgBr8&index=14"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Ciężej: dobierz obciążenie tak, żeby ostatnie 2 powtórzenia były trudne."
+       ]
+      },
+      {
+       "order": 6,
+       "name": "6. Brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "90 w 2 min (minutnik)",
+        "93"
+       ],
+       "hints": [
+        "Cel w tygodniu 24: 100 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 7,
+       "name": "7. Spacer farmera (zamiast sanek)",
+       "videos": [
+        {
+         "label": "sanki",
+         "url": "https://www.youtube.com/watch?v=OaA1GaEC28U&list=PLfOrXacPgBr8&index=4"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "40 s",
+        "40 s",
+        "40 s",
+        "40 s",
+        "40 s"
+       ],
+       "hints": [
+        "Dwa hantle lub kettle: ciężko, ale z prostymi plecami."
+       ]
+      }
+     ]
+    },
+    {
+     "dayIndex": 1,
+     "dayName": "Wtorek",
+     "title": "BASEN I + BIEG I + PODCIĄGANIE",
+     "notes": [
+      "Odpoczynek: po 50 m 30–45 s · po 100 m 45–60 s · po 200 m 60–90 s. Jeśli 100 m ciągiem jest za trudne — 2 × 50 m z przerwą 15–20 s (tak samo z dłuższymi odcinkami).",
+      "Bieg wieczorem, osobną sesją: 3–5 min marszu i truchtu, mobilizacja bioder i stawów skokowych, po biegu 2–3 min marszu. Podciąganie zaraz po biegu."
+     ],
+     "warmupVideo": null,
+     "exercises": [
+      {
+       "order": 1,
+       "name": "Basen I — tydzień 18",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "4 x 50 m + 8 x 100 m"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "Nurkowanie pod wodą (po basenie)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "2 x 19 m pod wodą, przerwa 90 s"
+       ],
+       "hints": [
+        "Nurkowanie tylko w obecności partnera lub ratownika, bez wcześniejszej hiperwentylacji. Przerwa 90 s, nie przekraczaj dystansu, który robisz czysto."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "WIECZOREM: Bieg I (spokojny)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "45 min spokojnego biegu"
+       ],
+       "hints": [
+        "Tętno ok. 60–70% HRmax, możesz swobodnie rozmawiać. Osobna sesja, nie zaraz po basenie."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "Po biegu: podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "4x+2x",
+        "N+2",
+        "N"
+       ],
+       "hints": [
+        "N = Twój max z sesji P (tydzień 16)"
+       ]
+      },
+      {
+       "order": 5,
+       "name": "Po basenie, w domu: brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "90 w 2 min (minutnik)",
+        "93"
+       ],
+       "hints": []
+      }
+     ]
+    },
+    {
+     "dayIndex": 2,
+     "dayName": "Środa",
+     "title": "TRENING II (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Wykroki dynamiczne",
+       "videos": [
+        {
+         "label": "wykroki dynamiczne",
+         "url": "https://www.youtube.com/watch?v=3Wq20JQA2Cw&list=PLfOrXacPgBr8&index=13"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "16 powt. na nogę",
+        "16 powt. na nogę",
+        "16 powt. na nogę",
+        "16 powt. na nogę",
+        "16 powt. na nogę"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "2. Wyciskanie sztangi na ławce",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "3 × 70 kg",
+        "3 × 70 kg",
+        "3 × 70 kg"
+       ],
+       "hints": [
+        "rozgrzewka: gryf, 30–40 kg, dalej po 2–3 powt. co 5–10 kg"
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3. Rzut wall ball o ścianę z przysiadem",
+       "videos": [
+        {
+         "label": "wall ball",
+         "url": "https://www.youtube.com/shorts/WGM7FjbDJUA"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "14 powt.",
+        "14 powt.",
+        "14 powt.",
+        "14 powt.",
+        "14 powt."
+       ],
+       "hints": []
+      },
+      {
+       "order": 4,
+       "name": "4. Podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "4x+2x",
+        "N+1",
+        "N−1"
+       ],
+       "hints": [
+        "N = Twój max z sesji P (tydzień 16)"
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5a. Deska + 5b. Swing z kettlem",
+       "videos": [
+        {
+         "label": "deska",
+         "url": "https://www.youtube.com/shorts/FR8qYjA8pKQ"
+        },
+        {
+         "label": "swing z kettlem",
+         "url": "https://www.youtube.com/watch?v=4Dci3QRdX64&list=PLfOrXacPgBr8&index=7"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "5a 55 s · 5b 50 s",
+        "5a 55 s · 5b 50 s",
+        "5a 55 s · 5b 50 s",
+        "5a 55 s · 5b 50 s",
+        "5a 55 s · 5b 50 s"
+       ],
+       "hints": []
+      },
+      {
+       "order": 6,
+       "name": "6. Uginanie ramion z drążkiem wyciągu dolnego",
+       "videos": [
+        {
+         "label": "uginanie ramion",
+         "url": "https://www.youtube.com/watch?v=Vm-FATb2EMQ&list=PLfOrXacPgBr8&index=11"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Jeśli uda się wszystkie powtórzenia — dołóż ciężar na następnym treningu."
+       ]
+      },
+      {
+       "order": 7,
+       "name": "7. Wyskok jednonóż z boxa / ławki",
+       "videos": [
+        {
+         "label": "wyskok jednonóż",
+         "url": "https://www.youtube.com/watch?v=ftndpO2gblI"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "14 powt. na nogę",
+        "14 powt. na nogę",
+        "14 powt. na nogę",
+        "14 powt. na nogę",
+        "14 powt. na nogę"
+       ],
+       "hints": [
+        "Ten sam podest co w poprzednich tygodniach, kontroluj lądowanie."
+       ]
+      }
+     ]
+    },
+    {
+     "dayIndex": 3,
+     "dayName": "Czwartek",
+     "title": "BASEN II + BIEG II",
+     "notes": [
+      "Odpoczynek: po 50 m 30–45 s · po 100 m 45–60 s · po 200 m 60–90 s. Jeśli 100 m ciągiem jest za trudne — 2 × 50 m z przerwą 15–20 s (tak samo z dłuższymi odcinkami)."
+     ],
+     "warmupVideo": null,
+     "exercises": [
+      {
+       "order": 1,
+       "name": "Basen II — tydzień 18",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "2 x 50 m + 4 x 200 m + 2 x 100 m"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "WIECZOREM: Bieg II (interwały)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "4 x 5 min szybko / 2 min truchtu"
+       ],
+       "hints": [
+        "Rozgrzewka 3–5 min truchtu, po biegu 2–3 min marszu. Osobna sesja, nie zaraz po basenie."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "Po basenie, w domu: brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "90 w 2 min (minutnik)",
+        "93"
+       ],
+       "hints": []
+      }
+     ]
+    },
+    {
+     "dayIndex": 4,
+     "dayName": "Piątek",
+     "title": "TRENING III (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "4x+2x",
+        "N+2",
+        "N +5x"
+       ],
+       "hints": [
+        "N = Twój max z sesji P (tydzień 16)"
+       ]
+      },
+      {
+       "order": 2,
+       "name": "2. Wyciskanie sztangi",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "10 × 55 kg",
+        "10 × 55 kg",
+        "10 × 55 kg"
+       ],
+       "hints": [
+        "rozgrzewka: gryf, 30–40 kg, dalej po 2–3 powt. co 5–10 kg"
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3. Wejścia na skrzynię z ciężarem (krążek 20 kg)",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "30 s wejścia bez ciężaru",
+        "44 wejść w 2 min z ciężarem (krążek 20 kg)",
+        "46 wejść w 2 min z ciężarem"
+       ],
+       "hints": [
+        "Podest 50 cm. Cel w tygodniu 24: 47 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "4. Podciąganie na maszynie z odciążeniem",
+       "videos": [
+        {
+         "label": "podciąganie na maszynie",
+         "url": "https://www.youtube.com/shorts/WLzut1ZxxTY"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Gdy zrobisz wszystkie powtórzenia — zmniejsz ciężar odciążenia."
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5. Brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "90 w 2 min (minutnik)",
+        "93"
+       ],
+       "hints": []
+      },
+      {
+       "order": 6,
+       "name": "6. Pompki na poręczach",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "9+2",
+        "N−4+4",
+        "N−5+5"
+       ],
+       "hints": [
+        "N = Twój max z sesji P (tydzień 16)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 19,
+   "flags": [],
+   "days": [
+    {
+     "dayIndex": 0,
+     "dayName": "Poniedziałek",
+     "title": "TRENING I (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Dynamiczne podrzuty sztangi z ziemi",
+       "videos": [
+        {
+         "label": "podrzuty sztangi",
+         "url": "https://www.youtube.com/watch?v=LtoksZKesMA"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "21 powt.",
+        "21 powt.",
+        "21 powt.",
+        "21 powt.",
+        "21 powt."
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "2. Pompki na poręczach",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10+2",
+        "N−4+4",
+        "N−5+5"
+       ],
+       "hints": [
+        "N = Twój max z sesji P (tydzień 16)",
+        "Cel w tygodniu 24: 33 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3a. Wbiegi na step — jak najszybciej, na każdą nogę + 3b. Skip A w miejscu",
+       "videos": [
+        {
+         "label": "wbiegi na step",
+         "url": "https://www.youtube.com/shorts/R8W8DA4jqvI"
+        },
+        {
+         "label": "skip A",
+         "url": "https://www.youtube.com/watch?v=qAJ9dNuI10g&list=PLfOrXacPgBr8&index=12"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "3a 45 s na nogę · 3b 35 s",
+        "3a 45 s na nogę · 3b 35 s",
+        "3a 45 s na nogę · 3b 35 s",
+        "3a 45 s na nogę · 3b 35 s",
+        "3a 45 s na nogę · 3b 35 s"
+       ],
+       "hints": [
+        "Od nowego cyklu skróć przerwę między seriami o 15 s (zamiast dokładania serii)."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "4. Przysiad ze sztangą w tempie 3201*",
+       "videos": [
+        {
+         "label": "przysiad w tempie 3201",
+         "url": "https://www.youtube.com/watch?v=sS57fFc58F0&list=PLfOrXacPgBr8&index=6"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "8 powt.",
+        "8 powt.",
+        "8 powt."
+       ],
+       "hints": [
+        "Przy każdej zmianie cyklu dołóż 5–10 kg: mniej powtórzeń, więcej ciężaru, ten sam czas treningu."
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5. Ściąganie drążka wyciągu górnego nachwytem DO BRODY",
+       "videos": [
+        {
+         "label": "ściąganie drążka",
+         "url": "https://www.youtube.com/watch?v=goC4lOiyEPM&list=PLfOrXacPgBr8&index=14"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Ciężej: dobierz obciążenie tak, żeby ostatnie 2 powtórzenia były trudne."
+       ]
+      },
+      {
+       "order": 6,
+       "name": "6. Brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "92 w 2 min (minutnik)",
+        "95"
+       ],
+       "hints": [
+        "Cel w tygodniu 24: 100 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 7,
+       "name": "7. Spacer farmera (zamiast sanek)",
+       "videos": [
+        {
+         "label": "sanki",
+         "url": "https://www.youtube.com/watch?v=OaA1GaEC28U&list=PLfOrXacPgBr8&index=4"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "45 s",
+        "45 s",
+        "45 s",
+        "45 s",
+        "45 s"
+       ],
+       "hints": [
+        "Dwa hantle lub kettle: ciężko, ale z prostymi plecami."
+       ]
+      }
+     ]
+    },
+    {
+     "dayIndex": 1,
+     "dayName": "Wtorek",
+     "title": "BASEN I + BIEG I + PODCIĄGANIE",
+     "notes": [
+      "Odpoczynek: po 50 m 30–45 s · po 100 m 45–60 s · po 200 m 60–90 s. Jeśli 100 m ciągiem jest za trudne — 2 × 50 m z przerwą 15–20 s (tak samo z dłuższymi odcinkami).",
+      "Bieg wieczorem, osobną sesją: 3–5 min marszu i truchtu, mobilizacja bioder i stawów skokowych, po biegu 2–3 min marszu. Podciąganie zaraz po biegu."
+     ],
+     "warmupVideo": null,
+     "exercises": [
+      {
+       "order": 1,
+       "name": "Basen I — tydzień 19",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "4 x 50 m + 4 x 200 m"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "Nurkowanie pod wodą (po basenie)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "2 x 20 m pod wodą, przerwa 90 s"
+       ],
+       "hints": [
+        "Nurkowanie tylko w obecności partnera lub ratownika, bez wcześniejszej hiperwentylacji. Przerwa 90 s, nie przekraczaj dystansu, który robisz czysto."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "WIECZOREM: Bieg I (spokojny)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "45 min spokojnego biegu"
+       ],
+       "hints": [
+        "Tętno ok. 60–70% HRmax, możesz swobodnie rozmawiać. Osobna sesja, nie zaraz po basenie."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "Po biegu: podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "4x+2x",
+        "N+2",
+        "N"
+       ],
+       "hints": [
+        "N = Twój max z sesji P (tydzień 16)"
+       ]
+      },
+      {
+       "order": 5,
+       "name": "Po basenie, w domu: brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "92 w 2 min (minutnik)",
+        "95"
+       ],
+       "hints": []
+      }
+     ]
+    },
+    {
+     "dayIndex": 2,
+     "dayName": "Środa",
+     "title": "TRENING II (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Wykroki dynamiczne",
+       "videos": [
+        {
+         "label": "wykroki dynamiczne",
+         "url": "https://www.youtube.com/watch?v=3Wq20JQA2Cw&list=PLfOrXacPgBr8&index=13"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "18 powt. na nogę",
+        "18 powt. na nogę",
+        "18 powt. na nogę",
+        "18 powt. na nogę",
+        "18 powt. na nogę"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "2. Wyciskanie sztangi na ławce",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "4 × 70 kg",
+        "4 × 70 kg",
+        "3 × 77,5 kg"
+       ],
+       "hints": [
+        "rozgrzewka: gryf, 30–40 kg, dalej po 2–3 powt. co 5–10 kg",
+        "Ostatnia seria jest ciężka (bez dokładania serii). Jeśli sztanga mocno zwalnia lub boli bark, zostań przy ciężarze z poprzedniego tygodnia."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3. Rzut wall ball o ścianę z przysiadem",
+       "videos": [
+        {
+         "label": "wall ball",
+         "url": "https://www.youtube.com/shorts/WGM7FjbDJUA"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "16 powt.",
+        "16 powt.",
+        "16 powt.",
+        "16 powt.",
+        "16 powt."
+       ],
+       "hints": []
+      },
+      {
+       "order": 4,
+       "name": "4. Podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "4x+2x",
+        "N+1",
+        "N−1"
+       ],
+       "hints": [
+        "N = Twój max z sesji P (tydzień 16)"
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5a. Deska + 5b. Swing z kettlem",
+       "videos": [
+        {
+         "label": "deska",
+         "url": "https://www.youtube.com/shorts/FR8qYjA8pKQ"
+        },
+        {
+         "label": "swing z kettlem",
+         "url": "https://www.youtube.com/watch?v=4Dci3QRdX64&list=PLfOrXacPgBr8&index=7"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "5a 60 s · 5b 55 s",
+        "5a 60 s · 5b 55 s",
+        "5a 60 s · 5b 55 s",
+        "5a 60 s · 5b 55 s",
+        "5a 60 s · 5b 55 s"
+       ],
+       "hints": []
+      },
+      {
+       "order": 6,
+       "name": "6. Uginanie ramion z drążkiem wyciągu dolnego",
+       "videos": [
+        {
+         "label": "uginanie ramion",
+         "url": "https://www.youtube.com/watch?v=Vm-FATb2EMQ&list=PLfOrXacPgBr8&index=11"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Jeśli uda się wszystkie powtórzenia — dołóż ciężar na następnym treningu."
+       ]
+      },
+      {
+       "order": 7,
+       "name": "7. Wyskok jednonóż z boxa / ławki",
+       "videos": [
+        {
+         "label": "wyskok jednonóż",
+         "url": "https://www.youtube.com/watch?v=ftndpO2gblI"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "16 powt. na nogę",
+        "16 powt. na nogę",
+        "16 powt. na nogę",
+        "16 powt. na nogę",
+        "16 powt. na nogę"
+       ],
+       "hints": [
+        "Ten sam podest co w poprzednich tygodniach, kontroluj lądowanie."
+       ]
+      }
+     ]
+    },
+    {
+     "dayIndex": 3,
+     "dayName": "Czwartek",
+     "title": "BASEN II + BIEG II",
+     "notes": [
+      "Odpoczynek: po 50 m 30–45 s · po 100 m 45–60 s · po 200 m 60–90 s. Jeśli 100 m ciągiem jest za trudne — 2 × 50 m z przerwą 15–20 s (tak samo z dłuższymi odcinkami)."
+     ],
+     "warmupVideo": null,
+     "exercises": [
+      {
+       "order": 1,
+       "name": "Basen II — tydzień 19",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "2 x 50 m + 2 x 100 m + 4 x 200 m"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "WIECZOREM: Bieg II (interwały)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "3 x 8 min szybko / 3 min truchtu"
+       ],
+       "hints": [
+        "Rozgrzewka 3–5 min truchtu, po biegu 2–3 min marszu. Osobna sesja, nie zaraz po basenie."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "Po basenie, w domu: brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "92 w 2 min (minutnik)",
+        "95"
+       ],
+       "hints": []
+      }
+     ]
+    },
+    {
+     "dayIndex": 4,
+     "dayName": "Piątek",
+     "title": "TRENING III (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "4x+2x",
+        "N+2",
+        "N +5x"
+       ],
+       "hints": [
+        "N = Twój max z sesji P (tydzień 16)"
+       ]
+      },
+      {
+       "order": 2,
+       "name": "2. Wyciskanie sztangi",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "8 × 57,5 kg",
+        "8 × 57,5 kg",
+        "8 × 57,5 kg"
+       ],
+       "hints": [
+        "rozgrzewka: gryf, 30–40 kg, dalej po 2–3 powt. co 5–10 kg"
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3. Wejścia na skrzynię z ciężarem (krążek 20 kg)",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "30 s wejścia bez ciężaru",
+        "44 wejść w 2 min z ciężarem (krążek 20 kg)",
+        "46 wejść w 2 min z ciężarem"
+       ],
+       "hints": [
+        "Podest 50 cm. Cel w tygodniu 24: 47 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "4. Podciąganie na maszynie z odciążeniem",
+       "videos": [
+        {
+         "label": "podciąganie na maszynie",
+         "url": "https://www.youtube.com/shorts/WLzut1ZxxTY"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Gdy zrobisz wszystkie powtórzenia — zmniejsz ciężar odciążenia."
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5. Brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "92 w 2 min (minutnik)",
+        "95"
+       ],
+       "hints": []
+      },
+      {
+       "order": 6,
+       "name": "6. Pompki na poręczach",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10+2",
+        "N−4+4",
+        "N−5+5"
+       ],
+       "hints": [
+        "N = Twój max z sesji P (tydzień 16)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 20,
+   "flags": [
+    "czwartek: test 12 min",
+    "wtorek: próba 200 m na czas",
+    "poniedziałek: test pompek na poręczach i siadów (2 min)",
+    "środa: test wyciskania z ciężarem ciała",
+    "piątek: test wejść na podest z ciężarem"
+   ],
+   "days": [
+    {
+     "dayIndex": 0,
+     "dayName": "Poniedziałek",
+     "title": "TRENING I (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Dynamiczne podrzuty sztangi z ziemi",
+       "videos": [
+        {
+         "label": "podrzuty sztangi",
+         "url": "https://www.youtube.com/watch?v=LtoksZKesMA"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "23 powt.",
+        "23 powt.",
+        "23 powt.",
+        "23 powt.",
+        "23 powt."
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "2. Pompki na poręczach",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "5+2",
+        "MAX pompek na poręczach (cel 33+)"
+       ],
+       "hints": [
+        "Test na świeżo, po rozgrzewce. Zapisz liczbę powtórzeń; od niej liczysz N."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3a. Wbiegi na step — jak najszybciej, na każdą nogę + 3b. Skip A w miejscu",
+       "videos": [
+        {
+         "label": "wbiegi na step",
+         "url": "https://www.youtube.com/shorts/R8W8DA4jqvI"
+        },
+        {
+         "label": "skip A",
+         "url": "https://www.youtube.com/watch?v=qAJ9dNuI10g&list=PLfOrXacPgBr8&index=12"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "3a 50 s na nogę · 3b 40 s",
+        "3a 50 s na nogę · 3b 40 s",
+        "3a 50 s na nogę · 3b 40 s",
+        "3a 50 s na nogę · 3b 40 s",
+        "3a 50 s na nogę · 3b 40 s"
+       ],
+       "hints": [
+        "Od nowego cyklu skróć przerwę między seriami o 15 s (zamiast dokładania serii)."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "4. Przysiad ze sztangą w tempie 3201*",
+       "videos": [
+        {
+         "label": "przysiad w tempie 3201",
+         "url": "https://www.youtube.com/watch?v=sS57fFc58F0&list=PLfOrXacPgBr8&index=6"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "8 powt.",
+        "8 powt.",
+        "8 powt."
+       ],
+       "hints": [
+        "Przy każdej zmianie cyklu dołóż 5–10 kg: mniej powtórzeń, więcej ciężaru, ten sam czas treningu."
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5. Ściąganie drążka wyciągu górnego nachwytem DO BRODY",
+       "videos": [
+        {
+         "label": "ściąganie drążka",
+         "url": "https://www.youtube.com/watch?v=goC4lOiyEPM&list=PLfOrXacPgBr8&index=14"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Ciężej: dobierz obciążenie tak, żeby ostatnie 2 powtórzenia były trudne."
+       ]
+      },
+      {
+       "order": 6,
+       "name": "6. Brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "MAX w 2 min (minutnik), cel 100 i więcej"
+       ],
+       "hints": [
+        "Cel w tygodniu 24: 100 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 7,
+       "name": "7. Spacer farmera (zamiast sanek)",
+       "videos": [
+        {
+         "label": "sanki",
+         "url": "https://www.youtube.com/watch?v=OaA1GaEC28U&list=PLfOrXacPgBr8&index=4"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "50 s",
+        "50 s",
+        "50 s",
+        "50 s",
+        "50 s"
+       ],
+       "hints": [
+        "Dwa hantle lub kettle: ciężko, ale z prostymi plecami."
+       ]
+      }
+     ]
+    },
+    {
+     "dayIndex": 1,
+     "dayName": "Wtorek",
+     "title": "BASEN I + BIEG I + PODCIĄGANIE",
+     "notes": [
+      "Odpoczynek: po 50 m 30–45 s · po 100 m 45–60 s · po 200 m 60–90 s. Jeśli 100 m ciągiem jest za trudne — 2 × 50 m z przerwą 15–20 s (tak samo z dłuższymi odcinkami).",
+      "Bieg wieczorem, osobną sesją: 3–5 min marszu i truchtu, mobilizacja bioder i stawów skokowych, po biegu 2–3 min marszu. Podciąganie zaraz po biegu."
+     ],
+     "warmupVideo": null,
+     "exercises": [
+      {
+       "order": 1,
+       "name": "Basen I — tydzień 20: próba 200 m",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "TEST: 200 m na czas (po rozgrzewce 4 x 50 m). Cel 4:30."
+       ],
+       "hints": [
+        "Zapisz czas w formacie m:ss."
+       ]
+      },
+      {
+       "order": 2,
+       "name": "WIECZOREM: Bieg I (spokojny)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "30 min bardzo lekkiego biegu"
+       ],
+       "hints": [
+        "Tętno ok. 60–70% HRmax, możesz swobodnie rozmawiać. Osobna sesja, nie zaraz po basenie."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "Po biegu: podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "4x+2x",
+        "N+2",
+        "N"
+       ],
+       "hints": [
+        "N = Twój max z sesji P (tydzień 16)"
+       ]
+      },
+      {
+       "order": 4,
+       "name": "Po basenie, w domu: brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "93 w 2 min (minutnik)",
+        "96"
+       ],
+       "hints": []
+      }
+     ]
+    },
+    {
+     "dayIndex": 2,
+     "dayName": "Środa",
+     "title": "TRENING II (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Wykroki dynamiczne",
+       "videos": [
+        {
+         "label": "wykroki dynamiczne",
+         "url": "https://www.youtube.com/watch?v=3Wq20JQA2Cw&list=PLfOrXacPgBr8&index=13"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "20 powt. na nogę",
+        "20 powt. na nogę",
+        "20 powt. na nogę",
+        "20 powt. na nogę",
+        "20 powt. na nogę"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "TEST: wyciskanie, ciężar własnego ciała zaokrąglony w dół do 2,5 kg (80 kg), max powtórzeń",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": true,
+       "plannedSets": [
+        "powtórzenia (6 = zaliczenie, 14 = maksimum punktów)"
+       ],
+       "hints": [
+        "Po pełnej rozgrzewce (gryf, 40, 60, 70 kg po 2–3 powt.), z asekuracją. Zapisz liczbę powtórzeń. Realny cel na ten etap: więcej niż poprzednim razem."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3. Rzut wall ball o ścianę z przysiadem",
+       "videos": [
+        {
+         "label": "wall ball",
+         "url": "https://www.youtube.com/shorts/WGM7FjbDJUA"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "18 powt.",
+        "18 powt.",
+        "18 powt.",
+        "18 powt.",
+        "18 powt."
+       ],
+       "hints": []
+      },
+      {
+       "order": 4,
+       "name": "4. Podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "4x+2x",
+        "N+1",
+        "N−1"
+       ],
+       "hints": [
+        "N = Twój max z sesji P (tydzień 16)"
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5a. Deska + 5b. Swing z kettlem",
+       "videos": [
+        {
+         "label": "deska",
+         "url": "https://www.youtube.com/shorts/FR8qYjA8pKQ"
+        },
+        {
+         "label": "swing z kettlem",
+         "url": "https://www.youtube.com/watch?v=4Dci3QRdX64&list=PLfOrXacPgBr8&index=7"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "5a 65 s · 5b 60 s",
+        "5a 65 s · 5b 60 s",
+        "5a 65 s · 5b 60 s",
+        "5a 65 s · 5b 60 s",
+        "5a 65 s · 5b 60 s"
+       ],
+       "hints": []
+      },
+      {
+       "order": 6,
+       "name": "6. Uginanie ramion z drążkiem wyciągu dolnego",
+       "videos": [
+        {
+         "label": "uginanie ramion",
+         "url": "https://www.youtube.com/watch?v=Vm-FATb2EMQ&list=PLfOrXacPgBr8&index=11"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Jeśli uda się wszystkie powtórzenia — dołóż ciężar na następnym treningu."
+       ]
+      },
+      {
+       "order": 7,
+       "name": "7. Wyskok jednonóż z boxa / ławki",
+       "videos": [
+        {
+         "label": "wyskok jednonóż",
+         "url": "https://www.youtube.com/watch?v=ftndpO2gblI"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "18 powt. na nogę",
+        "18 powt. na nogę",
+        "18 powt. na nogę",
+        "18 powt. na nogę",
+        "18 powt. na nogę"
+       ],
+       "hints": [
+        "Ten sam podest co w poprzednich tygodniach, kontroluj lądowanie."
+       ]
+      }
+     ]
+    },
+    {
+     "dayIndex": 3,
+     "dayName": "Czwartek",
+     "title": "TEST 12 MIN",
+     "notes": [
+      "Przed testem: nie zmieniasz diety. Na kolację dzień wcześniej i w dniu testu mniej białka i tłuszczu, więcej węglowodanów prostych i złożonych (tosty z dżemem, ryż z owocami, makaron z owocami). Bez jajecznicy, tłustych mięs i fast foodów.",
+      "Test 12 min robisz na świeżo, po rozgrzewce (bieżnia 6,0–6,5 km/h przez 4–6 min + rozgrzewka dynamiczna). Dziś bez basenu."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "NAJPIERW (po rozgrzewce): Bieg II — test 12 min",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "Test 12-minutowy"
+       ],
+       "hints": [
+        "Zapisz dystans w metrach (cel ≥ 2800 m):"
+       ]
+      },
+      {
+       "order": 2,
+       "name": "5. Brzuszki (w domu)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "93 w 2 min (minutnik)",
+        "96"
+       ],
+       "hints": []
+      }
+     ]
+    },
+    {
+     "dayIndex": 4,
+     "dayName": "Piątek",
+     "title": "TRENING III (siła) + test podciągania",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x.",
+      "Przed testem: nie zmieniasz diety. Na kolację dzień wcześniej i w dniu testu mniej białka i tłuszczu, więcej węglowodanów prostych i złożonych (tosty z dżemem, ryż z owocami, makaron z owocami). Bez jajecznicy, tłustych mięs i fast foodów."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "1x+2x",
+        "MAX (Q)"
+       ],
+       "hints": [
+        "N = Twój max z sesji P (tydzień 16)"
+       ]
+      },
+      {
+       "order": 2,
+       "name": "2. Wyciskanie sztangi",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "9 × 55 kg",
+        "9 × 55 kg",
+        "9 × 55 kg"
+       ],
+       "hints": [
+        "rozgrzewka: gryf, 30–40 kg, dalej po 2–3 powt. co 5–10 kg"
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3. Wejścia na skrzynię z ciężarem (krążek 20 kg)",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "30 s wejścia bez ciężaru",
+        "TEST: wejścia w 2 min z ciężarem (krążek 20 kg), cel 47 i więcej"
+       ],
+       "hints": [
+        "Podest 50 cm. Cel w tygodniu 24: 47 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "4. Podciąganie na maszynie z odciążeniem",
+       "videos": [
+        {
+         "label": "podciąganie na maszynie",
+         "url": "https://www.youtube.com/shorts/WLzut1ZxxTY"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Gdy zrobisz wszystkie powtórzenia — zmniejsz ciężar odciążenia."
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5. Brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "93 w 2 min (minutnik)",
+        "96"
+       ],
+       "hints": []
+      },
+      {
+       "order": 6,
+       "name": "6. Pompki na poręczach",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10+2",
+        "N−4+4",
+        "N−5+5"
+       ],
+       "hints": [
+        "N = Twój max z sesji P (tydzień 16)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 21,
+   "flags": [],
+   "days": [
+    {
+     "dayIndex": 0,
+     "dayName": "Poniedziałek",
+     "title": "TRENING I (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Dynamiczne podrzuty sztangi z ziemi",
+       "videos": [
+        {
+         "label": "podrzuty sztangi",
+         "url": "https://www.youtube.com/watch?v=LtoksZKesMA"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Nowy cykl: dołóż 2,5–5 kg względem poprzedniego, jeśli technika zostaje czysta. Bez dokładania serii."
+       ]
+      },
+      {
+       "order": 2,
+       "name": "2. Pompki na poręczach",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10+2",
+        "N−4+4",
+        "N−5+5"
+       ],
+       "hints": [
+        "N = Twój max z sesji Q (tydzień 20)",
+        "Cel w tygodniu 24: 33 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3a. Wbiegi na step — jak najszybciej, na każdą nogę + 3b. Skip A w miejscu",
+       "videos": [
+        {
+         "label": "wbiegi na step",
+         "url": "https://www.youtube.com/shorts/R8W8DA4jqvI"
+        },
+        {
+         "label": "skip A",
+         "url": "https://www.youtube.com/watch?v=qAJ9dNuI10g&list=PLfOrXacPgBr8&index=12"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "3a 30 s na nogę · 3b 20 s",
+        "3a 30 s na nogę · 3b 20 s",
+        "3a 30 s na nogę · 3b 20 s",
+        "3a 30 s na nogę · 3b 20 s",
+        "3a 30 s na nogę · 3b 20 s"
+       ],
+       "hints": [
+        "Od nowego cyklu skróć przerwę między seriami o 15 s (zamiast dokładania serii)."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "4. Przysiad ze sztangą w tempie 3201*",
+       "videos": [
+        {
+         "label": "przysiad w tempie 3201",
+         "url": "https://www.youtube.com/watch?v=sS57fFc58F0&list=PLfOrXacPgBr8&index=6"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "6 powt.",
+        "6 powt.",
+        "6 powt."
+       ],
+       "hints": [
+        "Przy każdej zmianie cyklu dołóż 5–10 kg: mniej powtórzeń, więcej ciężaru, ten sam czas treningu."
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5. Ściąganie drążka wyciągu górnego nachwytem DO BRODY",
+       "videos": [
+        {
+         "label": "ściąganie drążka",
+         "url": "https://www.youtube.com/watch?v=goC4lOiyEPM&list=PLfOrXacPgBr8&index=14"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "12 powt.",
+        "12 powt.",
+        "12 powt."
+       ],
+       "hints": [
+        "Ciężej: dobierz obciążenie tak, żeby ostatnie 2 powtórzenia były trudne."
+       ]
+      },
+      {
+       "order": 6,
+       "name": "6. Brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "94 w 2 min (minutnik)",
+        "97"
+       ],
+       "hints": [
+        "Cel w tygodniu 24: 100 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 7,
+       "name": "7. Spacer farmera (zamiast sanek)",
+       "videos": [
+        {
+         "label": "sanki",
+         "url": "https://www.youtube.com/watch?v=OaA1GaEC28U&list=PLfOrXacPgBr8&index=4"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "30 s",
+        "30 s",
+        "30 s",
+        "30 s",
+        "30 s"
+       ],
+       "hints": [
+        "Dwa hantle lub kettle, bez pasa. Nowy cykl: +2–4 kg na rękę."
+       ]
+      }
+     ]
+    },
+    {
+     "dayIndex": 1,
+     "dayName": "Wtorek",
+     "title": "BASEN I + BIEG I + PODCIĄGANIE",
+     "notes": [
+      "Odpoczynek: po 50 m 30–45 s · po 100 m 45–60 s · po 200 m 60–90 s. Jeśli 100 m ciągiem jest za trudne — 2 × 50 m z przerwą 15–20 s (tak samo z dłuższymi odcinkami).",
+      "Bieg wieczorem, osobną sesją: 3–5 min marszu i truchtu, mobilizacja bioder i stawów skokowych, po biegu 2–3 min marszu. Podciąganie zaraz po biegu."
+     ],
+     "warmupVideo": null,
+     "exercises": [
+      {
+       "order": 1,
+       "name": "Basen I — tydzień 21",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "4 x 50 m + 8 x 100 m"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "Nurkowanie pod wodą (po basenie)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "2 x 22 m pod wodą, przerwa 90 s"
+       ],
+       "hints": [
+        "Nurkowanie tylko w obecności partnera lub ratownika, bez wcześniejszej hiperwentylacji. Przerwa 90 s, nie przekraczaj dystansu, który robisz czysto."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "WIECZOREM: Bieg I (spokojny)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "45 min spokojnego biegu"
+       ],
+       "hints": [
+        "Tętno ok. 60–70% HRmax, możesz swobodnie rozmawiać. Osobna sesja, nie zaraz po basenie."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "Po biegu: podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "5x+2x",
+        "N+3",
+        "N"
+       ],
+       "hints": [
+        "N = Twój max z sesji Q (tydzień 20)"
+       ]
+      },
+      {
+       "order": 5,
+       "name": "Po basenie, w domu: brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "94 w 2 min (minutnik)",
+        "97"
+       ],
+       "hints": []
+      }
+     ]
+    },
+    {
+     "dayIndex": 2,
+     "dayName": "Środa",
+     "title": "TRENING II (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Wykroki dynamiczne",
+       "videos": [
+        {
+         "label": "wykroki dynamiczne",
+         "url": "https://www.youtube.com/watch?v=3Wq20JQA2Cw&list=PLfOrXacPgBr8&index=13"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "12 powt. na nogę",
+        "12 powt. na nogę",
+        "12 powt. na nogę",
+        "12 powt. na nogę",
+        "12 powt. na nogę"
+       ],
+       "hints": [
+        "Nowy cykl: dołóż hantle (2–4 kg na rękę) zamiast dokładania serii."
+       ]
+      },
+      {
+       "order": 2,
+       "name": "2. Wyciskanie sztangi na ławce",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "4 × 72,5 kg",
+        "4 × 72,5 kg",
+        "2 × 80 kg"
+       ],
+       "hints": [
+        "rozgrzewka: gryf, 30–40 kg, dalej po 2–3 powt. co 5–10 kg",
+        "Ostatnia seria jest ciężka (bez dokładania serii). Jeśli sztanga mocno zwalnia lub boli bark, zostań przy ciężarze z poprzedniego tygodnia."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3. Rzut wall ball o ścianę z przysiadem",
+       "videos": [
+        {
+         "label": "wall ball",
+         "url": "https://www.youtube.com/shorts/WGM7FjbDJUA"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "10 powt.",
+        "10 powt.",
+        "10 powt.",
+        "10 powt.",
+        "10 powt."
+       ],
+       "hints": [
+        "Masz tylko piłkę 10 kg: nowy cykl robisz szybciej (krótsza przerwa o 15 s) i celuj rzutem wyżej na ścianie."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "4. Podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "5x+2x",
+        "N+2",
+        "N−1"
+       ],
+       "hints": [
+        "N = Twój max z sesji Q (tydzień 20)"
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5a. Deska + 5b. Swing z kettlem",
+       "videos": [
+        {
+         "label": "deska",
+         "url": "https://www.youtube.com/shorts/FR8qYjA8pKQ"
+        },
+        {
+         "label": "swing z kettlem",
+         "url": "https://www.youtube.com/watch?v=4Dci3QRdX64&list=PLfOrXacPgBr8&index=7"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "5a 45 s · 5b 40 s",
+        "5a 45 s · 5b 40 s",
+        "5a 45 s · 5b 40 s",
+        "5a 45 s · 5b 40 s",
+        "5a 45 s · 5b 40 s"
+       ],
+       "hints": [
+        "Nowy cykl: cięższy kettlebell w swingu, bez dodatkowych serii."
+       ]
+      },
+      {
+       "order": 6,
+       "name": "6. Uginanie ramion z drążkiem wyciągu dolnego",
+       "videos": [
+        {
+         "label": "uginanie ramion",
+         "url": "https://www.youtube.com/watch?v=Vm-FATb2EMQ&list=PLfOrXacPgBr8&index=11"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Jeśli uda się wszystkie powtórzenia — dołóż ciężar na następnym treningu."
+       ]
+      },
+      {
+       "order": 7,
+       "name": "7. Wyskok jednonóż z boxa / ławki",
+       "videos": [
+        {
+         "label": "wyskok jednonóż",
+         "url": "https://www.youtube.com/watch?v=ftndpO2gblI"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "10 powt. na nogę",
+        "10 powt. na nogę",
+        "10 powt. na nogę",
+        "10 powt. na nogę",
+        "10 powt. na nogę"
+       ],
+       "hints": [
+        "Nowy cykl: podest wyższy o 5–10 cm względem poprzedniego. Bez dokładania serii."
+       ]
+      }
+     ]
+    },
+    {
+     "dayIndex": 3,
+     "dayName": "Czwartek",
+     "title": "BASEN II + BIEG II",
+     "notes": [
+      "Odpoczynek: po 50 m 30–45 s · po 100 m 45–60 s · po 200 m 60–90 s. Jeśli 100 m ciągiem jest za trudne — 2 × 50 m z przerwą 15–20 s (tak samo z dłuższymi odcinkami)."
+     ],
+     "warmupVideo": null,
+     "exercises": [
+      {
+       "order": 1,
+       "name": "Basen II — tydzień 21",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "2 x 50 m + 4 x 200 m + 2 x 100 m"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "WIECZOREM: Bieg II (interwały)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "5 x 5 min szybko / 2 min truchtu"
+       ],
+       "hints": [
+        "Rozgrzewka 3–5 min truchtu, po biegu 2–3 min marszu. Osobna sesja, nie zaraz po basenie."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "Po basenie, w domu: brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "94 w 2 min (minutnik)",
+        "97"
+       ],
+       "hints": []
+      }
+     ]
+    },
+    {
+     "dayIndex": 4,
+     "dayName": "Piątek",
+     "title": "TRENING III (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "5x+2x",
+        "N+3",
+        "N +5x"
+       ],
+       "hints": [
+        "N = Twój max z sesji Q (tydzień 20)"
+       ]
+      },
+      {
+       "order": 2,
+       "name": "2. Wyciskanie sztangi",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "9 × 57,5 kg",
+        "9 × 57,5 kg",
+        "9 × 57,5 kg"
+       ],
+       "hints": [
+        "rozgrzewka: gryf, 30–40 kg, dalej po 2–3 powt. co 5–10 kg"
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3. Wejścia na skrzynię z ciężarem (krążek 20 kg)",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "30 s wejścia bez ciężaru",
+        "45 wejść w 2 min z ciężarem (krążek 20 kg)",
+        "47 wejść w 2 min z ciężarem"
+       ],
+       "hints": [
+        "Podest 50 cm. Cel w tygodniu 24: 47 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "4. Podciąganie na maszynie z odciążeniem",
+       "videos": [
+        {
+         "label": "podciąganie na maszynie",
+         "url": "https://www.youtube.com/shorts/WLzut1ZxxTY"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Gdy zrobisz wszystkie powtórzenia — zmniejsz ciężar odciążenia."
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5. Brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "94 w 2 min (minutnik)",
+        "97"
+       ],
+       "hints": []
+      },
+      {
+       "order": 6,
+       "name": "6. Pompki na poręczach",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10+2",
+        "N−4+4",
+        "N−5+5"
+       ],
+       "hints": [
+        "N = Twój max z sesji Q (tydzień 20)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 22,
+   "flags": [],
+   "days": [
+    {
+     "dayIndex": 0,
+     "dayName": "Poniedziałek",
+     "title": "TRENING I (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Dynamiczne podrzuty sztangi z ziemi",
+       "videos": [
+        {
+         "label": "podrzuty sztangi",
+         "url": "https://www.youtube.com/watch?v=LtoksZKesMA"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "17 powt.",
+        "17 powt.",
+        "17 powt.",
+        "17 powt.",
+        "17 powt."
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "2. Pompki na poręczach",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "11+2",
+        "N−4+4",
+        "N−5+5"
+       ],
+       "hints": [
+        "N = Twój max z sesji Q (tydzień 20)",
+        "Cel w tygodniu 24: 33 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3a. Wbiegi na step — jak najszybciej, na każdą nogę + 3b. Skip A w miejscu",
+       "videos": [
+        {
+         "label": "wbiegi na step",
+         "url": "https://www.youtube.com/shorts/R8W8DA4jqvI"
+        },
+        {
+         "label": "skip A",
+         "url": "https://www.youtube.com/watch?v=qAJ9dNuI10g&list=PLfOrXacPgBr8&index=12"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "3a 35 s na nogę · 3b 25 s",
+        "3a 35 s na nogę · 3b 25 s",
+        "3a 35 s na nogę · 3b 25 s",
+        "3a 35 s na nogę · 3b 25 s",
+        "3a 35 s na nogę · 3b 25 s"
+       ],
+       "hints": [
+        "Od nowego cyklu skróć przerwę między seriami o 15 s (zamiast dokładania serii)."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "4. Przysiad ze sztangą w tempie 3201*",
+       "videos": [
+        {
+         "label": "przysiad w tempie 3201",
+         "url": "https://www.youtube.com/watch?v=sS57fFc58F0&list=PLfOrXacPgBr8&index=6"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "6 powt.",
+        "6 powt.",
+        "6 powt."
+       ],
+       "hints": [
+        "Przy każdej zmianie cyklu dołóż 5–10 kg: mniej powtórzeń, więcej ciężaru, ten sam czas treningu."
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5. Ściąganie drążka wyciągu górnego nachwytem DO BRODY",
+       "videos": [
+        {
+         "label": "ściąganie drążka",
+         "url": "https://www.youtube.com/watch?v=goC4lOiyEPM&list=PLfOrXacPgBr8&index=14"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "12 powt.",
+        "12 powt.",
+        "12 powt."
+       ],
+       "hints": [
+        "Ciężej: dobierz obciążenie tak, żeby ostatnie 2 powtórzenia były trudne."
+       ]
+      },
+      {
+       "order": 6,
+       "name": "6. Brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "95 w 2 min (minutnik)",
+        "98"
+       ],
+       "hints": [
+        "Cel w tygodniu 24: 100 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 7,
+       "name": "7. Spacer farmera (zamiast sanek)",
+       "videos": [
+        {
+         "label": "sanki",
+         "url": "https://www.youtube.com/watch?v=OaA1GaEC28U&list=PLfOrXacPgBr8&index=4"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "35 s",
+        "35 s",
+        "35 s",
+        "35 s",
+        "35 s"
+       ],
+       "hints": [
+        "Dwa hantle lub kettle: ciężko, ale z prostymi plecami."
+       ]
+      }
+     ]
+    },
+    {
+     "dayIndex": 1,
+     "dayName": "Wtorek",
+     "title": "BASEN I + BIEG I + PODCIĄGANIE",
+     "notes": [
+      "Odpoczynek: po 50 m 30–45 s · po 100 m 45–60 s · po 200 m 60–90 s. Jeśli 100 m ciągiem jest za trudne — 2 × 50 m z przerwą 15–20 s (tak samo z dłuższymi odcinkami).",
+      "Bieg wieczorem, osobną sesją: 3–5 min marszu i truchtu, mobilizacja bioder i stawów skokowych, po biegu 2–3 min marszu. Podciąganie zaraz po biegu."
+     ],
+     "warmupVideo": null,
+     "exercises": [
+      {
+       "order": 1,
+       "name": "Basen I — tydzień 22",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "4 x 50 m + 5 x 200 m"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "Nurkowanie pod wodą (po basenie)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "2 x 23 m pod wodą, przerwa 90 s"
+       ],
+       "hints": [
+        "Nurkowanie tylko w obecności partnera lub ratownika, bez wcześniejszej hiperwentylacji. Przerwa 90 s, nie przekraczaj dystansu, który robisz czysto."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "WIECZOREM: Bieg I (spokojny)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "50 min spokojnego biegu"
+       ],
+       "hints": [
+        "Tętno ok. 60–70% HRmax, możesz swobodnie rozmawiać. Osobna sesja, nie zaraz po basenie."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "Po biegu: podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "5x+2x",
+        "N+3",
+        "N"
+       ],
+       "hints": [
+        "N = Twój max z sesji Q (tydzień 20)"
+       ]
+      },
+      {
+       "order": 5,
+       "name": "Po basenie, w domu: brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "95 w 2 min (minutnik)",
+        "98"
+       ],
+       "hints": []
+      }
+     ]
+    },
+    {
+     "dayIndex": 2,
+     "dayName": "Środa",
+     "title": "TRENING II (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Wykroki dynamiczne",
+       "videos": [
+        {
+         "label": "wykroki dynamiczne",
+         "url": "https://www.youtube.com/watch?v=3Wq20JQA2Cw&list=PLfOrXacPgBr8&index=13"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "14 powt. na nogę",
+        "14 powt. na nogę",
+        "14 powt. na nogę",
+        "14 powt. na nogę",
+        "14 powt. na nogę"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "2. Wyciskanie sztangi na ławce",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "3 × 75 kg",
+        "3 × 75 kg",
+        "2 × 80 kg"
+       ],
+       "hints": [
+        "rozgrzewka: gryf, 30–40 kg, dalej po 2–3 powt. co 5–10 kg",
+        "Ostatnia seria jest ciężka (bez dokładania serii). Jeśli sztanga mocno zwalnia lub boli bark, zostań przy ciężarze z poprzedniego tygodnia."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3. Rzut wall ball o ścianę z przysiadem",
+       "videos": [
+        {
+         "label": "wall ball",
+         "url": "https://www.youtube.com/shorts/WGM7FjbDJUA"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "12 powt.",
+        "12 powt.",
+        "12 powt.",
+        "12 powt.",
+        "12 powt."
+       ],
+       "hints": []
+      },
+      {
+       "order": 4,
+       "name": "4. Podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "5x+2x",
+        "N+2",
+        "N−1"
+       ],
+       "hints": [
+        "N = Twój max z sesji Q (tydzień 20)"
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5a. Deska + 5b. Swing z kettlem",
+       "videos": [
+        {
+         "label": "deska",
+         "url": "https://www.youtube.com/shorts/FR8qYjA8pKQ"
+        },
+        {
+         "label": "swing z kettlem",
+         "url": "https://www.youtube.com/watch?v=4Dci3QRdX64&list=PLfOrXacPgBr8&index=7"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "5a 50 s · 5b 45 s",
+        "5a 50 s · 5b 45 s",
+        "5a 50 s · 5b 45 s",
+        "5a 50 s · 5b 45 s",
+        "5a 50 s · 5b 45 s"
+       ],
+       "hints": []
+      },
+      {
+       "order": 6,
+       "name": "6. Uginanie ramion z drążkiem wyciągu dolnego",
+       "videos": [
+        {
+         "label": "uginanie ramion",
+         "url": "https://www.youtube.com/watch?v=Vm-FATb2EMQ&list=PLfOrXacPgBr8&index=11"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Jeśli uda się wszystkie powtórzenia — dołóż ciężar na następnym treningu."
+       ]
+      },
+      {
+       "order": 7,
+       "name": "7. Wyskok jednonóż z boxa / ławki",
+       "videos": [
+        {
+         "label": "wyskok jednonóż",
+         "url": "https://www.youtube.com/watch?v=ftndpO2gblI"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "12 powt. na nogę",
+        "12 powt. na nogę",
+        "12 powt. na nogę",
+        "12 powt. na nogę",
+        "12 powt. na nogę"
+       ],
+       "hints": [
+        "Ten sam podest co w poprzednich tygodniach, kontroluj lądowanie."
+       ]
+      }
+     ]
+    },
+    {
+     "dayIndex": 3,
+     "dayName": "Czwartek",
+     "title": "BASEN II + BIEG II",
+     "notes": [
+      "Odpoczynek: po 50 m 30–45 s · po 100 m 45–60 s · po 200 m 60–90 s. Jeśli 100 m ciągiem jest za trudne — 2 × 50 m z przerwą 15–20 s (tak samo z dłuższymi odcinkami)."
+     ],
+     "warmupVideo": null,
+     "exercises": [
+      {
+       "order": 1,
+       "name": "Basen II — tydzień 22",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "2 x 50 m + 5 x 200 m"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "WIECZOREM: Bieg II (interwały)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "4 x 6 min szybko / 2 min truchtu"
+       ],
+       "hints": [
+        "Rozgrzewka 3–5 min truchtu, po biegu 2–3 min marszu. Osobna sesja, nie zaraz po basenie."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "Po basenie, w domu: brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "95 w 2 min (minutnik)",
+        "98"
+       ],
+       "hints": []
+      }
+     ]
+    },
+    {
+     "dayIndex": 4,
+     "dayName": "Piątek",
+     "title": "TRENING III (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "5x+2x",
+        "N+3",
+        "N +5x"
+       ],
+       "hints": [
+        "N = Twój max z sesji Q (tydzień 20)"
+       ]
+      },
+      {
+       "order": 2,
+       "name": "2. Wyciskanie sztangi",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "10 × 57,5 kg",
+        "10 × 57,5 kg",
+        "10 × 57,5 kg"
+       ],
+       "hints": [
+        "rozgrzewka: gryf, 30–40 kg, dalej po 2–3 powt. co 5–10 kg"
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3. Wejścia na skrzynię z ciężarem (krążek 20 kg)",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "30 s wejścia bez ciężaru",
+        "46 wejść w 2 min z ciężarem (krążek 20 kg)",
+        "48 wejść w 2 min z ciężarem"
+       ],
+       "hints": [
+        "Podest 50 cm. Cel w tygodniu 24: 47 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "4. Podciąganie na maszynie z odciążeniem",
+       "videos": [
+        {
+         "label": "podciąganie na maszynie",
+         "url": "https://www.youtube.com/shorts/WLzut1ZxxTY"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Gdy zrobisz wszystkie powtórzenia — zmniejsz ciężar odciążenia."
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5. Brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "95 w 2 min (minutnik)",
+        "98"
+       ],
+       "hints": []
+      },
+      {
+       "order": 6,
+       "name": "6. Pompki na poręczach",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "11+2",
+        "N−4+4",
+        "N−5+5"
+       ],
+       "hints": [
+        "N = Twój max z sesji Q (tydzień 20)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 23,
+   "flags": [],
+   "days": [
+    {
+     "dayIndex": 0,
+     "dayName": "Poniedziałek",
+     "title": "TRENING I (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Dynamiczne podrzuty sztangi z ziemi",
+       "videos": [
+        {
+         "label": "podrzuty sztangi",
+         "url": "https://www.youtube.com/watch?v=LtoksZKesMA"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "19 powt.",
+        "19 powt.",
+        "19 powt.",
+        "19 powt.",
+        "19 powt."
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "2. Pompki na poręczach",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "11+2",
+        "N−4+4",
+        "N−5+5"
+       ],
+       "hints": [
+        "N = Twój max z sesji Q (tydzień 20)",
+        "Cel w tygodniu 24: 33 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3a. Wbiegi na step — jak najszybciej, na każdą nogę + 3b. Skip A w miejscu",
+       "videos": [
+        {
+         "label": "wbiegi na step",
+         "url": "https://www.youtube.com/shorts/R8W8DA4jqvI"
+        },
+        {
+         "label": "skip A",
+         "url": "https://www.youtube.com/watch?v=qAJ9dNuI10g&list=PLfOrXacPgBr8&index=12"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "3a 40 s na nogę · 3b 30 s",
+        "3a 40 s na nogę · 3b 30 s",
+        "3a 40 s na nogę · 3b 30 s",
+        "3a 40 s na nogę · 3b 30 s",
+        "3a 40 s na nogę · 3b 30 s"
+       ],
+       "hints": [
+        "Od nowego cyklu skróć przerwę między seriami o 15 s (zamiast dokładania serii)."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "4. Przysiad ze sztangą w tempie 3201*",
+       "videos": [
+        {
+         "label": "przysiad w tempie 3201",
+         "url": "https://www.youtube.com/watch?v=sS57fFc58F0&list=PLfOrXacPgBr8&index=6"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "6 powt.",
+        "6 powt.",
+        "6 powt."
+       ],
+       "hints": [
+        "Przy każdej zmianie cyklu dołóż 5–10 kg: mniej powtórzeń, więcej ciężaru, ten sam czas treningu."
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5. Ściąganie drążka wyciągu górnego nachwytem DO BRODY",
+       "videos": [
+        {
+         "label": "ściąganie drążka",
+         "url": "https://www.youtube.com/watch?v=goC4lOiyEPM&list=PLfOrXacPgBr8&index=14"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "12 powt.",
+        "12 powt.",
+        "12 powt."
+       ],
+       "hints": [
+        "Ciężej: dobierz obciążenie tak, żeby ostatnie 2 powtórzenia były trudne."
+       ]
+      },
+      {
+       "order": 6,
+       "name": "6. Brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "96 w 2 min (minutnik)",
+        "99"
+       ],
+       "hints": [
+        "Cel w tygodniu 24: 100 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 7,
+       "name": "7. Spacer farmera (zamiast sanek)",
+       "videos": [
+        {
+         "label": "sanki",
+         "url": "https://www.youtube.com/watch?v=OaA1GaEC28U&list=PLfOrXacPgBr8&index=4"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "40 s",
+        "40 s",
+        "40 s",
+        "40 s",
+        "40 s"
+       ],
+       "hints": [
+        "Dwa hantle lub kettle: ciężko, ale z prostymi plecami."
+       ]
+      }
+     ]
+    },
+    {
+     "dayIndex": 1,
+     "dayName": "Wtorek",
+     "title": "BASEN I + BIEG I + PODCIĄGANIE",
+     "notes": [
+      "Odpoczynek: po 50 m 30–45 s · po 100 m 45–60 s · po 200 m 60–90 s. Jeśli 100 m ciągiem jest za trudne — 2 × 50 m z przerwą 15–20 s (tak samo z dłuższymi odcinkami).",
+      "Bieg wieczorem, osobną sesją: 3–5 min marszu i truchtu, mobilizacja bioder i stawów skokowych, po biegu 2–3 min marszu. Podciąganie zaraz po biegu."
+     ],
+     "warmupVideo": null,
+     "exercises": [
+      {
+       "order": 1,
+       "name": "Basen I — tydzień 23",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "4 x 50 m + 4 x 200 m"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "Nurkowanie pod wodą (po basenie)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "2 x 25 m pod wodą, przerwa 90 s"
+       ],
+       "hints": [
+        "Nurkowanie tylko w obecności partnera lub ratownika, bez wcześniejszej hiperwentylacji. Przerwa 90 s, nie przekraczaj dystansu, który robisz czysto."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "WIECZOREM: Bieg I (spokojny)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "40 min spokojnego biegu"
+       ],
+       "hints": [
+        "Tętno ok. 60–70% HRmax, możesz swobodnie rozmawiać. Osobna sesja, nie zaraz po basenie."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "Po biegu: podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "5x+2x",
+        "N+3",
+        "N"
+       ],
+       "hints": [
+        "N = Twój max z sesji Q (tydzień 20)"
+       ]
+      },
+      {
+       "order": 5,
+       "name": "Po basenie, w domu: brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "96 w 2 min (minutnik)",
+        "99"
+       ],
+       "hints": []
+      }
+     ]
+    },
+    {
+     "dayIndex": 2,
+     "dayName": "Środa",
+     "title": "TRENING II (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Wykroki dynamiczne",
+       "videos": [
+        {
+         "label": "wykroki dynamiczne",
+         "url": "https://www.youtube.com/watch?v=3Wq20JQA2Cw&list=PLfOrXacPgBr8&index=13"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "16 powt. na nogę",
+        "16 powt. na nogę",
+        "16 powt. na nogę",
+        "16 powt. na nogę",
+        "16 powt. na nogę"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "2. Wyciskanie sztangi na ławce",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "4 × 75 kg",
+        "4 × 75 kg",
+        "2 × 82,5 kg"
+       ],
+       "hints": [
+        "rozgrzewka: gryf, 30–40 kg, dalej po 2–3 powt. co 5–10 kg",
+        "Ostatnia seria jest ciężka (bez dokładania serii). Jeśli sztanga mocno zwalnia lub boli bark, zostań przy ciężarze z poprzedniego tygodnia."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3. Rzut wall ball o ścianę z przysiadem",
+       "videos": [
+        {
+         "label": "wall ball",
+         "url": "https://www.youtube.com/shorts/WGM7FjbDJUA"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "14 powt.",
+        "14 powt.",
+        "14 powt.",
+        "14 powt.",
+        "14 powt."
+       ],
+       "hints": []
+      },
+      {
+       "order": 4,
+       "name": "4. Podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "5x+2x",
+        "N+2",
+        "N−1"
+       ],
+       "hints": [
+        "N = Twój max z sesji Q (tydzień 20)"
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5a. Deska + 5b. Swing z kettlem",
+       "videos": [
+        {
+         "label": "deska",
+         "url": "https://www.youtube.com/shorts/FR8qYjA8pKQ"
+        },
+        {
+         "label": "swing z kettlem",
+         "url": "https://www.youtube.com/watch?v=4Dci3QRdX64&list=PLfOrXacPgBr8&index=7"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "5a 55 s · 5b 50 s",
+        "5a 55 s · 5b 50 s",
+        "5a 55 s · 5b 50 s",
+        "5a 55 s · 5b 50 s",
+        "5a 55 s · 5b 50 s"
+       ],
+       "hints": []
+      },
+      {
+       "order": 6,
+       "name": "6. Uginanie ramion z drążkiem wyciągu dolnego",
+       "videos": [
+        {
+         "label": "uginanie ramion",
+         "url": "https://www.youtube.com/watch?v=Vm-FATb2EMQ&list=PLfOrXacPgBr8&index=11"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Jeśli uda się wszystkie powtórzenia — dołóż ciężar na następnym treningu."
+       ]
+      },
+      {
+       "order": 7,
+       "name": "7. Wyskok jednonóż z boxa / ławki",
+       "videos": [
+        {
+         "label": "wyskok jednonóż",
+         "url": "https://www.youtube.com/watch?v=ftndpO2gblI"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "14 powt. na nogę",
+        "14 powt. na nogę",
+        "14 powt. na nogę",
+        "14 powt. na nogę",
+        "14 powt. na nogę"
+       ],
+       "hints": [
+        "Ten sam podest co w poprzednich tygodniach, kontroluj lądowanie."
+       ]
+      }
+     ]
+    },
+    {
+     "dayIndex": 3,
+     "dayName": "Czwartek",
+     "title": "BASEN II + BIEG II",
+     "notes": [
+      "Odpoczynek: po 50 m 30–45 s · po 100 m 45–60 s · po 200 m 60–90 s. Jeśli 100 m ciągiem jest za trudne — 2 × 50 m z przerwą 15–20 s (tak samo z dłuższymi odcinkami)."
+     ],
+     "warmupVideo": null,
+     "exercises": [
+      {
+       "order": 1,
+       "name": "Basen II — tydzień 23",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "2 x 50 m + 4 x 200 m"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "WIECZOREM: Bieg II (interwały)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "6 x 3 min szybko / 2 min truchtu"
+       ],
+       "hints": [
+        "Rozgrzewka 3–5 min truchtu, po biegu 2–3 min marszu. Osobna sesja, nie zaraz po basenie."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "Po basenie, w domu: brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "96 w 2 min (minutnik)",
+        "99"
+       ],
+       "hints": []
+      }
+     ]
+    },
+    {
+     "dayIndex": 4,
+     "dayName": "Piątek",
+     "title": "TRENING III (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "5x+2x",
+        "N+3",
+        "N +5x"
+       ],
+       "hints": [
+        "N = Twój max z sesji Q (tydzień 20)"
+       ]
+      },
+      {
+       "order": 2,
+       "name": "2. Wyciskanie sztangi",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "8 × 60 kg",
+        "8 × 60 kg",
+        "8 × 60 kg"
+       ],
+       "hints": [
+        "rozgrzewka: gryf, 30–40 kg, dalej po 2–3 powt. co 5–10 kg"
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3. Wejścia na skrzynię z ciężarem (krążek 20 kg)",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "30 s wejścia bez ciężaru",
+        "46 wejść w 2 min z ciężarem (krążek 20 kg)",
+        "48 wejść w 2 min z ciężarem"
+       ],
+       "hints": [
+        "Podest 50 cm. Cel w tygodniu 24: 47 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "4. Podciąganie na maszynie z odciążeniem",
+       "videos": [
+        {
+         "label": "podciąganie na maszynie",
+         "url": "https://www.youtube.com/shorts/WLzut1ZxxTY"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Gdy zrobisz wszystkie powtórzenia — zmniejsz ciężar odciążenia."
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5. Brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "96 w 2 min (minutnik)",
+        "99"
+       ],
+       "hints": []
+      },
+      {
+       "order": 6,
+       "name": "6. Pompki na poręczach",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "11+2",
+        "N−4+4",
+        "N−5+5"
+       ],
+       "hints": [
+        "N = Twój max z sesji Q (tydzień 20)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 24,
+   "flags": [
+    "czwartek: test 12 min",
+    "wtorek: próba 200 m na czas",
+    "poniedziałek: test pompek na poręczach i siadów (2 min)",
+    "środa: test wyciskania z ciężarem ciała",
+    "piątek: test wejść na podest z ciężarem"
+   ],
+   "days": [
+    {
+     "dayIndex": 0,
+     "dayName": "Poniedziałek",
+     "title": "TRENING I (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Dynamiczne podrzuty sztangi z ziemi",
+       "videos": [
+        {
+         "label": "podrzuty sztangi",
+         "url": "https://www.youtube.com/watch?v=LtoksZKesMA"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "21 powt.",
+        "21 powt.",
+        "21 powt.",
+        "21 powt.",
+        "21 powt."
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "2. Pompki na poręczach",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "5+2",
+        "MAX pompek na poręczach (cel 33+)"
+       ],
+       "hints": [
+        "Test na świeżo, po rozgrzewce. Zapisz liczbę powtórzeń; od niej liczysz N."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3a. Wbiegi na step — jak najszybciej, na każdą nogę + 3b. Skip A w miejscu",
+       "videos": [
+        {
+         "label": "wbiegi na step",
+         "url": "https://www.youtube.com/shorts/R8W8DA4jqvI"
+        },
+        {
+         "label": "skip A",
+         "url": "https://www.youtube.com/watch?v=qAJ9dNuI10g&list=PLfOrXacPgBr8&index=12"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "3a 45 s na nogę · 3b 35 s",
+        "3a 45 s na nogę · 3b 35 s",
+        "3a 45 s na nogę · 3b 35 s",
+        "3a 45 s na nogę · 3b 35 s",
+        "3a 45 s na nogę · 3b 35 s"
+       ],
+       "hints": [
+        "Od nowego cyklu skróć przerwę między seriami o 15 s (zamiast dokładania serii)."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "4. Przysiad ze sztangą w tempie 3201*",
+       "videos": [
+        {
+         "label": "przysiad w tempie 3201",
+         "url": "https://www.youtube.com/watch?v=sS57fFc58F0&list=PLfOrXacPgBr8&index=6"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "6 powt.",
+        "6 powt.",
+        "6 powt."
+       ],
+       "hints": [
+        "Przy każdej zmianie cyklu dołóż 5–10 kg: mniej powtórzeń, więcej ciężaru, ten sam czas treningu."
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5. Ściąganie drążka wyciągu górnego nachwytem DO BRODY",
+       "videos": [
+        {
+         "label": "ściąganie drążka",
+         "url": "https://www.youtube.com/watch?v=goC4lOiyEPM&list=PLfOrXacPgBr8&index=14"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "12 powt.",
+        "12 powt.",
+        "12 powt."
+       ],
+       "hints": [
+        "Ciężej: dobierz obciążenie tak, żeby ostatnie 2 powtórzenia były trudne."
+       ]
+      },
+      {
+       "order": 6,
+       "name": "6. Brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "MAX w 2 min (minutnik), cel 100 i więcej"
+       ],
+       "hints": [
+        "Cel w tygodniu 24: 100 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 7,
+       "name": "7. Spacer farmera (zamiast sanek)",
+       "videos": [
+        {
+         "label": "sanki",
+         "url": "https://www.youtube.com/watch?v=OaA1GaEC28U&list=PLfOrXacPgBr8&index=4"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "45 s",
+        "45 s",
+        "45 s",
+        "45 s",
+        "45 s"
+       ],
+       "hints": [
+        "Dwa hantle lub kettle: ciężko, ale z prostymi plecami."
+       ]
+      }
+     ]
+    },
+    {
+     "dayIndex": 1,
+     "dayName": "Wtorek",
+     "title": "BASEN I + BIEG I + PODCIĄGANIE",
+     "notes": [
+      "Odpoczynek: po 50 m 30–45 s · po 100 m 45–60 s · po 200 m 60–90 s. Jeśli 100 m ciągiem jest za trudne — 2 × 50 m z przerwą 15–20 s (tak samo z dłuższymi odcinkami).",
+      "Bieg wieczorem, osobną sesją: 3–5 min marszu i truchtu, mobilizacja bioder i stawów skokowych, po biegu 2–3 min marszu. Podciąganie zaraz po biegu."
+     ],
+     "warmupVideo": null,
+     "exercises": [
+      {
+       "order": 1,
+       "name": "Basen I — tydzień 24: próba 200 m",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "TEST: 200 m na czas (po rozgrzewce 4 x 50 m). Cel 4:30."
+       ],
+       "hints": [
+        "Zapisz czas w formacie m:ss."
+       ]
+      },
+      {
+       "order": 2,
+       "name": "WIECZOREM: Bieg I (spokojny)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "25 min bardzo lekkiego biegu"
+       ],
+       "hints": [
+        "Tętno ok. 60–70% HRmax, możesz swobodnie rozmawiać. Osobna sesja, nie zaraz po basenie."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "Po biegu: podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "5x+2x",
+        "N+3",
+        "N"
+       ],
+       "hints": [
+        "N = Twój max z sesji Q (tydzień 20)"
+       ]
+      },
+      {
+       "order": 4,
+       "name": "Po basenie, w domu: brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "97 w 2 min (minutnik)",
+        "100"
+       ],
+       "hints": []
+      }
+     ]
+    },
+    {
+     "dayIndex": 2,
+     "dayName": "Środa",
+     "title": "TRENING II (siła)",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Wykroki dynamiczne",
+       "videos": [
+        {
+         "label": "wykroki dynamiczne",
+         "url": "https://www.youtube.com/watch?v=3Wq20JQA2Cw&list=PLfOrXacPgBr8&index=13"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "18 powt. na nogę",
+        "18 powt. na nogę",
+        "18 powt. na nogę",
+        "18 powt. na nogę",
+        "18 powt. na nogę"
+       ],
+       "hints": []
+      },
+      {
+       "order": 2,
+       "name": "TEST: wyciskanie, ciężar własnego ciała zaokrąglony w dół do 2,5 kg (80 kg), max powtórzeń",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": true,
+       "plannedSets": [
+        "powtórzenia (6 = zaliczenie, 14 = maksimum punktów)"
+       ],
+       "hints": [
+        "Po pełnej rozgrzewce (gryf, 40, 60, 70 kg po 2–3 powt.), z asekuracją. Zapisz liczbę powtórzeń. Realny cel na ten etap: więcej niż poprzednim razem."
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3. Rzut wall ball o ścianę z przysiadem",
+       "videos": [
+        {
+         "label": "wall ball",
+         "url": "https://www.youtube.com/shorts/WGM7FjbDJUA"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "16 powt.",
+        "16 powt.",
+        "16 powt.",
+        "16 powt.",
+        "16 powt."
+       ],
+       "hints": []
+      },
+      {
+       "order": 4,
+       "name": "4. Podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "5x+2x",
+        "N+2",
+        "N−1"
+       ],
+       "hints": [
+        "N = Twój max z sesji Q (tydzień 20)"
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5a. Deska + 5b. Swing z kettlem",
+       "videos": [
+        {
+         "label": "deska",
+         "url": "https://www.youtube.com/shorts/FR8qYjA8pKQ"
+        },
+        {
+         "label": "swing z kettlem",
+         "url": "https://www.youtube.com/watch?v=4Dci3QRdX64&list=PLfOrXacPgBr8&index=7"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "5a 60 s · 5b 55 s",
+        "5a 60 s · 5b 55 s",
+        "5a 60 s · 5b 55 s",
+        "5a 60 s · 5b 55 s",
+        "5a 60 s · 5b 55 s"
+       ],
+       "hints": []
+      },
+      {
+       "order": 6,
+       "name": "6. Uginanie ramion z drążkiem wyciągu dolnego",
+       "videos": [
+        {
+         "label": "uginanie ramion",
+         "url": "https://www.youtube.com/watch?v=Vm-FATb2EMQ&list=PLfOrXacPgBr8&index=11"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Jeśli uda się wszystkie powtórzenia — dołóż ciężar na następnym treningu."
+       ]
+      },
+      {
+       "order": 7,
+       "name": "7. Wyskok jednonóż z boxa / ławki",
+       "videos": [
+        {
+         "label": "wyskok jednonóż",
+         "url": "https://www.youtube.com/watch?v=ftndpO2gblI"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "16 powt. na nogę",
+        "16 powt. na nogę",
+        "16 powt. na nogę",
+        "16 powt. na nogę",
+        "16 powt. na nogę"
+       ],
+       "hints": [
+        "Ten sam podest co w poprzednich tygodniach, kontroluj lądowanie."
+       ]
+      }
+     ]
+    },
+    {
+     "dayIndex": 3,
+     "dayName": "Czwartek",
+     "title": "TEST 12 MIN",
+     "notes": [
+      "Przed testem: nie zmieniasz diety. Na kolację dzień wcześniej i w dniu testu mniej białka i tłuszczu, więcej węglowodanów prostych i złożonych (tosty z dżemem, ryż z owocami, makaron z owocami). Bez jajecznicy, tłustych mięs i fast foodów.",
+      "Test 12 min robisz na świeżo, po rozgrzewce (bieżnia 6,0–6,5 km/h przez 4–6 min + rozgrzewka dynamiczna). Dziś bez basenu."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "NAJPIERW (po rozgrzewce): Bieg II — test 12 min",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": true,
+       "plannedSets": [
+        "Test 12-minutowy"
+       ],
+       "hints": [
+        "Zapisz dystans w metrach (cel ≥ 2800 m):"
+       ]
+      },
+      {
+       "order": 2,
+       "name": "5. Brzuszki (w domu)",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "97 w 2 min (minutnik)",
+        "100"
+       ],
+       "hints": []
+      }
+     ]
+    },
+    {
+     "dayIndex": 4,
+     "dayName": "Piątek",
+     "title": "TRENING III (siła) + test podciągania",
+     "notes": [
+      "Rozgrzewka: bieżnia 6,0–6,5 km/h przez 4–6 min (tempo rozmowy) + rozgrzewka dynamiczna, każde ćwiczenie ok. 10x, kolana 20x.",
+      "Przed testem: nie zmieniasz diety. Na kolację dzień wcześniej i w dniu testu mniej białka i tłuszczu, więcej węglowodanów prostych i złożonych (tosty z dżemem, ryż z owocami, makaron z owocami). Bez jajecznicy, tłustych mięs i fast foodów."
+     ],
+     "warmupVideo": "https://www.youtube.com/watch?v=3UzLli-fUPE",
+     "exercises": [
+      {
+       "order": 1,
+       "name": "1. Podciąganie",
+       "videos": [
+        {
+         "label": "podciąganie z negatywami",
+         "url": "https://www.youtube.com/watch?v=HocXNhi6IJY"
+        }
+       ],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "1x+2x",
+        "MAX (R)"
+       ],
+       "hints": [
+        "N = Twój max z sesji Q (tydzień 20)"
+       ]
+      },
+      {
+       "order": 2,
+       "name": "2. Wyciskanie sztangi",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "9 × 52,5 kg",
+        "9 × 52,5 kg",
+        "9 × 52,5 kg"
+       ],
+       "hints": [
+        "rozgrzewka: gryf, 30–40 kg, dalej po 2–3 powt. co 5–10 kg"
+       ]
+      },
+      {
+       "order": 3,
+       "name": "3. Wejścia na skrzynię z ciężarem (krążek 20 kg)",
+       "videos": [],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "30 s wejścia bez ciężaru",
+        "TEST: wejścia w 2 min z ciężarem (krążek 20 kg), cel 47 i więcej"
+       ],
+       "hints": [
+        "Podest 50 cm. Cel w tygodniu 24: 47 i więcej (maksymalna punktacja)."
+       ]
+      },
+      {
+       "order": 4,
+       "name": "4. Podciąganie na maszynie z odciążeniem",
+       "videos": [
+        {
+         "label": "podciąganie na maszynie",
+         "url": "https://www.youtube.com/shorts/WLzut1ZxxTY"
+        }
+       ],
+       "hasWeight": true,
+       "singleResult": false,
+       "plannedSets": [
+        "15 powt.",
+        "15 powt.",
+        "15 powt."
+       ],
+       "hints": [
+        "Gdy zrobisz wszystkie powtórzenia — zmniejsz ciężar odciążenia."
+       ]
+      },
+      {
+       "order": 5,
+       "name": "5. Brzuszki",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "10",
+        "97 w 2 min (minutnik)",
+        "100"
+       ],
+       "hints": []
+      },
+      {
+       "order": 6,
+       "name": "6. Pompki na poręczach",
+       "videos": [],
+       "hasWeight": false,
+       "singleResult": false,
+       "plannedSets": [
+        "11+2",
+        "N−4+4",
+        "N−5+5"
+       ],
+       "hints": [
+        "N = Twój max z sesji Q (tydzień 20)"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

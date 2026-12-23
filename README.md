@@ -1,6 +1,6 @@
 # Dziennik treningowy SPKP
 
-Prosta aplikacja webowa (mobile-first) do 12-tygodniowego planu treningowego. Front: Vite + React + TypeScript. Backend: PHP 8 + SQLite. Lokalnie do developmentu działa też API Node (`server/dev-api.mjs`).
+Prosta aplikacja webowa (mobile-first) do 24-tygodniowego planu treningowego. Front: Vite + React + TypeScript. Backend: PHP 8 + SQLite. Lokalnie do developmentu działa też API Node (`server/dev-api.mjs`).
 
 ## Wymagania
 
@@ -83,11 +83,23 @@ Domyślna przerwa: `{ beforeWeek: 10, startDate: "2026-12-21", days: 7, label: "
 
 Tabela `plan_overrides` (klucz `week + day_index + exercise_order`) pozwala zmienić cele serii bez ruszania `data/plan-spkp.json` ani zapisanych wyników. W karcie ćwiczenia: **Zmień cel** i **Przywróć plan**.
 
-Sesje powrotne tygodnia 10 (poniedziałek i wtorek) są zwykłymi wpisami w tej tabeli: cele z tygodnia 9, plakietka „Powrót: lżej”. Seed: `api/plan-overrides-seed.json`, lokalnie `node scripts/seed-week10-return.mjs`. Seed uruchamia się raz (flaga w `app_meta` / lokalnym `meta`), więc późniejsze „Przywróć plan” nie wraca przy restarcie.
+Sesje powrotne tygodnia 10 są zwykłymi wpisami w tej tabeli: w poniedziałek cele siłowe z tygodnia 9 i plakietka „Powrót: lżej”. Seed: `api/plan-overrides-seed.json`, lokalnie `node scripts/seed-week10-return.mjs`. Seed uruchamia się raz (flaga w `app_meta` / lokalnym `meta`), więc późniejsze „Przywróć plan” nie wraca przy restarcie.
 
-Biegi w tygodniach 10–12 są oznaczone „Cel do ustalenia”; cel z planu trenera zostaje mniejszym drukiem. Wynik wpisujesz jak dotychczas.
+## Układ tygodnia od 10. tygodnia
 
-Migracja bazy jest wyłącznie dodająca (nowe tabele `plan_overrides`, `plan_breaks`, `app_meta`). Przy pierwszym starcie PHP kopiuje SQLite obok jako `progress.sqlite.bak-RRRRMMDD`.
+Tygodnie 1–9 zostają bez zmian: bieg w poniedziałek i piątek, przy zapisanych wynikach.
+
+Od tygodnia 10 poniedziałek, środa i piątek to tylko siła. We wtorek: basen, potem wieczorem Bieg I i podciąganie po biegu, na końcu brzuszki. W czwartek: basen, potem wieczorem Bieg II. W tygodniu 12 test 12 min jest w czwartek bez basenu, a próba 200 m przechodzi na wtorek. Przeniesienia są w warstwie wyświetlania (`PLAN_MOVES`); `day_index` i `exercise_order` w `set_logs` nie są przepisywane.
+
+Cele biegowe tygodni 10–12 są nadpisaniami z plakietką „Po przerwie” i można je zmienić przez **Zmień cel**.
+
+## Tygodnie 13–24 (opcja A)
+
+Tygodnie 1–12 zostają w dotychczasowym, rozdzielonym układzie (osobne wiersze 3a/3b, 5a/5b, 7a/7b), bo pod tymi numerami są zapisane serie. Tygodnie 13–24 pochodzą z aktualnego `plan-spkp-opcja-A.json`: bieg jest już we wtorek i czwartek, a w środę jest tylko „7. Wyskok jednonóż z boxa / ławki”. Testy MAX (P)/(Q)/(R) i „MAX pompek…” zapisują wartość N.
+
+W środę tygodni 10–12 uginanie nogi (order 7) jest ukryte w warstwie wyświetlania. Wyskok (order 72) dostaje nadpisanie z nazwą „7. Wyskok jednonóż z boxa / ławki” i celami tylko z części 7b. Tygodnie 1–9 zostają z oboma ćwiczeniami.
+
+Migracja bazy jest wyłącznie dodająca (nowe tabele `plan_overrides`, `plan_breaks`, `app_meta` oraz kolumna `name` w nadpisaniach). Przy pierwszym starcie PHP kopiuje SQLite obok jako `progress.sqlite.bak-RRRRMMDD`. Przed zmianą układu tygodnia 10+ powstaje kopia `progress.sqlite.bak-RRRRMMDD-przed-ukladem`, a przed opcją A kopia `progress.sqlite.bak-RRRRMMDD-przed-plan-a`.
 
 ## Kopia zapasowa
 

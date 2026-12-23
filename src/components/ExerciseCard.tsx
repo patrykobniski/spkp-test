@@ -138,6 +138,9 @@ export function ExerciseCard({
         <h3 className="ex-title">{exercise.name}</h3>
       </div>
       {exercise.badge && <div className="ex-badge">{exercise.badge}</div>}
+      {exercise.sessionNote && (
+        <p className="session-note">{exercise.sessionNote}</p>
+      )}
       {previousWeek && (
         <details className="prev-week">
           <summary className="prev-week-summary">
@@ -255,6 +258,7 @@ export function ExerciseCard({
                   planned_sets,
                   hint: draftHint.trim() || null,
                   badge: draftBadge.trim() || null,
+                  name: exercise.hasOverride ? exercise.name : null,
                 });
                 setEditing(false);
               }}
@@ -294,10 +298,8 @@ export function ExerciseCard({
             <div>
               <div className={`goal${exercise.pendingRun ? " goal-muted" : ""}`}>
                 Cel:{" "}
-                {exercise.pendingRun && !exercise.hasOverride
-                  ? "do ustalenia"
-                  : resolved.display}
-                {resolved.needsMax && !(exercise.pendingRun && !exercise.hasOverride) && (
+                {resolved.display}
+                {resolved.needsMax && (
                   <div className="goal-hint">wpisz MAX, żeby policzyć</div>
                 )}
               </div>

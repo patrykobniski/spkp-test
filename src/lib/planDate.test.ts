@@ -71,6 +71,19 @@ describe("week dates with holiday break", () => {
     expect(planEndDate(plan, DEFAULT_BREAKS)).toBe("2027-01-17");
   });
 
+  it("week 13 starts 18.01 when the plan has 24 weeks", () => {
+    const base = plan.weeks[0];
+    const longPlan: Plan = {
+      ...plan,
+      weeks: Array.from({ length: 24 }, (_, i) => ({
+        ...base,
+        week: i + 1,
+      })),
+    };
+    expect(weekStartDate(longPlan, 13, DEFAULT_BREAKS)).toBe("2027-01-18");
+    expect(planEndDate(longPlan, DEFAULT_BREAKS)).toBe("2027-04-11");
+  });
+
   it("shows holiday break on 23.12 and returns Monday week 10", () => {
     const r = resolveToday(plan, new Date(2026, 11, 23, 12), DEFAULT_BREAKS);
     expect(r).toMatchObject({

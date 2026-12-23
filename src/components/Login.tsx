@@ -35,7 +35,7 @@ export function Login({ onSuccess }: Props) {
     <div className="login-wrap">
       <div className="login-card">
         <h1>Dziennik SPKP</h1>
-        <p className="muted">12 tygodni · jeden użytkownik</p>
+        <p className="muted">24 tygodnie · jeden użytkownik</p>
         <form onSubmit={onSubmit}>
           <label htmlFor="password">Hasło</label>
           <input
