@@ -71,6 +71,24 @@ Katalog docelowy jest na stałe: `/spkp-test/` (jak `/parkapp/` w parkapp).
 
 `config.php` i baza SQLite są wykluczone z deployu.
 
+## Przerwy w planie (`breaks`)
+
+Numeracja tygodni zostaje 1–12. Daty liczą się tak:
+
+`data tygodnia n = startDate + 7·(n−1) + suma days przerw z beforeWeek ≤ n`
+
+Domyślna przerwa: `{ beforeWeek: 10, startDate: "2026-12-21", days: 7, label: "Przerwa świąteczna" }`. Tydzień 10 zaczyna się wtedy 28.12.2026. Listę przerw edytujesz w **Ustawienia → Przerwy w planie**. W dniach przerwy ekran „Dziś” pokazuje komunikat i skrót do poniedziałku tygodnia powrotu.
+
+## Nadpisania celów (`plan_overrides`)
+
+Tabela `plan_overrides` (klucz `week + day_index + exercise_order`) pozwala zmienić cele serii bez ruszania `data/plan-spkp.json` ani zapisanych wyników. W karcie ćwiczenia: **Zmień cel** i **Przywróć plan**.
+
+Sesje powrotne tygodnia 10 (poniedziałek i wtorek) są zwykłymi wpisami w tej tabeli: cele z tygodnia 9, plakietka „Powrót: lżej”. Seed: `api/plan-overrides-seed.json`, lokalnie `node scripts/seed-week10-return.mjs`. Seed uruchamia się raz (flaga w `app_meta` / lokalnym `meta`), więc późniejsze „Przywróć plan” nie wraca przy restarcie.
+
+Biegi w tygodniach 10–12 są oznaczone „Cel do ustalenia”; cel z planu trenera zostaje mniejszym drukiem. Wynik wpisujesz jak dotychczas.
+
+Migracja bazy jest wyłącznie dodająca (nowe tabele `plan_overrides`, `plan_breaks`, `app_meta`). Przy pierwszym starcie PHP kopiuje SQLite obok jako `progress.sqlite.bak-RRRRMMDD`.
+
 ## Kopia zapasowa
 
 - W aplikacji: **Ustawienia → Pobierz kopię wyników (JSON/CSV)**

@@ -1,6 +1,15 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import plan from "../data/plan-spkp.json";
-import { AuthError, exportData, getProgress, logout, me } from "./api/client";
+import {
+  AuthError,
+  deleteOverride,
+  exportData,
+  getProgress,
+  logout,
+  me,
+  putBreaks,
+  putOverride,
+} from "./api/client";
 import { saveQueue } from "./api/saveQueue";
 import { Login } from "./components/Login";
 import { ExerciseCard } from "./components/ExerciseCard";
@@ -12,8 +21,22 @@ import {
   getPreviousWeekHistory,
   lastWeightPlaceholder,
 } from "./lib/progress";
-import { getDayFromPlan, resolveToday } from "./lib/planDate";
-import type { MaxValues, Plan, SetLog, WeekNote } from "./types";
+import { applyDayOverrides } from "./lib/overrides";
+import {
+  DEFAULT_BREAKS,
+  formatDayMonth,
+  getDayFromPlan,
+  resolveToday,
+} from "./lib/planDate";
+import type {
+  DisplayExercise,
+  MaxValues,
+  Plan,
+  PlanBreak,
+  PlanOverride,
+  SetLog,
+  WeekNote,
+} from "./types";
 
 type Tab = "today" | "week" | "notes" | "settings";
 
@@ -28,6 +51,9 @@ export default function App() {
   const [sets, setSets] = useState<SetLog[]>([]);
   const [note, setNote] = useState("");
   const [maxes, setMaxes] = useState<MaxValues>({});
+  const [overrides, setOverrides] = useState<PlanOverride[]>([]);
+  const [breaks, setBreaks] = useState<PlanBreak[]>(DEFAULT_BREAKS);
+  const [breakDraft, setBreakDraft] = useState<PlanBreak[]>(DEFAULT_BREAKS);
   const [allSetsCache, setAllSetsCache] = useState<SetLog[]>([]);
   const [loading, setLoading] = useState(false);
   const restTimerRef = useRef<RestTimerHandle>(null);
@@ -51,7 +77,7 @@ export default function App() {
       .catch(() => setAuthed(false));
   }, []);
 
-  const today = useMemo(() => resolveToday(typedPlan), []);
+  const today = useMemo(() => resolveToday(typedPlan, new Date(), breaks), [breaks]);
 
   useEffect(() => {
     if (!authed) return;
@@ -80,6 +106,11 @@ export default function App() {
       setSets(data.sets);
       setNote(data.note?.text ?? "");
       setMaxes(data.maxes);
+      if (data.overrides) setOverrides(data.overrides);
+      if (data.breaks && data.breaks.length > 0) {
+        setBreaks(data.breaks);
+        setBreakDraft(data.breaks);
+      }
       setAllSetsCache((prev) => {
         const others = prev.filter((s) => s.week !== w && s.week !== w - 1);
         return [...others, ...data.sets, ...prevSets];
@@ -98,11 +129,16 @@ export default function App() {
     void loadWeek(w);
   }, [authed, week, tab, today, loadWeek]);
 
-  const day = getDayFromPlan(typedPlan, week, dayIndex);
+  const rawDay = getDayFromPlan(typedPlan, week, dayIndex);
+  const day = rawDay ? applyDayOverrides(rawDay, week, overrides) : null;
   const todayDay =
     today.kind === "training"
-      ? getDayFromPlan(typedPlan, today.week, today.dayIndex)
+      ? (() => {
+          const d = getDayFromPlan(typedPlan, today.week, today.dayIndex);
+          return d ? applyDayOverrides(d, today.week, overrides) : null;
+        })()
       : null;
+  const holidayBreak = breaks.find((b) => b.beforeWeek === 10) ?? breaks[0];
   const todayWeek = today.kind === "training" ? today.week : week;
   const todayDayIndex = today.kind === "training" ? today.dayIndex : dayIndex;
 
@@ -175,6 +211,92 @@ export default function App() {
     saveQueue.enqueue({ type: "note", payload });
   }
 
+  async function saveOverride(override: PlanOverride) {
+    setOverrides((prev) => {
+      const rest = prev.filter(
+        (o) =>
+          !(
+            o.week === override.week &&
+            o.day_index === override.day_index &&
+            o.exercise_order === override.exercise_order
+          ),
+      );
+      return [...rest, override];
+    });
+    try {
+      await putOverride(override);
+      setSaveStatus("saved");
+    } catch (err) {
+      if (err instanceof AuthError) setAuthed(false);
+      else setSaveStatus("error");
+    }
+  }
+
+  async function restorePlan(w: number, dIndex: number, exerciseOrder: number) {
+    setOverrides((prev) =>
+      prev.filter(
+        (o) =>
+          !(
+            o.week === w &&
+            o.day_index === dIndex &&
+            o.exercise_order === exerciseOrder
+          ),
+      ),
+    );
+    try {
+      await deleteOverride({
+        week: w,
+        day_index: dIndex,
+        exercise_order: exerciseOrder,
+      });
+      setSaveStatus("saved");
+    } catch (err) {
+      if (err instanceof AuthError) setAuthed(false);
+      else setSaveStatus("error");
+    }
+  }
+
+  function renderExercises(
+    w: number,
+    dIndex: number,
+    exercises: DisplayExercise[],
+    logRows: SetLog[],
+  ) {
+    return (
+      <div className="ex-list">
+        {exercises.map((ex) => (
+          <ExerciseCard
+            key={ex.order}
+            week={w}
+            dayIndex={dIndex}
+            exercise={ex}
+            logs={logRows}
+            maxes={maxes}
+            previousWeek={getPreviousWeekHistory(
+              ex.name,
+              w,
+              dIndex,
+              allSetsCache,
+              orderIndex,
+            )}
+            weightPlaceholder={lastWeightPlaceholder(
+              ex.name,
+              w,
+              dIndex,
+              allSetsCache,
+              orderIndex,
+            )}
+            onChangeSet={onChangeSet}
+            onDeleteSet={(si) => onDeleteSet(w, dIndex, ex.order, si)}
+            onSetDone={startRestTimer}
+            onSaveOverride={(ov) => void saveOverride(ov)}
+            onRestorePlan={() => restorePlan(w, dIndex, ex.order)}
+          />
+        ))}
+      </div>
+    );
+  }
+
   async function download(format: "json" | "csv") {
     const blob = await exportData(format);
     const url = URL.createObjectURL(blob);
@@ -224,6 +346,25 @@ export default function App() {
               <p className="muted">Ostatni dzień: {today.endDate}</p>
             </div>
           )}
+          {today.kind === "break" && (
+            <div className="card">
+              <h2>{`${today.label}, wracamy ${formatDayMonth(today.returnDate)} (tydzień ${today.returnWeek})`}</h2>
+              <p className="muted">
+                {formatDayMonth(today.startDate)}–{formatDayMonth(today.endDate)}
+              </p>
+              <button
+                type="button"
+                className="primary"
+                onClick={() => {
+                  setWeek(today.returnWeek);
+                  setDayIndex(0);
+                  setTab("week");
+                }}
+              >
+                Otwórz poniedziałek tygodnia {today.returnWeek}
+              </button>
+            </div>
+          )}
           {today.kind === "weekend" && (
             <div className="card">
               <h2>Dziś wolne</h2>
@@ -266,37 +407,12 @@ export default function App() {
               {loading ? (
                 <p className="muted">Ładowanie wyników…</p>
               ) : (
-                <div className="ex-list">
-                  {todayDay.exercises.map((ex) => (
-                    <ExerciseCard
-                      key={ex.order}
-                      week={todayWeek}
-                      dayIndex={todayDayIndex}
-                      exercise={ex}
-                      logs={sets}
-                      maxes={maxes}
-                      previousWeek={getPreviousWeekHistory(
-                        ex.name,
-                        todayWeek,
-                        todayDayIndex,
-                        allSetsCache,
-                        orderIndex,
-                      )}
-                      weightPlaceholder={lastWeightPlaceholder(
-                        ex.name,
-                        todayWeek,
-                        todayDayIndex,
-                        allSetsCache,
-                        orderIndex,
-                      )}
-                      onChangeSet={onChangeSet}
-                      onDeleteSet={(si) =>
-                        onDeleteSet(todayWeek, todayDayIndex, ex.order, si)
-                      }
-                      onSetDone={startRestTimer}
-                    />
-                  ))}
-                </div>
+                renderExercises(
+                  todayWeek,
+                  todayDayIndex,
+                  todayDay.exercises,
+                  sets,
+                )
               )}
             </>
           )}
@@ -329,9 +445,26 @@ export default function App() {
               →
             </button>
           </div>
+          {holidayBreak &&
+            (week === holidayBreak.beforeWeek - 1 ||
+              week === holidayBreak.beforeWeek) && (
+              <div className="break-row">
+                {holidayBreak.label} · {formatDayMonth(holidayBreak.startDate)}–
+                {formatDayMonth(
+                  (() => {
+                    const [y, m, d] = holidayBreak.startDate.split("-").map(Number);
+                    const end = new Date(y, m - 1, d + holidayBreak.days - 1, 12);
+                    const mm = String(end.getMonth() + 1).padStart(2, "0");
+                    const dd = String(end.getDate()).padStart(2, "0");
+                    return `${end.getFullYear()}-${mm}-${dd}`;
+                  })(),
+                )}
+              </div>
+            )}
           <div className="day-grid">
             {[0, 1, 2, 3, 4].map((di) => {
-              const d = getDayFromPlan(typedPlan, week, di);
+              const raw = getDayFromPlan(typedPlan, week, di);
+              const d = raw ? applyDayOverrides(raw, week, overrides) : null;
               const prog = d ? dayDoneCount(sets, week, d) : { done: 0, total: 0 };
               const labels = ["Pn", "Wt", "Śr", "Cz", "Pt"];
               return (
@@ -356,35 +489,7 @@ export default function App() {
                 <h2>{day.dayName}</h2>
                 <p>{day.title}</p>
               </div>
-              <div className="ex-list">
-                {day.exercises.map((ex) => (
-                  <ExerciseCard
-                    key={ex.order}
-                    week={week}
-                    dayIndex={dayIndex}
-                    exercise={ex}
-                    logs={sets}
-                    maxes={maxes}
-                    previousWeek={getPreviousWeekHistory(
-                      ex.name,
-                      week,
-                      dayIndex,
-                      allSetsCache,
-                      orderIndex,
-                    )}
-                    weightPlaceholder={lastWeightPlaceholder(
-                      ex.name,
-                      week,
-                      dayIndex,
-                      allSetsCache,
-                      orderIndex,
-                    )}
-                    onChangeSet={onChangeSet}
-                    onDeleteSet={(si) => onDeleteSet(week, dayIndex, ex.order, si)}
-                    onSetDone={startRestTimer}
-                  />
-                ))}
-              </div>
+              {renderExercises(week, dayIndex, day.exercises, sets)}
             </>
           )}
         </section>
@@ -425,6 +530,95 @@ export default function App() {
               }}
             >
               Wyloguj
+            </button>
+          </div>
+          <h3 style={{ marginTop: "1.25rem" }}>Przerwy w planie</h3>
+          <p className="muted">
+            Data tygodnia n = start + 7·(n−1) + suma dni przerw z beforeWeek ≤ n.
+          </p>
+          {breakDraft.map((br, idx) => (
+            <div key={`${br.beforeWeek}-${idx}`} className="break-edit">
+              <label>
+                Etykieta
+                <input
+                  className="mobile-input"
+                  value={br.label}
+                  onChange={(e) =>
+                    setBreakDraft((prev) =>
+                      prev.map((row, i) =>
+                        i === idx ? { ...row, label: e.target.value } : row,
+                      ),
+                    )
+                  }
+                />
+              </label>
+              <label>
+                Przed tygodniem
+                <input
+                  className="mobile-input"
+                  inputMode="numeric"
+                  value={String(br.beforeWeek)}
+                  onChange={(e) =>
+                    setBreakDraft((prev) =>
+                      prev.map((row, i) =>
+                        i === idx
+                          ? { ...row, beforeWeek: Number(e.target.value) || 0 }
+                          : row,
+                      ),
+                    )
+                  }
+                />
+              </label>
+              <label>
+                Start
+                <input
+                  className="mobile-input"
+                  value={br.startDate}
+                  onChange={(e) =>
+                    setBreakDraft((prev) =>
+                      prev.map((row, i) =>
+                        i === idx ? { ...row, startDate: e.target.value } : row,
+                      ),
+                    )
+                  }
+                />
+              </label>
+              <label>
+                Dni
+                <input
+                  className="mobile-input"
+                  inputMode="numeric"
+                  value={String(br.days)}
+                  onChange={(e) =>
+                    setBreakDraft((prev) =>
+                      prev.map((row, i) =>
+                        i === idx
+                          ? { ...row, days: Number(e.target.value) || 0 }
+                          : row,
+                      ),
+                    )
+                  }
+                />
+              </label>
+            </div>
+          ))}
+          <div className="ex-actions">
+            <button
+              type="button"
+              className="primary"
+              onClick={async () => {
+                try {
+                  const saved = await putBreaks(breakDraft);
+                  setBreaks(saved);
+                  setBreakDraft(saved);
+                  setSaveStatus("saved");
+                } catch (err) {
+                  if (err instanceof AuthError) setAuthed(false);
+                  else setSaveStatus("error");
+                }
+              }}
+            >
+              Zapisz przerwy
             </button>
           </div>
           <p className="muted" style={{ marginTop: "1rem" }}>

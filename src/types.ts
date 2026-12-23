@@ -30,6 +30,31 @@ export type Plan = {
   weeks: PlanWeek[];
 };
 
+export type PlanBreak = {
+  beforeWeek: number;
+  startDate: string;
+  days: number;
+  label: string;
+};
+
+export type PlanOverride = {
+  week: number;
+  day_index: number;
+  exercise_order: number;
+  planned_sets: string[];
+  hint: string | null;
+  badge: string | null;
+  updated_at?: string;
+};
+
+export type DisplayExercise = Exercise & {
+  badge?: string | null;
+  extraHint?: string | null;
+  pendingRun?: boolean;
+  trainerPlan?: string[];
+  hasOverride?: boolean;
+};
+
 export type SetLog = {
   week: number;
   day_index: number;
@@ -55,6 +80,8 @@ export type ProgressPayload = {
   sets: SetLog[];
   note: WeekNote | null;
   maxes: MaxValues;
+  overrides?: PlanOverride[];
+  breaks?: PlanBreak[];
 };
 
 export type TodayInfo =
@@ -78,4 +105,12 @@ export type TodayInfo =
   | {
       kind: "after";
       endDate: string;
+    }
+  | {
+      kind: "break";
+      label: string;
+      startDate: string;
+      endDate: string;
+      returnDate: string;
+      returnWeek: number;
     };

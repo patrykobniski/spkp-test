@@ -9,17 +9,83 @@ const root = path.resolve(__dirname, "..");
 const dataDir = path.join(root, "server", "data");
 fs.mkdirSync(dataDir, { recursive: true });
 const storePath = path.join(dataDir, "progress.json");
+const seedPath = path.join(root, "api", "plan-overrides-seed.json");
+
+const DEFAULT_BREAKS = [
+  {
+    beforeWeek: 10,
+    startDate: "2026-12-21",
+    days: 7,
+    label: "Przerwa świąteczna",
+  },
+];
 
 const PASSWORD = process.env.SPKP_PASSWORD || "spkp";
 const sessions = new Map();
 const SESSION_DAYS = 90;
 const loginAttempts = new Map();
 
-function loadStore() {
-  if (!fs.existsSync(storePath)) {
-    return { sets: [], notes: {}, maxes: {} };
+function loadSeedOverrides() {
+  if (!fs.existsSync(seedPath)) return [];
+  try {
+    const rows = JSON.parse(fs.readFileSync(seedPath, "utf8"));
+    return Array.isArray(rows) ? rows : [];
+  } catch {
+    return [];
   }
-  return JSON.parse(fs.readFileSync(storePath, "utf8"));
+}
+
+function overrideKey(o) {
+  return `${o.week}:${o.day_index}:${o.exercise_order}`;
+}
+
+function ensureMeta(store) {
+  let changed = false;
+  if (!Array.isArray(store.overrides)) {
+    store.overrides = [];
+    changed = true;
+  }
+  if (!store.meta || typeof store.meta !== "object") {
+    store.meta = {};
+    changed = true;
+  }
+  if (store.meta.seed_breaks !== "1") {
+    if (!Array.isArray(store.breaks) || store.breaks.length === 0) {
+      store.breaks = DEFAULT_BREAKS.map((b) => ({ ...b }));
+    }
+    store.meta.seed_breaks = "1";
+    changed = true;
+  }
+  if (store.meta.seed_week10_return !== "1") {
+    const have = new Set(store.overrides.map(overrideKey));
+    for (const row of loadSeedOverrides()) {
+      if (!have.has(overrideKey(row))) {
+        store.overrides.push({
+          week: row.week,
+          day_index: row.day_index,
+          exercise_order: row.exercise_order,
+          planned_sets: row.planned_sets,
+          hint: row.hint ?? null,
+          badge: row.badge ?? null,
+          updated_at: new Date().toISOString(),
+        });
+      }
+    }
+    store.meta.seed_week10_return = "1";
+    changed = true;
+  }
+  return changed;
+}
+
+function loadStore() {
+  let store;
+  if (!fs.existsSync(storePath)) {
+    store = { sets: [], notes: {}, maxes: {}, overrides: [], breaks: [] };
+  } else {
+    store = JSON.parse(fs.readFileSync(storePath, "utf8"));
+  }
+  if (ensureMeta(store)) saveStore(store);
+  return store;
 }
 
 function saveStore(store) {
@@ -193,7 +259,69 @@ const server = http.createServer(async (req, res) => {
       const note = store.notes[String(week)]
         ? { week, text: store.notes[String(week)].text, updated_at: store.notes[String(week)].updated_at }
         : null;
-      json(res, 200, { sets, note, maxes: store.maxes || {} });
+      json(res, 200, {
+        sets,
+        note,
+        maxes: store.maxes || {},
+        overrides: store.overrides || [],
+        breaks: store.breaks || DEFAULT_BREAKS,
+      });
+      return;
+    }
+
+    if (pathname === "/api/override" && req.method === "PUT") {
+      if (!requireAuth(req, res)) return;
+      const body = await readBody(req);
+      const store = loadStore();
+      const next = {
+        week: Number(body.week),
+        day_index: Number(body.day_index),
+        exercise_order: Number(body.exercise_order),
+        planned_sets: Array.isArray(body.planned_sets) ? body.planned_sets : [],
+        hint: body.hint ?? null,
+        badge: body.badge ?? null,
+        updated_at: new Date().toISOString(),
+      };
+      if (next.planned_sets.length === 0) {
+        json(res, 400, { error: "planned_sets_required" });
+        return;
+      }
+      store.overrides = (store.overrides || []).filter(
+        (o) => overrideKey(o) !== overrideKey(next),
+      );
+      store.overrides.push(next);
+      saveStore(store);
+      json(res, 200, { ok: true });
+      return;
+    }
+
+    if (pathname === "/api/override" && req.method === "DELETE") {
+      if (!requireAuth(req, res)) return;
+      const body = await readBody(req);
+      const store = loadStore();
+      const k = overrideKey(body);
+      store.overrides = (store.overrides || []).filter((o) => overrideKey(o) !== k);
+      saveStore(store);
+      json(res, 200, { ok: true });
+      return;
+    }
+
+    if (pathname === "/api/breaks" && req.method === "PUT") {
+      if (!requireAuth(req, res)) return;
+      const body = await readBody(req);
+      if (!Array.isArray(body?.breaks)) {
+        json(res, 400, { error: "breaks_required" });
+        return;
+      }
+      const store = loadStore();
+      store.breaks = body.breaks.map((b) => ({
+        beforeWeek: Number(b.beforeWeek),
+        startDate: String(b.startDate || ""),
+        days: Number(b.days),
+        label: String(b.label || ""),
+      }));
+      saveStore(store);
+      json(res, 200, { ok: true, breaks: store.breaks });
       return;
     }
 
@@ -288,6 +416,8 @@ const server = http.createServer(async (req, res) => {
           ...n,
         })),
         maxes: store.maxes,
+        overrides: store.overrides || [],
+        breaks: store.breaks || [],
       });
       return;
     }

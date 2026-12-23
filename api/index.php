@@ -80,7 +80,86 @@ try {
         foreach ($maxRows as $r) {
             $maxes->{$r['key']} = (float)$r['value'];
         }
-        json_out(200, ['sets' => $sets, 'note' => $note, 'maxes' => $maxes]);
+        json_out(200, [
+            'sets' => $sets,
+            'note' => $note,
+            'maxes' => $maxes,
+            'overrides' => fetch_overrides(db()),
+            'breaks' => fetch_breaks(db()),
+        ]);
+    }
+
+    if ($path === '/override' && $method === 'PUT') {
+        require_auth();
+        $b = read_json() ?? [];
+        $sets = $b['planned_sets'] ?? [];
+        if (!is_array($sets) || $sets === []) {
+            json_out(400, ['error' => 'planned_sets_required']);
+        }
+        $now = gmdate('c');
+        db()->prepare(
+            'INSERT INTO plan_overrides
+              (week, day_index, exercise_order, planned_sets, hint, badge, updated_at)
+             VALUES (?, ?, ?, ?, ?, ?, ?)
+             ON CONFLICT(week, day_index, exercise_order) DO UPDATE SET
+              planned_sets=excluded.planned_sets,
+              hint=excluded.hint,
+              badge=excluded.badge,
+              updated_at=excluded.updated_at'
+        )->execute([
+            (int)$b['week'],
+            (int)$b['day_index'],
+            (int)$b['exercise_order'],
+            json_encode(array_values($sets), JSON_UNESCAPED_UNICODE),
+            $b['hint'] ?? null,
+            $b['badge'] ?? null,
+            $now,
+        ]);
+        json_out(200, ['ok' => true]);
+    }
+
+    if ($path === '/override' && $method === 'DELETE') {
+        require_auth();
+        $b = read_json() ?? [];
+        db()->prepare(
+            'DELETE FROM plan_overrides WHERE week=? AND day_index=? AND exercise_order=?'
+        )->execute([
+            (int)$b['week'],
+            (int)$b['day_index'],
+            (int)$b['exercise_order'],
+        ]);
+        json_out(200, ['ok' => true]);
+    }
+
+    if ($path === '/breaks' && $method === 'PUT') {
+        require_auth();
+        $b = read_json() ?? [];
+        $list = $b['breaks'] ?? null;
+        if (!is_array($list)) {
+            json_out(400, ['error' => 'breaks_required']);
+        }
+        $pdo = db();
+        $pdo->beginTransaction();
+        $pdo->exec('DELETE FROM plan_breaks');
+        $now = gmdate('c');
+        $ins = $pdo->prepare(
+            'INSERT INTO plan_breaks (before_week, start_date, days, label, updated_at)
+             VALUES (?, ?, ?, ?, ?)'
+        );
+        foreach ($list as $row) {
+            if (!is_array($row)) {
+                continue;
+            }
+            $ins->execute([
+                (int)($row['beforeWeek'] ?? 0),
+                (string)($row['startDate'] ?? ''),
+                (int)($row['days'] ?? 0),
+                (string)($row['label'] ?? ''),
+                $now,
+            ]);
+        }
+        $pdo->commit();
+        json_out(200, ['ok' => true, 'breaks' => fetch_breaks($pdo)]);
     }
 
     if ($path === '/set' && $method === 'PUT') {
@@ -178,7 +257,13 @@ try {
             fclose($out);
             exit;
         }
-        json_out(200, ['sets' => $sets, 'notes' => $notes, 'maxes' => $maxes]);
+        json_out(200, [
+            'sets' => $sets,
+            'notes' => $notes,
+            'maxes' => $maxes,
+            'overrides' => fetch_overrides(db()),
+            'breaks' => fetch_breaks(db()),
+        ]);
     }
 
     json_out(404, ['error' => 'not_found']);

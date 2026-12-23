@@ -18,6 +18,96 @@ function app_config(): array
     return $cfg;
 }
 
+function backup_sqlite_before_migrate(string $path): void
+{
+    if (!is_file($path)) {
+        return;
+    }
+    $stamp = date('Ymd');
+    $bak = $path . '.bak-' . $stamp;
+    if (is_file($bak)) {
+        return;
+    }
+    copy($path, $bak);
+    if (is_file($path . '-wal')) {
+        copy($path . '-wal', $bak . '-wal');
+    }
+    if (is_file($path . '-shm')) {
+        copy($path . '-shm', $bak . '-shm');
+    }
+}
+
+function meta_get(PDO $pdo, string $key): ?string
+{
+    $stmt = $pdo->prepare('SELECT value FROM app_meta WHERE key = ?');
+    $stmt->execute([$key]);
+    $row = $stmt->fetch();
+    return $row ? (string)$row['value'] : null;
+}
+
+function meta_set(PDO $pdo, string $key, string $value): void
+{
+    $pdo->prepare(
+        'INSERT INTO app_meta (key, value) VALUES (?, ?)
+         ON CONFLICT(key) DO UPDATE SET value=excluded.value'
+    )->execute([$key, $value]);
+}
+
+function seed_plan_overrides(PDO $pdo): void
+{
+    if (meta_get($pdo, 'seed_week10_return') === '1') {
+        return;
+    }
+    $seedPath = __DIR__ . '/plan-overrides-seed.json';
+    if (!is_file($seedPath)) {
+        return;
+    }
+    $raw = file_get_contents($seedPath);
+    $rows = is_string($raw) ? json_decode($raw, true) : null;
+    if (!is_array($rows)) {
+        return;
+    }
+    $now = gmdate('c');
+    $stmt = $pdo->prepare(
+        'INSERT OR IGNORE INTO plan_overrides
+          (week, day_index, exercise_order, planned_sets, hint, badge, updated_at)
+         VALUES (?, ?, ?, ?, ?, ?, ?)'
+    );
+    foreach ($rows as $row) {
+        if (!is_array($row)) {
+            continue;
+        }
+        $stmt->execute([
+            (int)($row['week'] ?? 0),
+            (int)($row['day_index'] ?? 0),
+            (int)($row['exercise_order'] ?? 0),
+            json_encode($row['planned_sets'] ?? [], JSON_UNESCAPED_UNICODE),
+            $row['hint'] ?? null,
+            $row['badge'] ?? null,
+            $now,
+        ]);
+    }
+    meta_set($pdo, 'seed_week10_return', '1');
+}
+
+function seed_plan_breaks(PDO $pdo): void
+{
+    if (meta_get($pdo, 'seed_breaks') === '1') {
+        return;
+    }
+    $count = (int)$pdo->query('SELECT COUNT(*) FROM plan_breaks')->fetchColumn();
+    if ($count > 0) {
+        meta_set($pdo, 'seed_breaks', '1');
+        return;
+    }
+    $now = gmdate('c');
+    $pdo->prepare(
+        'INSERT INTO plan_breaks (before_week, start_date, days, label, updated_at)
+         VALUES (?, ?, ?, ?, ?)'
+    )->execute([10, '2026-12-21', 7, 'Przerwa świąteczna', $now]);
+    meta_set($pdo, 'seed_breaks', '1');
+}
+
 function db(): PDO
 {
     static $pdo;
@@ -30,6 +120,7 @@ function db(): PDO
     if (!is_dir($dir)) {
         mkdir($dir, 0700, true);
     }
+    backup_sqlite_before_migrate($path);
     $pdo = new PDO('sqlite:' . $path, null, null, [
         PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
         PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
@@ -70,8 +161,66 @@ CREATE TABLE IF NOT EXISTS sessions (
   token TEXT PRIMARY KEY,
   expires_at INTEGER NOT NULL
 );
+CREATE TABLE IF NOT EXISTS plan_overrides (
+  week INTEGER NOT NULL,
+  day_index INTEGER NOT NULL,
+  exercise_order INTEGER NOT NULL,
+  planned_sets TEXT NOT NULL,
+  hint TEXT,
+  badge TEXT,
+  updated_at TEXT NOT NULL,
+  PRIMARY KEY (week, day_index, exercise_order)
+);
+CREATE TABLE IF NOT EXISTS plan_breaks (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  before_week INTEGER NOT NULL,
+  start_date TEXT NOT NULL,
+  days INTEGER NOT NULL,
+  label TEXT NOT NULL,
+  updated_at TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS app_meta (
+  key TEXT PRIMARY KEY,
+  value TEXT NOT NULL
+);
 SQL);
+    seed_plan_breaks($pdo);
+    seed_plan_overrides($pdo);
     return $pdo;
+}
+
+function fetch_overrides(PDO $pdo): array
+{
+    $rows = $pdo->query(
+        'SELECT week, day_index, exercise_order, planned_sets, hint, badge, updated_at
+         FROM plan_overrides ORDER BY week, day_index, exercise_order'
+    )->fetchAll();
+    foreach ($rows as &$r) {
+        $r['week'] = (int)$r['week'];
+        $r['day_index'] = (int)$r['day_index'];
+        $r['exercise_order'] = (int)$r['exercise_order'];
+        $decoded = json_decode((string)$r['planned_sets'], true);
+        $r['planned_sets'] = is_array($decoded) ? $decoded : [];
+    }
+    unset($r);
+    return $rows;
+}
+
+function fetch_breaks(PDO $pdo): array
+{
+    $rows = $pdo->query(
+        'SELECT before_week, start_date, days, label FROM plan_breaks ORDER BY before_week, start_date'
+    )->fetchAll();
+    $out = [];
+    foreach ($rows as $r) {
+        $out[] = [
+            'beforeWeek' => (int)$r['before_week'],
+            'startDate' => (string)$r['start_date'],
+            'days' => (int)$r['days'],
+            'label' => (string)$r['label'],
+        ];
+    }
+    return $out;
 }
 
 function json_out(int $status, $body): void

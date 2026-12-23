@@ -1,4 +1,4 @@
-import type { ProgressPayload, SetLog, WeekNote } from "../types";
+import type { PlanBreak, PlanOverride, ProgressPayload, SetLog, WeekNote } from "../types";
 
 export type SaveStatus = "idle" | "saving" | "saved" | "error";
 
@@ -105,6 +105,32 @@ export async function deleteSet(payload: {
 
 export async function putNote(note: WeekNote): Promise<void> {
   await request("/api/note", { method: "PUT", body: JSON.stringify(note) });
+}
+
+export async function putOverride(override: PlanOverride): Promise<void> {
+  await request("/api/override", {
+    method: "PUT",
+    body: JSON.stringify(override),
+  });
+}
+
+export async function deleteOverride(payload: {
+  week: number;
+  day_index: number;
+  exercise_order: number;
+}): Promise<void> {
+  await request("/api/override", {
+    method: "DELETE",
+    body: JSON.stringify(payload),
+  });
+}
+
+export async function putBreaks(breaks: PlanBreak[]): Promise<PlanBreak[]> {
+  const data = await request<{ ok: boolean; breaks: PlanBreak[] }>("/api/breaks", {
+    method: "PUT",
+    body: JSON.stringify({ breaks }),
+  });
+  return data.breaks;
 }
 
 export async function exportData(format: "json" | "csv"): Promise<Blob> {

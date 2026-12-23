@@ -1,4 +1,5 @@
-import type { Exercise, MaxValues, SetLog } from "../types";
+import { useState } from "react";
+import type { DisplayExercise, MaxValues, PlanOverride, SetLog } from "../types";
 import {
   maxFamily,
   maxKey,
@@ -14,7 +15,7 @@ import { MobileField } from "./MobileField";
 type Props = {
   week: number;
   dayIndex: number;
-  exercise: Exercise;
+  exercise: DisplayExercise;
   logs: SetLog[];
   maxes: MaxValues;
   previousWeek: PreviousWeekHistory | null;
@@ -22,12 +23,14 @@ type Props = {
   onChangeSet: (set: SetLog & { max_key?: string; max_value?: number; max_source?: string }) => void;
   onDeleteSet: (setIndex: number) => void;
   onSetDone: () => void;
+  onSaveOverride: (override: PlanOverride) => void;
+  onRestorePlan: () => void;
 };
 
 function emptySet(
   week: number,
   dayIndex: number,
-  exercise: Exercise,
+  exercise: DisplayExercise,
   setIndex: number,
   isExtra: boolean,
 ): SetLog {
@@ -55,7 +58,13 @@ export function ExerciseCard({
   onChangeSet,
   onDeleteSet,
   onSetDone,
+  onSaveOverride,
+  onRestorePlan,
 }: Props) {
+  const [editing, setEditing] = useState(false);
+  const [draftSets, setDraftSets] = useState(exercise.plannedSets.join("\n"));
+  const [draftHint, setDraftHint] = useState(exercise.extraHint ?? "");
+  const [draftBadge, setDraftBadge] = useState(exercise.badge ?? "");
   const existing = setsForExercise(logs, week, dayIndex, exercise.order);
   const plannedCount = exercise.singleResult ? 1 : exercise.plannedSets.length;
   const maxSetIndex = Math.max(
@@ -124,10 +133,11 @@ export function ExerciseCard({
   }
 
   return (
-    <article className="ex-card">
+    <article className={`ex-card${exercise.pendingRun ? " pending-run" : ""}`}>
       <div className="ex-head">
         <h3 className="ex-title">{exercise.name}</h3>
       </div>
+      {exercise.badge && <div className="ex-badge">{exercise.badge}</div>}
       {previousWeek && (
         <details className="prev-week">
           <summary className="prev-week-summary">
@@ -166,12 +176,93 @@ export function ExerciseCard({
           ))}
         </div>
       )}
-      {exercise.hints.length > 0 && (
+      {(exercise.hints.length > 0 || exercise.extraHint) && (
         <ul className="hints">
           {exercise.hints.map((h) => (
             <li key={h}>{h}</li>
           ))}
+          {exercise.extraHint && <li>{exercise.extraHint}</li>}
         </ul>
+      )}
+      {exercise.pendingRun && exercise.trainerPlan && (
+        <p className="trainer-plan">
+          plan trenera: {exercise.trainerPlan.join(" · ")}
+        </p>
+      )}
+      <div className="goal-edit-bar">
+        <button
+          type="button"
+          className="ghost"
+          onClick={() => {
+            setDraftSets(exercise.plannedSets.join("\n"));
+            setDraftHint(exercise.extraHint ?? "");
+            setDraftBadge(exercise.badge ?? "");
+            setEditing((v) => !v);
+          }}
+        >
+          Zmień cel
+        </button>
+        {exercise.hasOverride && (
+          <button type="button" className="ghost" onClick={onRestorePlan}>
+            Przywróć plan
+          </button>
+        )}
+      </div>
+      {editing && (
+        <div className="goal-edit">
+          <label>
+            Cele serii (jedna linia = jedna seria)
+            <textarea
+              className="mobile-input"
+              rows={Math.max(3, exercise.plannedSets.length)}
+              value={draftSets}
+              onChange={(e) => setDraftSets(e.target.value)}
+            />
+          </label>
+          <label>
+            Wskazówka
+            <input
+              className="mobile-input"
+              value={draftHint}
+              onChange={(e) => setDraftHint(e.target.value)}
+            />
+          </label>
+          <label>
+            Plakietka
+            <input
+              className="mobile-input"
+              value={draftBadge}
+              onChange={(e) => setDraftBadge(e.target.value)}
+            />
+          </label>
+          <div className="ex-actions">
+            <button type="button" onClick={() => setEditing(false)}>
+              Anuluj
+            </button>
+            <button
+              type="button"
+              className="primary"
+              onClick={() => {
+                const planned_sets = draftSets
+                  .split("\n")
+                  .map((s) => s.trim())
+                  .filter(Boolean);
+                if (planned_sets.length === 0) return;
+                onSaveOverride({
+                  week,
+                  day_index: dayIndex,
+                  exercise_order: exercise.order,
+                  planned_sets,
+                  hint: draftHint.trim() || null,
+                  badge: draftBadge.trim() || null,
+                });
+                setEditing(false);
+              }}
+            >
+              Zapisz cel
+            </button>
+          </div>
+        </div>
       )}
 
       {indices.map((setIndex) => {
@@ -201,9 +292,12 @@ export function ExerciseCard({
               {row.done === 1 ? "✓" : ""}
             </button>
             <div>
-              <div className="goal">
-                Cel: {resolved.display}
-                {resolved.needsMax && (
+              <div className={`goal${exercise.pendingRun ? " goal-muted" : ""}`}>
+                Cel:{" "}
+                {exercise.pendingRun && !exercise.hasOverride
+                  ? "do ustalenia"
+                  : resolved.display}
+                {resolved.needsMax && !(exercise.pendingRun && !exercise.hasOverride) && (
                   <div className="goal-hint">wpisz MAX, żeby policzyć</div>
                 )}
               </div>

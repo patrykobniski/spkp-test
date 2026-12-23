@@ -9,6 +9,7 @@
     "dev:api": "node server/dev-api.mjs",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
+    "seed:week10": "node scripts/seed-week10-return.mjs",
     "test": "vitest run",
     "test:watch": "vitest"
   },
